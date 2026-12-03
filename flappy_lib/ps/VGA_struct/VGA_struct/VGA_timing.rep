@@ -1,0 +1,290 @@
+//  Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+//  
+//  Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+//             Portions copyright 1991-2008 Compuware Corporation
+//                       UNPUBLISHED, LICENSED SOFTWARE.
+//            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+//  
+//  Running on Linux simel521@muxen1-113.ad.liu.se #1 SMP Wed Nov 25 00:01:59 EST 2026 4.18.0-553.190.1.el8_10.x86_64 x86_64
+//  
+//  Start time Mon Nov 30 16:38:08 2026
+
+-- Device: Intel FPGA - Cyclone IV E : EP4CE115F29C7 : 7
+-- CTE report summary..
+-- POST-SYNTHESIS TIMING REPORTS ARE ESTIMATES AND SHOULD NOT BE RELIED ON TO MAKE QoR DECISIONS. For accurate timing information, please run place-and-route (P&R) and review P&R generated timing reports.
+
+================================================================================================
+                   Clock Frequency Report
+
+	Domain                  Clock Name                            Min Period (Freq)             Required Period (Freq)
+	------                  ----------                            -----------------             ----------------------
+	clk65M_PS               U_2/reg_vga_hsync_n/out               8.506 (117.564 MHz)           40.000 (25.000 MHz)
+	clk65M_PS               clk65M                                8.896 (112.410 MHz)           20.000 (50.000 MHz)
+	clk65M_PS               ix55169z49270/combout                 1.644 (608.273 MHz)           20.000 (50.000 MHz)
+	clk65M_PS               ix7884z49272/combout                  2.190 (456.621 MHz)           20.000 (50.000 MHz)
+
+
+================================================================================================
+Setup Timing Analysis of clk65M
+
+Setup Slack Path Summary
+
+               Data                                                                              Data        
+       Setup   Path                          Dest.                                               End   Logic 
+Index  Slack   Delay      Source Clock       Clock     Data Start Pin         Data End Pin       Edge  Levels
+-----  ------  -----  ---------------------  ------  -------------------  ---------------------  ----  ------
+  1    10.509  0.660  ix55169z49270/combout  clk65M  U_4_lat_vblank/ena   U_1_reg_vga_blank_n/d  Rise       1
+  2    11.104  8.792  clk65M                 clk65M  reg_q(1)_dup_10/clk  U_5_reg_vga_rgb(0)/d   Rise      18
+  3    11.110  8.786  clk65M                 clk65M  reg_q(2)_dup_9/clk   U_5_reg_vga_rgb(0)/d   Rise      18
+  4    11.326  8.570  clk65M                 clk65M  reg_q(3)_dup_8/clk   U_5_reg_vga_rgb(0)/d   Rise      17
+  5    11.611  8.285  clk65M                 clk65M  reg_q(4)_dup_7/clk   U_5_reg_vga_rgb(0)/d   Rise      16
+  6    11.827  8.069  clk65M                 clk65M  reg_q(5)_dup_6/clk   U_5_reg_vga_rgb(0)/d   Rise      15
+  7    12.043  7.853  clk65M                 clk65M  reg_q(6)_dup_5/clk   U_5_reg_vga_rgb(0)/d   Rise      14
+  8    12.322  7.574  clk65M                 clk65M  reg_q(7)_dup_4/clk   U_5_reg_vga_rgb(0)/d   Rise      13
+  9    13.095  6.801  clk65M                 clk65M  reg_q(8)_dup_3/clk   U_5_reg_vga_rgb(0)/d   Rise      12
+ 10    13.840  6.056  clk65M                 clk65M  reg_q(9)_dup_2/clk   U_5_reg_vga_rgb(0)/d   Rise      11
+
+                  CTE Path Report
+
+
+Critical path #1, (path slack = 10.509):, Logic Levels = 1
+
+SOURCE CLOCK: name: ix55169z49270/combout period: 20.000000
+     Times are relative to the 1st falling edge
+  DEST CLOCK: name: clk65M period: 20.000000
+     Times are relative to the 2nd rising edge
+
+NAME                     GATE                      DELAY    ARRIVAL DIR  FANOUT LEVEL
+U_4_lat_vblank/ena    latch                                 0.000   dn
+U_4_lat_vblank/q      latch                       0.232     0.232   up
+vblank                (net)                       0.040                   1     0  
+ix48927z49269/datac   cycloneive_lcell_comb                 0.272   up
+ix48927z49269/combout cycloneive_lcell_comb       0.348     0.620   up
+nx48927z1             (net)                       0.040                   1     1  
+U_1_reg_vga_blank_n/d dffeas                                0.660   up
+
+		Initial edge separation:     10.000
+		Source clock delay:      -    0.040
+		Dest clock delay:        +    1.313
+		                        -----------
+		Edge separation:             11.273
+		Setup constraint:        -    0.104
+		                        -----------
+		Data required time:          11.169
+		Data arrival time:       -    0.660   ( 87.88% cell delay, 12.12% net delay )
+		                        -----------
+		Slack:                       10.509
+
+
+
+================================================================================================
+Setup Timing Analysis of ix7884z49272/combout
+
+Setup Slack Path Summary
+
+              Data                                                                                        Data        
+       Setup  Path                                                   Data Start                           End   Logic 
+Index  Slack  Delay       Source Clock            Dest. Clock            Pin           Data End Pin       Edge  Levels
+-----  -----  -----  -----------------------  --------------------  -------------  ---------------------  ----  ------
+  1    7.810  1.801  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(8)/clk   U_4_lat_vga_vsync_n/d  Rise       3
+  2    8.003  1.608  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(9)/clk   U_4_lat_vga_vsync_n/d  Rise       3
+  3    8.263  1.348  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(1)/clk   U_4_lat_vga_vsync_n/d  Rise       2
+  4    8.280  1.331  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(0)/clk   U_4_lat_vga_vsync_n/d  Rise       2
+  5    8.291  1.320  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(5)/clk   U_4_lat_vga_vsync_n/d  Rise       2
+  6    8.292  1.319  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(4)/clk   U_4_lat_vga_vsync_n/d  Rise       2
+  7    8.418  1.193  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(2)/clk   U_4_lat_vga_vsync_n/d  Rise       2
+  8    8.419  1.192  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(10)/clk  U_4_lat_vga_vsync_n/d  Rise       2
+  9    8.528  1.083  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(3)/clk   U_4_lat_vga_vsync_n/d  Rise       2
+ 10    8.604  1.007  U_2/reg_vga_hsync_n/out  ix7884z49272/combout  reg_q(6)/clk   U_4_lat_vga_vsync_n/d  Rise       2
+
+                  CTE Path Report
+
+
+Critical path #1, (path slack = 7.810):, Logic Levels = 3
+
+SOURCE CLOCK: name: U_2/reg_vga_hsync_n/out period: 40.000000
+     Times are relative to the 1st falling edge
+  DEST CLOCK: name: ix7884z49272/combout period: 20.000000
+     Times are relative to the 2nd falling edge
+
+NAME                     GATE                      DELAY    ARRIVAL DIR  FANOUT LEVEL
+reg_q(8)/clk          dffeas                                0.000   up
+reg_q(8)/q            dffeas                      0.232     0.232   up
+vcnt(8)               (net)                       0.240                  11     0  
+ix55169z49271/datac   cycloneive_lcell_comb                 0.472   up
+ix55169z49271/combout cycloneive_lcell_comb       0.348     0.820   up
+nx55169z3             (net)                       0.053                   2     1  
+ix7884z49270/dataa    cycloneive_lcell_comb                 0.873   up
+ix7884z49270/combout  cycloneive_lcell_comb       0.417     1.290   up
+nx7884z2              (net)                       0.053                   2     2  
+ix7884z49269/datab    cycloneive_lcell_comb                 1.343   up
+ix7884z49269/combout  cycloneive_lcell_comb       0.418     1.761   up
+nx7884z1              (net)                       0.040                   1     3  
+U_4_lat_vga_vsync_n/d latch                                 1.801   up
+
+		Initial edge separation:     10.000
+		Source clock delay:      -    0.343
+		Dest clock delay:        +    0.040
+		                        -----------
+		Edge separation:              9.697
+		Setup constraint:        -    0.086
+		                        -----------
+		Data required time:           9.611
+		Data arrival time:       -    1.801   ( 78.57% cell delay, 21.43% net delay )
+		                        -----------
+		Slack:                        7.810
+
+
+
+================================================================================================
+Setup Timing Analysis of ix55169z49270/combout
+
+Setup Slack Path Summary
+
+              Data                                                                                    Data        
+       Setup  Path                                                    Data Start                      End   Logic 
+Index  Slack  Delay       Source Clock             Dest. Clock            Pin         Data End Pin    Edge  Levels
+-----  -----  -----  -----------------------  ---------------------  -------------  ----------------  ----  ------
+  1    8.356  1.255  U_2/reg_vga_hsync_n/out  ix55169z49270/combout  reg_q(10)/clk  U_4_lat_vblank/d  Rise       2
+  2    8.549  1.062  U_2/reg_vga_hsync_n/out  ix55169z49270/combout  reg_q(11)/clk  U_4_lat_vblank/d  Rise       2
+  3    8.751  0.860  U_2/reg_vga_hsync_n/out  ix55169z49270/combout  reg_q(8)/clk   U_4_lat_vblank/d  Rise       1
+  4    8.944  0.667  U_2/reg_vga_hsync_n/out  ix55169z49270/combout  reg_q(9)/clk   U_4_lat_vblank/d  Rise       1
+
+Showing 4 paths found in the design.
+                  CTE Path Report
+
+
+Critical path #1, (path slack = 8.356):, Logic Levels = 2
+
+SOURCE CLOCK: name: U_2/reg_vga_hsync_n/out period: 40.000000
+     Times are relative to the 1st falling edge
+  DEST CLOCK: name: ix55169z49270/combout period: 20.000000
+     Times are relative to the 2nd falling edge
+
+NAME                     GATE                      DELAY    ARRIVAL DIR  FANOUT LEVEL
+reg_q(10)/clk         dffeas                                0.000   up
+reg_q(10)/q           dffeas                      0.232     0.232   up
+vcnt(10)              (net)                       0.102                   5     0  
+ix57253z49272/datac   cycloneive_lcell_comb                 0.334   up
+ix57253z49272/combout cycloneive_lcell_comb       0.348     0.682   up
+nx57253z4             (net)                       0.116                   6     1  
+ix55169z49269/dataa   cycloneive_lcell_comb                 0.798   up
+ix55169z49269/combout cycloneive_lcell_comb       0.417     1.215   up
+nx55169z1             (net)                       0.040                   1     2  
+U_4_lat_vblank/d      latch                                 1.255   up
+
+		Initial edge separation:     10.000
+		Source clock delay:      -    0.343
+		Dest clock delay:        +    0.040
+		                        -----------
+		Edge separation:              9.697
+		Setup constraint:        -    0.086
+		                        -----------
+		Data required time:           9.611
+		Data arrival time:       -    1.255   ( 79.44% cell delay, 20.56% net delay )
+		                        -----------
+		Slack:                        8.356
+
+
+
+================================================================================================
+Setup Timing Analysis of U_2/reg_vga_hsync_n/out
+
+Setup Slack Path Summary
+
+               Data                                                                                    Data        
+       Setup   Path                                                      Data Start                    End   Logic 
+Index  Slack   Delay       Source Clock              Dest. Clock             Pin        Data End Pin   Edge  Levels
+-----  ------  -----  -----------------------  -----------------------  -------------  --------------  ----  ------
+  1    36.062  3.834  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(0)/clk   reg_q(11)/d     Rise      12
+  2    36.248  3.648  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(1)/clk   reg_q(11)/d     Rise      11
+  3    36.549  3.347  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(2)/clk   reg_q(11)/d     Rise      10
+  4    36.765  3.131  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(3)/clk   reg_q(11)/d     Rise       9
+  5    37.006  2.890  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(4)/clk   reg_q(11)/d     Rise       8
+  6    37.222  2.674  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(5)/clk   reg_q(11)/d     Rise       7
+  7    37.482  2.414  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(6)/clk   reg_q(11)/d     Rise       6
+  8    37.677  2.219  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(7)/clk   reg_q(11)/d     Rise       5
+  9    37.790  2.106  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(8)/clk   reg_q(11)/d     Rise       4
+ 10    37.887  1.486  U_2/reg_vga_hsync_n/out  U_2/reg_vga_hsync_n/out  reg_q(10)/clk  reg_q(11)/sclr  Rise       2
+
+                  CTE Path Report
+
+
+Critical path #1, (path slack = 36.062):, Logic Levels = 12
+
+SOURCE CLOCK: name: U_2/reg_vga_hsync_n/out period: 40.000000
+     Times are relative to the 1st falling edge
+  DEST CLOCK: name: U_2/reg_vga_hsync_n/out period: 40.000000
+     Times are relative to the 2nd falling edge
+
+NAME                 GATE                      DELAY    ARRIVAL DIR  FANOUT LEVEL
+reg_q(0)/clk      dffeas                                0.000   up
+reg_q(0)/q        dffeas                      0.232     0.232   up
+vcnt(0)           (net)                       0.240                  11     0  
+ix2_fadd/dataa    cycloneive_lcell_comb                 0.472   up
+ix2_fadd/cout     cycloneive_lcell_comb       0.586     1.058   up
+nx27063z1         (net)                       0.040                   1     1  
+ix6_fadd/cin      cycloneive_lcell_comb                 1.098   up
+ix6_fadd/cout     cycloneive_lcell_comb       0.176     1.274   up
+nx39256z1         (net)                       0.040                   1     2  
+ix10_fadd/cin     cycloneive_lcell_comb                 1.314   up
+ix10_fadd/cout    cycloneive_lcell_comb       0.176     1.490   up
+nx57428z1         (net)                       0.040                   1     3  
+ix14_fadd/cin     cycloneive_lcell_comb                 1.530   up
+ix14_fadd/cout    cycloneive_lcell_comb       0.176     1.706   up
+nx23040z1         (net)                       0.040                   1     4  
+ix18_fadd/cin     cycloneive_lcell_comb                 1.746   up
+ix18_fadd/cout    cycloneive_lcell_comb       0.176     1.922   up
+nx58827z1         (net)                       0.040                   1     5  
+ix22_fadd/cin     cycloneive_lcell_comb                 1.962   up
+ix22_fadd/cout    cycloneive_lcell_comb       0.176     2.138   up
+nx37857z1         (net)                       0.040                   1     6  
+ix26_fadd/cin     cycloneive_lcell_comb                 2.178   up
+ix26_fadd/cout    cycloneive_lcell_comb       0.176     2.354   up
+nx21526z1         (net)                       0.040                   1     7  
+ix30_fadd/cin     cycloneive_lcell_comb                 2.394   up
+ix30_fadd/cout    cycloneive_lcell_comb       0.176     2.570   up
+nx12862z1         (net)                       0.040                   1     8  
+ix34_fadd/cin     cycloneive_lcell_comb                 2.610   up
+ix34_fadd/cout    cycloneive_lcell_comb       0.176     2.786   up
+nx47250z1         (net)                       0.040                   1     9  
+ix38_fadd/cin     cycloneive_lcell_comb                 2.826   up
+ix38_fadd/cout    cycloneive_lcell_comb       0.176     3.002   up
+nx40133z1         (net)                       0.040                   1    10  
+ix53_fadd/cin     cycloneive_lcell_comb                 3.042   up
+ix53_fadd/cout    cycloneive_lcell_comb       0.176     3.218   up
+nx55707z1         (net)                       0.040                   1    11  
+ix55_fadd/cin     cycloneive_lcell_comb                 3.258   up
+ix55_fadd/combout cycloneive_lcell_comb       0.536     3.794   up
+inc_d(11)         (net)                       0.040                   1    12  
+reg_q(11)/d       dffeas                                3.834   up
+
+		Initial edge separation:     40.000
+		Source clock delay:      -    0.343
+		Dest clock delay:        +    0.343
+		                        -----------
+		Edge separation:             40.000
+		Setup constraint:        -    0.104
+		                        -----------
+		Data required time:          39.896
+		Data arrival time:       -    3.834   ( 81.22% cell delay, 18.78% net delay )
+		                        -----------
+		Slack:                       36.062
+
+
+
+================================================================================================
+                   Input Delay Report
+
+	Input                  Clock Name                            Slack (ns)
+	-----                  ----------                            ----------
+	No input delay constraints.
+
+
+================================================================================================
+                   Output Delay Report
+
+	Output                 Clock Name                            Slack (ns)
+	------                 ----------                            ----------
+	No output delay constraints.

@@ -1,0 +1,35 @@
+#
+#
+# Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+# 
+# Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+#            Portions copyright 1991-2008 Compuware Corporation
+#                      UNPUBLISHED, LICENSED SOFTWARE.
+#           CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+#         PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+# 
+# Running on Linux simel521@muxen1-102.ad.liu.se #1 SMP Sun Nov 29 19:55:47 EST 2026 4.18.0-553.191.1.el8_10.x86_64 x86_64
+# 
+#                                  NOTICE
+#
+# This source code belongs to Mentor Graphics Corporation.  It is considered
+# trade secret and is not to be divulged or used by parties who have not
+# received written authorization from the owner.
+#
+#
+# Date : Tue Dec  1 16:36:26 2026
+# Designer : simel521
+#
+#<PROJFILE format='0'>
+error "Error: This file can only be used with Precision version 2003c or later." "load_project failed" E_NEW_PROJECT
+#</PROJFILE>
+#<OBJ name='project' version='0'>
+#  <PROP key='defimpl' type='ESVT_STRING' value='top_view_struct' />
+#  <PROP key='usetempdir' type='ESVT_BOOL' value='false' />
+#  <OBJ name='impl' version='0'>
+#    <PROP key='name' type='ESVT_STRING' value='top_view_struct' />
+#    <PROP key='comment' type='ESVT_STRING' value='' />
+#    <PROP key='basename' type='ESVT_STRING' value='' />
+#    <PROP key='impltype' type='ESVT_STRING' value='default' />
+#  </OBJ>
+#</OBJ>

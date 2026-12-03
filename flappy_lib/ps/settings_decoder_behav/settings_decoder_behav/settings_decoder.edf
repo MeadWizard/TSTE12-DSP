@@ -1,0 +1,700 @@
+(edif settings_decoder 
+ (edifVersion 2 0 0)
+ (edifLevel 0)
+ (keywordMap (keywordLevel 0))
+ (status 
+  (written 
+   (timestamp 2026 12 01 12 53 09)
+   (program "Precision RTL Synthesis" (version "64-bit 2021.1.0.4"))
+   (author "Mentor Graphics Corporation")))
+ (external cycloneive 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell GND (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port Y (direction OUTPUT)))))
+  (cell cycloneive_io_ibuf (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port i (direction INPUT))
+     (port ibar (direction INPUT))
+     (port o (direction OUTPUT)))))
+  (cell cycloneive_io_obuf (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port i (direction INPUT))
+     (port oe (direction INPUT))
+     (port (array (rename seriesterminationcontrol "seriesterminationcontrol(15:0)") 16 )(direction INPUT))
+     (port devoe (direction INPUT))
+     (port o (direction OUTPUT))
+     (port obar (direction OUTPUT)))))
+  (cell VCC (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port Y (direction OUTPUT)))))
+  (cell dffeas (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port d (direction INPUT))
+     (port clk (direction INPUT))
+     (port ena (direction INPUT))
+     (port clrn (direction INPUT))
+     (port prn (direction INPUT))
+     (port aload (direction INPUT))
+     (port asdata (direction INPUT))
+     (port sclr (direction INPUT))
+     (port sload (direction INPUT))
+     (port q (direction OUTPUT)))))
+  (cell NOT (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port IN1 (direction INPUT))
+     (port Y (direction OUTPUT)))))
+  (cell cycloneive_lcell_comb (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port dataa (direction INPUT))
+     (port datab (direction INPUT))
+     (port datac (direction INPUT))
+     (port datad (direction INPUT))
+     (port cin (direction INPUT))
+     (port combout (direction OUTPUT))
+     (port cout (direction OUTPUT))))))
+ (library flappy_lib 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell settings_decoder (cellType GENERIC)
+   (view behav  (viewType NETLIST)
+    (interface 
+     (port (array (rename scancode "scancode(7:0)") 8 )(direction INPUT))
+     (port scancode_enable (direction INPUT))
+     (port filter_enable_setting (direction OUTPUT))
+     (port (array (rename frequency_setting "frequency_setting(15:0)") 16 )(direction OUTPUT))
+     (port peak_average_enable_setting (direction OUTPUT))
+     (port (array (rename volume_setting "volume_setting(3:0)") 4 )(direction OUTPUT))
+     (port fpga_clk (direction INPUT)
+      (property INFF (string "FALSE")))
+     (port reset (direction INPUT)))
+    (property DESIGN_IS_RTL (string "NO"))
+    (contents 
+     (instance filter_enable_setting (viewRef NETLIST  (cellRef GND (libraryRef cycloneive ))))
+     (instance scancode_ibuf_7_ (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance scancode_ibuf_6_ (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance scancode_ibuf_5_ (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance scancode_ibuf_4_ (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance scancode_ibuf_3_ (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance scancode_ibuf_2_ (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance scancode_ibuf_1_ (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance scancode_ibuf_0_ (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance scancode_enable_ibuf (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance fpga_clk_ibuf (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance reset_ibuf (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance filter_enable_setting_obuf (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_15_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_14_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_13_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_12_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_11_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_10_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_9_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_8_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_7_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance frequency_setting_obuf_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance peak_average_enable_setting_obuf (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance volume_setting_obuf_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance volume_setting_obuf_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance volume_setting_obuf_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance volume_setting_obuf_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance ps_vcc (viewRef NETLIST  (cellRef VCC (libraryRef cycloneive ))))
+     (instance reg_volume_setting_3_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property synch_mode (string "off"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa")))
+     (instance ix46816z16951 (viewRef NETLIST  (cellRef NOT (libraryRef cycloneive ))))
+     (instance reg_volume_setting_2_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property synch_mode (string "off"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa")))
+     (instance reg_volume_setting_1_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property synch_mode (string "off"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa")))
+     (instance reg_volume_setting_0_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property synch_mode (string "off"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa")))
+     (instance reg_peak_average (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property synch_mode (string "off"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa")))
+     (instance ix33342z49271 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "f0e0")))
+     (instance ix46816z49288 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0004")))
+     (instance ix46816z49277 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0008")))
+     (instance ix46816z49272 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0004")))
+     (instance ix46816z49286 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "4000")))
+     (instance ix35336z49272 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0f00")))
+     (instance ix46816z49287 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "00f0")))
+     (instance ix46816z49293 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "000f")))
+     (instance ix46816z49276 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "00c0")))
+     (instance ix46816z49275 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "000f")))
+     (instance ix46816z49273 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "4000")))
+     (instance ix46816z49274 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0f00")))
+     (instance ix33342z49270 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "c000")))
+     (instance ix35336z49271 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "3000")))
+     (instance ix33342z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "eca0")))
+     (instance ix34339z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "babb")))
+     (instance ix35336z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "fffe")))
+     (instance ix36333z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "88a8")))
+     (instance ix46816z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "ff0c")))
+     (instance ix46816z49290 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "eaaa")))
+     (instance ix46816z49285 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0040")))
+     (instance ix46816z49283 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0100")))
+     (instance ix34339z49270 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "3c0c")))
+     (instance ix35336z49270 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0002")))
+     (instance ix36333z49270 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "4f33")))
+     (instance ix46816z49289 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "4044")))
+     (instance ix33342z49273 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "002a")))
+     (instance ix46816z49284 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "c000")))
+     (instance ix46816z49280 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "fefc")))
+     (instance ix46816z49282 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0200")))
+     (instance ix46816z49291 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "8000")))
+     (instance ix46816z49281 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0080")))
+     (instance ix46816z49271 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "c000")))
+     (instance ix46816z49279 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0030")))
+     (instance ix46816z49278 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0c00")))
+     (instance ix46816z49292 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "00f0")))
+     (instance ix46816z49270 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0001")))
+     (instance ix33342z49272 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "f8f0")))
+     (net scancode_7_ 
+      (joined 
+       (portRef (member scancode 0))
+       (portRef i (instanceRef scancode_ibuf_7_ ))))
+     (net scancode_6_ 
+      (joined 
+       (portRef (member scancode 1))
+       (portRef i (instanceRef scancode_ibuf_6_ ))))
+     (net scancode_5_ 
+      (joined 
+       (portRef (member scancode 2))
+       (portRef i (instanceRef scancode_ibuf_5_ ))))
+     (net scancode_4_ 
+      (joined 
+       (portRef (member scancode 3))
+       (portRef i (instanceRef scancode_ibuf_4_ ))))
+     (net scancode_3_ 
+      (joined 
+       (portRef (member scancode 4))
+       (portRef i (instanceRef scancode_ibuf_3_ ))))
+     (net scancode_2_ 
+      (joined 
+       (portRef (member scancode 5))
+       (portRef i (instanceRef scancode_ibuf_2_ ))))
+     (net scancode_1_ 
+      (joined 
+       (portRef (member scancode 6))
+       (portRef i (instanceRef scancode_ibuf_1_ ))))
+     (net scancode_0_ 
+      (joined 
+       (portRef (member scancode 7))
+       (portRef i (instanceRef scancode_ibuf_0_ ))))
+     (net scancode_enable 
+      (joined 
+       (portRef scancode_enable )
+       (portRef i (instanceRef scancode_enable_ibuf ))))
+     (net peak_average_enable_setting_dup_0 
+      (joined 
+       (portRef q (instanceRef reg_peak_average ))
+       (portRef i (instanceRef peak_average_enable_setting_obuf ))
+       (portRef datad (instanceRef ix46816z49270 ))))
+     (net volume_setting_dup_0_3_ 
+      (joined 
+       (portRef q (instanceRef reg_volume_setting_3_ ))
+       (portRef i (instanceRef volume_setting_obuf_3_ ))))
+     (net volume_setting_dup_0_2_ 
+      (joined 
+       (portRef q (instanceRef reg_volume_setting_2_ ))
+       (portRef i (instanceRef volume_setting_obuf_2_ ))))
+     (net volume_setting_dup_0_1_ 
+      (joined 
+       (portRef q (instanceRef reg_volume_setting_1_ ))
+       (portRef i (instanceRef volume_setting_obuf_1_ ))))
+     (net volume_setting_dup_0_0_ 
+      (joined 
+       (portRef q (instanceRef reg_volume_setting_0_ ))
+       (portRef i (instanceRef volume_setting_obuf_0_ ))))
+     (net fpga_clk 
+      (joined 
+       (portRef fpga_clk )
+       (portRef i (instanceRef fpga_clk_ibuf ))))
+     (net reset 
+      (joined 
+       (portRef reset )
+       (portRef i (instanceRef reset_ibuf ))))
+     (net scancode_int_7_ 
+      (joined 
+       (portRef o (instanceRef scancode_ibuf_7_ ))
+       (portRef datad (instanceRef ix46816z49272 ))
+       (portRef datad (instanceRef ix46816z49276 ))
+       (portRef datad (instanceRef ix46816z49281 ))
+       (portRef datad (instanceRef ix46816z49279 ))
+       (portRef datad (instanceRef ix46816z49292 ))))
+     (net scancode_int_6_ 
+      (joined 
+       (portRef o (instanceRef scancode_ibuf_6_ ))
+       (portRef datac (instanceRef ix46816z49272 ))
+       (portRef datad (instanceRef ix46816z49293 ))
+       (portRef datad (instanceRef ix46816z49274 ))
+       (portRef datac (instanceRef ix33342z49269 ))
+       (portRef datad (instanceRef ix34339z49269 ))
+       (portRef datad (instanceRef ix36333z49269 ))
+       (portRef datad (instanceRef ix46816z49285 ))
+       (portRef datad (instanceRef ix35336z49270 ))
+       (portRef datac (instanceRef ix46816z49282 ))
+       (portRef datad (instanceRef ix46816z49278 ))))
+     (net scancode_int_5_ 
+      (joined 
+       (portRef o (instanceRef scancode_ibuf_5_ ))
+       (portRef datad (instanceRef ix46816z49287 ))
+       (portRef dataa (instanceRef ix46816z49273 ))
+       (portRef datad (instanceRef ix35336z49271 ))
+       (portRef datab (instanceRef ix33342z49269 ))
+       (portRef datad (instanceRef ix46816z49283 ))
+       (portRef datad (instanceRef ix34339z49270 ))
+       (portRef datad (instanceRef ix36333z49270 ))
+       (portRef datad (instanceRef ix46816z49291 ))
+       (portRef datac (instanceRef ix46816z49281 ))
+       (portRef datac (instanceRef ix46816z49271 ))
+       (portRef datac (instanceRef ix46816z49278 ))
+       (portRef datab (instanceRef ix33342z49272 ))))
+     (net scancode_int_4_ 
+      (joined 
+       (portRef o (instanceRef scancode_ibuf_4_ ))
+       (portRef datad (instanceRef ix46816z49277 ))
+       (portRef datab (instanceRef ix46816z49286 ))
+       (portRef datad (instanceRef ix35336z49272 ))
+       (portRef datad (instanceRef ix46816z49275 ))
+       (portRef datad (instanceRef ix33342z49270 ))
+       (portRef datac (instanceRef ix35336z49271 ))
+       (portRef datac (instanceRef ix34339z49269 ))
+       (portRef datac (instanceRef ix36333z49269 ))
+       (portRef datac (instanceRef ix46816z49285 ))
+       (portRef datac (instanceRef ix46816z49283 ))
+       (portRef datac (instanceRef ix34339z49270 ))
+       (portRef datac (instanceRef ix35336z49270 ))
+       (portRef datac (instanceRef ix36333z49270 ))
+       (portRef datac (instanceRef ix46816z49284 ))))
+     (net scancode_int_3_ 
+      (joined 
+       (portRef o (instanceRef scancode_ibuf_3_ ))
+       (portRef datac (instanceRef ix46816z49277 ))
+       (portRef datac (instanceRef ix46816z49287 ))
+       (portRef datac (instanceRef ix33342z49270 ))
+       (portRef datab (instanceRef ix35336z49271 ))
+       (portRef datab (instanceRef ix46816z49285 ))
+       (portRef datab (instanceRef ix46816z49283 ))
+       (portRef datab (instanceRef ix34339z49270 ))
+       (portRef datab (instanceRef ix35336z49270 ))
+       (portRef datab (instanceRef ix36333z49270 ))
+       (portRef datac (instanceRef ix46816z49289 ))
+       (portRef datab (instanceRef ix33342z49273 ))))
+     (net scancode_int_2_ 
+      (joined 
+       (portRef o (instanceRef scancode_ibuf_2_ ))
+       (portRef datab (instanceRef ix46816z49272 ))
+       (portRef datac (instanceRef ix46816z49276 ))
+       (portRef datab (instanceRef ix46816z49281 ))
+       (portRef datac (instanceRef ix46816z49279 ))
+       (portRef datac (instanceRef ix46816z49292 ))))
+     (net scancode_int_1_ 
+      (joined 
+       (portRef o (instanceRef scancode_ibuf_1_ ))
+       (portRef dataa (instanceRef ix46816z49286 ))
+       (portRef datac (instanceRef ix35336z49272 ))
+       (portRef datac (instanceRef ix46816z49293 ))
+       (portRef datac (instanceRef ix46816z49275 ))
+       (portRef datac (instanceRef ix46816z49274 ))
+       (portRef datab (instanceRef ix33342z49270 ))
+       (portRef dataa (instanceRef ix33342z49269 ))
+       (portRef datab (instanceRef ix34339z49269 ))
+       (portRef datab (instanceRef ix36333z49269 ))
+       (portRef dataa (instanceRef ix46816z49285 ))
+       (portRef dataa (instanceRef ix46816z49283 ))
+       (portRef dataa (instanceRef ix35336z49270 ))
+       (portRef dataa (instanceRef ix36333z49270 ))
+       (portRef datab (instanceRef ix46816z49284 ))
+       (portRef datab (instanceRef ix46816z49282 ))
+       (portRef datab (instanceRef ix46816z49271 ))
+       (portRef datab (instanceRef ix46816z49278 ))
+       (portRef dataa (instanceRef ix33342z49272 ))))
+     (net scancode_int_0_ 
+      (joined 
+       (portRef o (instanceRef scancode_ibuf_0_ ))
+       (portRef dataa (instanceRef ix46816z49272 ))
+       (portRef datab (instanceRef ix46816z49276 ))
+       (portRef datac (instanceRef ix46816z49291 ))
+       (portRef dataa (instanceRef ix46816z49281 ))
+       (portRef datab (instanceRef ix46816z49279 ))))
+     (net scancode_enable_int 
+      (joined 
+       (portRef o (instanceRef scancode_enable_ibuf ))
+       (portRef datab (instanceRef ix46816z49289 ))
+       (portRef dataa (instanceRef ix33342z49273 ))))
+     (net fpga_clk_int 
+      (joined 
+       (portRef o (instanceRef fpga_clk_ibuf ))
+       (portRef clk (instanceRef reg_volume_setting_3_ ))
+       (portRef clk (instanceRef reg_volume_setting_2_ ))
+       (portRef clk (instanceRef reg_volume_setting_1_ ))
+       (portRef clk (instanceRef reg_volume_setting_0_ ))
+       (portRef clk (instanceRef reg_peak_average ))))
+     (net reset_int 
+      (joined 
+       (portRef o (instanceRef reset_ibuf ))
+       (portRef IN1 (instanceRef ix46816z16951 ))))
+     (net filter_enable_setting 
+      (joined 
+       (portRef filter_enable_setting )
+       (portRef o (instanceRef filter_enable_setting_obuf ))))
+     (net frequency_setting_15_ 
+      (joined 
+       (portRef (member frequency_setting 0))
+       (portRef o (instanceRef frequency_setting_obuf_15_ ))))
+     (net frequency_setting_14_ 
+      (joined 
+       (portRef (member frequency_setting 1))
+       (portRef o (instanceRef frequency_setting_obuf_14_ ))))
+     (net frequency_setting_13_ 
+      (joined 
+       (portRef (member frequency_setting 2))
+       (portRef o (instanceRef frequency_setting_obuf_13_ ))))
+     (net frequency_setting_12_ 
+      (joined 
+       (portRef (member frequency_setting 3))
+       (portRef o (instanceRef frequency_setting_obuf_12_ ))))
+     (net frequency_setting_11_ 
+      (joined 
+       (portRef (member frequency_setting 4))
+       (portRef o (instanceRef frequency_setting_obuf_11_ ))))
+     (net frequency_setting_10_ 
+      (joined 
+       (portRef (member frequency_setting 5))
+       (portRef o (instanceRef frequency_setting_obuf_10_ ))))
+     (net frequency_setting_9_ 
+      (joined 
+       (portRef (member frequency_setting 6))
+       (portRef o (instanceRef frequency_setting_obuf_9_ ))))
+     (net frequency_setting_8_ 
+      (joined 
+       (portRef (member frequency_setting 7))
+       (portRef o (instanceRef frequency_setting_obuf_8_ ))))
+     (net frequency_setting_7_ 
+      (joined 
+       (portRef (member frequency_setting 8))
+       (portRef o (instanceRef frequency_setting_obuf_7_ ))))
+     (net frequency_setting_6_ 
+      (joined 
+       (portRef (member frequency_setting 9))
+       (portRef o (instanceRef frequency_setting_obuf_6_ ))))
+     (net frequency_setting_5_ 
+      (joined 
+       (portRef (member frequency_setting 10))
+       (portRef o (instanceRef frequency_setting_obuf_5_ ))))
+     (net frequency_setting_4_ 
+      (joined 
+       (portRef (member frequency_setting 11))
+       (portRef o (instanceRef frequency_setting_obuf_4_ ))))
+     (net frequency_setting_3_ 
+      (joined 
+       (portRef (member frequency_setting 12))
+       (portRef o (instanceRef frequency_setting_obuf_3_ ))))
+     (net frequency_setting_2_ 
+      (joined 
+       (portRef (member frequency_setting 13))
+       (portRef o (instanceRef frequency_setting_obuf_2_ ))))
+     (net frequency_setting_1_ 
+      (joined 
+       (portRef (member frequency_setting 14))
+       (portRef o (instanceRef frequency_setting_obuf_1_ ))))
+     (net frequency_setting_0_ 
+      (joined 
+       (portRef (member frequency_setting 15))
+       (portRef o (instanceRef frequency_setting_obuf_0_ ))))
+     (net peak_average_enable_setting 
+      (joined 
+       (portRef peak_average_enable_setting )
+       (portRef o (instanceRef peak_average_enable_setting_obuf ))))
+     (net volume_setting_3_ 
+      (joined 
+       (portRef (member volume_setting 0))
+       (portRef o (instanceRef volume_setting_obuf_3_ ))))
+     (net volume_setting_2_ 
+      (joined 
+       (portRef (member volume_setting 1))
+       (portRef o (instanceRef volume_setting_obuf_2_ ))))
+     (net volume_setting_1_ 
+      (joined 
+       (portRef (member volume_setting 2))
+       (portRef o (instanceRef volume_setting_obuf_1_ ))))
+     (net volume_setting_0_ 
+      (joined 
+       (portRef (member volume_setting 3))
+       (portRef o (instanceRef volume_setting_obuf_0_ ))))
+     (net filter_enable_setting_dup_0 
+      (joined 
+       (portRef Y (instanceRef filter_enable_setting ))
+       (portRef i (instanceRef filter_enable_setting_obuf ))
+       (portRef i (instanceRef frequency_setting_obuf_15_ ))
+       (portRef i (instanceRef frequency_setting_obuf_14_ ))
+       (portRef i (instanceRef frequency_setting_obuf_13_ ))
+       (portRef i (instanceRef frequency_setting_obuf_12_ ))
+       (portRef i (instanceRef frequency_setting_obuf_11_ ))
+       (portRef i (instanceRef frequency_setting_obuf_10_ ))
+       (portRef i (instanceRef frequency_setting_obuf_9_ ))
+       (portRef i (instanceRef frequency_setting_obuf_8_ ))
+       (portRef i (instanceRef frequency_setting_obuf_7_ ))
+       (portRef i (instanceRef frequency_setting_obuf_6_ ))
+       (portRef i (instanceRef frequency_setting_obuf_5_ ))
+       (portRef i (instanceRef frequency_setting_obuf_4_ ))
+       (portRef i (instanceRef frequency_setting_obuf_3_ ))
+       (portRef i (instanceRef frequency_setting_obuf_2_ ))
+       (portRef i (instanceRef frequency_setting_obuf_1_ ))
+       (portRef i (instanceRef frequency_setting_obuf_0_ ))
+       (portRef asdata (instanceRef reg_volume_setting_3_ ))
+       (portRef asdata (instanceRef reg_volume_setting_2_ ))
+       (portRef asdata (instanceRef reg_volume_setting_1_ ))
+       (portRef asdata (instanceRef reg_volume_setting_0_ ))
+       (portRef asdata (instanceRef reg_peak_average ))))
+     (net nx33342z3 
+      (joined 
+       (portRef combout (instanceRef ix33342z49271 ))
+       (portRef ena (instanceRef reg_volume_setting_3_ ))
+       (portRef ena (instanceRef reg_volume_setting_2_ ))
+       (portRef ena (instanceRef reg_volume_setting_1_ ))
+       (portRef ena (instanceRef reg_volume_setting_0_ ))))
+     (net nx46816z20 
+      (joined 
+       (portRef combout (instanceRef ix46816z49288 ))
+       (portRef ena (instanceRef reg_peak_average ))))
+     (net nx46816z9 
+      (joined 
+       (portRef combout (instanceRef ix46816z49277 ))
+       (portRef datad (instanceRef ix33342z49271 ))
+       (portRef datad (instanceRef ix46816z49288 ))
+       (portRef datac (instanceRef ix46816z49270 ))))
+     (net nx46816z4 
+      (joined 
+       (portRef combout (instanceRef ix46816z49272 ))
+       (portRef datad (instanceRef ix46816z49286 ))
+       (portRef datad (instanceRef ix46816z49284 ))
+       (portRef datad (instanceRef ix46816z49271 ))
+       (portRef datad (instanceRef ix33342z49272 ))))
+     (net nx46816z18 
+      (joined 
+       (portRef combout (instanceRef ix46816z49286 ))
+       (portRef datad (instanceRef ix46816z49269 ))
+       (portRef datad (instanceRef ix33342z49273 ))))
+     (net nx35336z4 
+      (joined 
+       (portRef combout (instanceRef ix35336z49272 ))
+       (portRef datad (instanceRef ix35336z49269 ))))
+     (net nx46816z19 
+      (joined 
+       (portRef combout (instanceRef ix46816z49287 ))
+       (portRef datac (instanceRef ix46816z49286 ))
+       (portRef datac (instanceRef ix35336z49269 ))))
+     (net nx46816z25 
+      (joined 
+       (portRef combout (instanceRef ix46816z49293 ))
+       (portRef datad (instanceRef ix46816z49290 ))))
+     (net nx46816z8 
+      (joined 
+       (portRef combout (instanceRef ix46816z49276 ))
+       (portRef datad (instanceRef ix46816z49273 ))
+       (portRef datac (instanceRef ix46816z49290 ))
+       (portRef datad (instanceRef ix46816z49282 ))))
+     (net nx46816z7 
+      (joined 
+       (portRef combout (instanceRef ix46816z49275 ))
+       (portRef datac (instanceRef ix46816z49273 ))))
+     (net nx46816z5 
+      (joined 
+       (portRef combout (instanceRef ix46816z49273 ))
+       (portRef datad (instanceRef ix46816z49289 ))
+       (portRef datac (instanceRef ix33342z49273 ))
+       (portRef datab (instanceRef ix46816z49270 ))
+       (portRef datac (instanceRef ix33342z49272 ))))
+     (net nx46816z6 
+      (joined 
+       (portRef combout (instanceRef ix46816z49274 ))
+       (portRef datab (instanceRef ix46816z49273 ))))
+     (net nx33342z2 
+      (joined 
+       (portRef combout (instanceRef ix33342z49270 ))
+       (portRef datad (instanceRef ix33342z49269 ))))
+     (net nx35336z3 
+      (joined 
+       (portRef combout (instanceRef ix35336z49271 ))
+       (portRef datab (instanceRef ix35336z49269 ))))
+     (net nx33342z1 
+      (joined 
+       (portRef combout (instanceRef ix33342z49269 ))
+       (portRef d (instanceRef reg_volume_setting_3_ ))))
+     (net nx34339z1 
+      (joined 
+       (portRef combout (instanceRef ix34339z49269 ))
+       (portRef d (instanceRef reg_volume_setting_2_ ))))
+     (net nx35336z1 
+      (joined 
+       (portRef combout (instanceRef ix35336z49269 ))
+       (portRef d (instanceRef reg_volume_setting_1_ ))))
+     (net nx36333z1 
+      (joined 
+       (portRef combout (instanceRef ix36333z49269 ))
+       (portRef d (instanceRef reg_volume_setting_0_ ))))
+     (net nx46816z1 
+      (joined 
+       (portRef combout (instanceRef ix46816z49269 ))
+       (portRef d (instanceRef reg_peak_average ))))
+     (net nx46816z22 
+      (joined 
+       (portRef combout (instanceRef ix46816z49290 ))
+       (portRef datac (instanceRef ix46816z49288 ))))
+     (net nx46816z17 
+      (joined 
+       (portRef combout (instanceRef ix46816z49285 ))
+       (portRef datad (instanceRef ix46816z49280 ))
+       (portRef datab (instanceRef ix46816z49291 ))))
+     (net nx46816z15 
+      (joined 
+       (portRef combout (instanceRef ix46816z49283 ))
+       (portRef datab (instanceRef ix46816z49290 ))
+       (portRef dataa (instanceRef ix46816z49282 ))))
+     (net nx34339z2 
+      (joined 
+       (portRef combout (instanceRef ix34339z49270 ))
+       (portRef dataa (instanceRef ix34339z49269 ))))
+     (net nx35336z2 
+      (joined 
+       (portRef combout (instanceRef ix35336z49270 ))
+       (portRef dataa (instanceRef ix35336z49269 ))))
+     (net nx36333z2 
+      (joined 
+       (portRef combout (instanceRef ix36333z49270 ))
+       (portRef dataa (instanceRef ix36333z49269 ))))
+     (net nx46816z21 
+      (joined 
+       (portRef combout (instanceRef ix46816z49289 ))
+       (portRef datab (instanceRef ix46816z49288 ))))
+     (net nx33342z5 
+      (joined 
+       (portRef combout (instanceRef ix33342z49273 ))
+       (portRef datac (instanceRef ix33342z49271 ))))
+     (net nx46816z16 
+      (joined 
+       (portRef combout (instanceRef ix46816z49284 ))
+       (portRef dataa (instanceRef ix46816z49289 ))
+       (portRef datac (instanceRef ix46816z49280 ))))
+     (net nx46816z12 
+      (joined 
+       (portRef combout (instanceRef ix46816z49280 ))
+       (portRef datab (instanceRef ix33342z49271 ))
+       (portRef datac (instanceRef ix46816z49269 ))))
+     (net nx46816z14 
+      (joined 
+       (portRef combout (instanceRef ix46816z49282 ))
+       (portRef datab (instanceRef ix46816z49280 ))))
+     (net nx46816z23 
+      (joined 
+       (portRef combout (instanceRef ix46816z49291 ))
+       (portRef dataa (instanceRef ix46816z49290 ))))
+     (net nx46816z13 
+      (joined 
+       (portRef combout (instanceRef ix46816z49281 ))
+       (portRef dataa (instanceRef ix46816z49280 ))))
+     (net nx46816z3 
+      (joined 
+       (portRef combout (instanceRef ix46816z49271 ))
+       (portRef dataa (instanceRef ix46816z49288 ))
+       (portRef dataa (instanceRef ix46816z49270 ))))
+     (net nx46816z11 
+      (joined 
+       (portRef combout (instanceRef ix46816z49279 ))
+       (portRef datab (instanceRef ix46816z49277 ))))
+     (net nx46816z10 
+      (joined 
+       (portRef combout (instanceRef ix46816z49278 ))
+       (portRef dataa (instanceRef ix46816z49277 ))))
+     (net nx46816z24 
+      (joined 
+       (portRef combout (instanceRef ix46816z49292 ))
+       (portRef dataa (instanceRef ix46816z49291 ))))
+     (net nx46816z2 
+      (joined 
+       (portRef combout (instanceRef ix46816z49270 ))
+       (portRef datab (instanceRef ix46816z49269 ))))
+     (net nx33342z4 
+      (joined 
+       (portRef combout (instanceRef ix33342z49272 ))
+       (portRef dataa (instanceRef ix33342z49271 ))))
+     (net nx46816z27 
+      (joined 
+       (portRef Y (instanceRef ps_vcc ))
+       (portRef prn (instanceRef reg_volume_setting_3_ ))
+       (portRef prn (instanceRef reg_volume_setting_2_ ))
+       (portRef prn (instanceRef reg_volume_setting_1_ ))
+       (portRef prn (instanceRef reg_volume_setting_0_ ))
+       (portRef prn (instanceRef reg_peak_average ))))
+     (net nx46816z26 
+      (joined 
+       (portRef Y (instanceRef ix46816z16951 ))
+       (portRef clrn (instanceRef reg_volume_setting_3_ ))
+       (portRef clrn (instanceRef reg_volume_setting_2_ ))
+       (portRef clrn (instanceRef reg_volume_setting_1_ ))
+       (portRef clrn (instanceRef reg_volume_setting_0_ ))
+       (portRef clrn (instanceRef reg_peak_average ))))))))
+ (design settings_decoder (cellRef settings_decoder (libraryRef flappy_lib ))))

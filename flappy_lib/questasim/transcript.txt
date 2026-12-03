@@ -1,0 +1,210 @@
+# vsim -f hds_args.tmp -no_autoacc -foreign "hdsInit /sw/mentor/hds_2024.1/resources/downstream/modelsim/ModelSim_64Bit.dll" -pli ""/sw/mentor/hds_2024.1/resources/downstream/modelsim/ModelSim_64Bit.dll"" 
+# Start time: 15:59:11 on Dec 01,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.settings_decoder_tb(struct)#1
+# Loading work.keyboard_decoder(behav)#1
+# Loading work.settings_decoder(behav)#1
+# Loading work.settings_generate(behav)#1
+# Loading work.settings_verify(behav)#1
+# Loading /sw/mentor/hds_2024.1/resources/downstream/modelsim/ModelSim_64Bit.dll
+add wave -position insertpoint  \
+sim:/settings_decoder_tb/filter_enable_setting \
+sim:/settings_decoder_tb/fpga_clk \
+sim:/settings_decoder_tb/frequency_setting \
+sim:/settings_decoder_tb/kb_clk \
+sim:/settings_decoder_tb/kb_data \
+sim:/settings_decoder_tb/peak_average_enable_setting \
+sim:/settings_decoder_tb/reset \
+sim:/settings_decoder_tb/scancode \
+sim:/settings_decoder_tb/scancode_enable \
+sim:/settings_decoder_tb/volume_setting
+run
+# ** Note: filter enable reset ok!
+#    Time: 40 ns  Iteration: 0  Instance: /settings_decoder_tb/U_3
+# ** Note: frequency reset ok!
+#    Time: 40 ns  Iteration: 0  Instance: /settings_decoder_tb/U_3
+# ** Note: peak_average_enable reset ok!
+#    Time: 40 ns  Iteration: 0  Instance: /settings_decoder_tb/U_3
+# ** Error: volume reset failed... >:(
+#    Time: 40 ns  Iteration: 0  Instance: /settings_decoder_tb/U_3
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# ** Error: Key1 test Failed... >:(
+#    Time: 1030 ns  Iteration: 1  Instance: /settings_decoder_tb/U_3
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# ** Error: Key2 test Failed... >:(
+#    Time: 2110 ns  Iteration: 1  Instance: /settings_decoder_tb/U_3
+# ** Note: All tests done, stopping simulation.
+#    Time: 2110 ns  Iteration: 1  Instance: /settings_decoder_tb/U_3
+# 0
+# 
+# hds_restart
+restart -force
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.settings_decoder_tb(struct)#1
+# Loading work.keyboard_decoder(behav)#1
+# Loading work.settings_decoder(behav)#1
+# Loading work.settings_generate(behav)#1
+# Loading work.settings_verify(behav)#1
+# Loading /sw/mentor/hds_2024.1/resources/downstream/modelsim/ModelSim_64Bit.dll
+run
+# ** Note: filter enable reset ok!
+#    Time: 40 ns  Iteration: 0  Instance: /settings_decoder_tb/U_3
+# ** Note: frequency reset ok!
+#    Time: 40 ns  Iteration: 0  Instance: /settings_decoder_tb/U_3
+# ** Note: peak_average_enable reset ok!
+#    Time: 40 ns  Iteration: 0  Instance: /settings_decoder_tb/U_3
+# ** Note: volume reset ok!
+#    Time: 40 ns  Iteration: 0  Instance: /settings_decoder_tb/U_3
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# ** Note: Key1 test ok!
+#    Time: 1030 ns  Iteration: 1  Instance: /settings_decoder_tb/U_3
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+run
+# ** Error: Key2 test Failed... >:(
+#    Time: 2110 ns  Iteration: 1  Instance: /settings_decoder_tb/U_3
+# ** Note: All tests done, stopping simulation.
+#    Time: 2110 ns  Iteration: 1  Instance: /settings_decoder_tb/U_3
+# 0
+# 
+run
+# 0
+# 
+run
+# 0
+# 
+# End time: 16:28:25 on Dec 01,2026, Elapsed time: 0:29:14
+# Errors: 1, Warnings: 1

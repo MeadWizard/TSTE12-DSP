@@ -1,0 +1,10 @@
+8:-out_dir
+109:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/volume_controller_behav/volume_controller_behav//rtlc.out
+10:-pipe_flow
+4:-vhf
+120:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/volume_controller_behav/volume_controller_behav//hdlAnalyze_vhdlfile
+25:-comment_transoff_regions
+13:-lib_map_file
+109:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/volume_controller_behav/volume_controller_behav//.jaguarc
+136:+incdir+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/volume_controller_behav
+17:+define+synthesis

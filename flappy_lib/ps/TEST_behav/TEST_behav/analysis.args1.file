@@ -1,0 +1,10 @@
+8:-out_dir
+83:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/TEST_behav/TEST_behav//rtlc.out
+10:-pipe_flow
+4:-vhf
+94:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/TEST_behav/TEST_behav//hdlAnalyze_vhdlfile
+25:-comment_transoff_regions
+13:-lib_map_file
+83:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/TEST_behav/TEST_behav//.jaguarc
+123:+incdir+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/TEST_behav
+17:+define+synthesis

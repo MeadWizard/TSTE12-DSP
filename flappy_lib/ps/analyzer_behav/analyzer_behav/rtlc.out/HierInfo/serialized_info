@@ -1,0 +1,4 @@
+22 serialization::archive 18 0 1 0
+0 0 0 1 16 0 0 0 26 flappy_lib.analyzer(behav) 3 1 0
+1 26 flappy_lib.analyzer(behav) 29 flappy_lib.analyzer(behav)__0 8 _no_attr 26 flappy_lib.analyzer(behav) 79 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/average_analyzer_behav.vhd 14 0 0 1 16 0 0 0 29 flappy_lib.analyzer(behav)__0 6 1 0
+2 29 flappy_lib.analyzer(behav)__0 0 0 0 16 0 0 0 0 16 0 0

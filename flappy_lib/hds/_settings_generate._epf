@@ -1,0 +1,2 @@
+DEFAULT_FILE atom stimuli_tb_behav.vhd
+DEFAULT_ARCHITECTURE atom behav

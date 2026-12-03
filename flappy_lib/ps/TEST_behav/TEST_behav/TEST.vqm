@@ -1,0 +1,62 @@
+//
+// Verilog description for cell TEST, 
+// Thu Nov 26 12:05:08 2026
+//
+// Precision RTL Synthesis, 64-bit 2021.1.0.4//
+
+
+module TEST ( average_volume_left, average_volume_right ) ;
+
+    output [9:0]average_volume_left ;
+    output [9:0]average_volume_right ;
+
+    wire [9:8]average_volume_left_dup_0;
+    wire [379:0] xmplr_dummy ;
+
+
+
+
+    assign average_volume_left_dup_0[8] = 1'b1 ;
+    assign average_volume_left_dup_0[9] = 1'b0 ;
+    cycloneive_io_obuf average_volume_left_obuf_9_ (.o (average_volume_left[9])
+                       , .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_left_obuf_8_ (.o (average_volume_left[8])
+                       , .i (average_volume_left_dup_0[8])) ;
+    cycloneive_io_obuf average_volume_left_obuf_7_ (.o (average_volume_left[7])
+                       , .i (average_volume_left_dup_0[8])) ;
+    cycloneive_io_obuf average_volume_left_obuf_6_ (.o (average_volume_left[6])
+                       , .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_left_obuf_5_ (.o (average_volume_left[5])
+                       , .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_left_obuf_4_ (.o (average_volume_left[4])
+                       , .i (average_volume_left_dup_0[8])) ;
+    cycloneive_io_obuf average_volume_left_obuf_3_ (.o (average_volume_left[3])
+                       , .i (average_volume_left_dup_0[8])) ;
+    cycloneive_io_obuf average_volume_left_obuf_2_ (.o (average_volume_left[2])
+                       , .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_left_obuf_1_ (.o (average_volume_left[1])
+                       , .i (average_volume_left_dup_0[8])) ;
+    cycloneive_io_obuf average_volume_left_obuf_0_ (.o (average_volume_left[0])
+                       , .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_right_obuf_9_ (.o (average_volume_right[9]
+                       ), .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_right_obuf_8_ (.o (average_volume_right[8]
+                       ), .i (average_volume_left_dup_0[8])) ;
+    cycloneive_io_obuf average_volume_right_obuf_7_ (.o (average_volume_right[7]
+                       ), .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_right_obuf_6_ (.o (average_volume_right[6]
+                       ), .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_right_obuf_5_ (.o (average_volume_right[5]
+                       ), .i (average_volume_left_dup_0[8])) ;
+    cycloneive_io_obuf average_volume_right_obuf_4_ (.o (average_volume_right[4]
+                       ), .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_right_obuf_3_ (.o (average_volume_right[3]
+                       ), .i (average_volume_left_dup_0[8])) ;
+    cycloneive_io_obuf average_volume_right_obuf_2_ (.o (average_volume_right[2]
+                       ), .i (average_volume_left_dup_0[8])) ;
+    cycloneive_io_obuf average_volume_right_obuf_1_ (.o (average_volume_right[1]
+                       ), .i (average_volume_left_dup_0[9])) ;
+    cycloneive_io_obuf average_volume_right_obuf_0_ (.o (average_volume_right[0]
+                       ), .i (average_volume_left_dup_0[9])) ;
+endmodule
+

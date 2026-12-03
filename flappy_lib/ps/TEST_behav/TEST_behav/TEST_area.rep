@@ -1,0 +1,42 @@
+//  Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+//  
+//  Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+//             Portions copyright 1991-2008 Compuware Corporation
+//                       UNPUBLISHED, LICENSED SOFTWARE.
+//            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+//  
+//  Running on Linux simel521@muxen1-113.ad.liu.se #1 SMP Sun Nov 22 20:00:22 EST 2026 4.18.0-553.189.1.el8_10.x86_64 x86_64
+//  
+//  Start time Thu Nov 26 12:05:07 2026
+
+***************************************************************
+Device Utilization for EP4CE115F29C7
+***************************************************************
+Resource                          Used    Avail   Utilization
+---------------------------------------------------------------
+IOs                               20      529       3.78%
+LUTs                              0       114480    0.00%
+Registers                         0       117053    0.00%
+Memory Bits                       0       3981312   0.00%
+DSP block 9-bit elems             0       532       0.00%
+---------------------------------------------------------------
+
+************************************************
+
+Library: flappy_lib    Cell: TEST    View: behav
+
+************************************************
+
+  Cell                          Library  References     Total Area
+
+ GND                            cycloneive     1 x
+ VCC                            cycloneive     1 x
+ cycloneive_io_obuf             cycloneive    20 x
+
+ Number of ports :                           20
+ Number of nets :                            22
+ Number of instances :                       22
+ Number of references to this view :          0
+
+Total accumulated area : unknown

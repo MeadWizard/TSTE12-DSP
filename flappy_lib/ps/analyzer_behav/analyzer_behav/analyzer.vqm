@@ -1,0 +1,189 @@
+//
+// Verilog description for cell analyzer, 
+// Tue Dec  1 15:58:20 2026
+//
+// Precision RTL Synthesis, 64-bit 2021.1.0.4//
+
+
+module analyzer ( fpga_clk, reset, Modifed_Amplitude_in, Modified_Channel_in, 
+                  Left_Average_Audio, Right_Average_Audio, Left_Peak_Audio, 
+                  Right_Peak_Audio ) ;
+
+    input fpga_clk ;
+    input reset ;
+    input [19:0]Modifed_Amplitude_in ;
+    input Modified_Channel_in ;
+    output [19:0]Left_Average_Audio ;
+    output [19:0]Right_Average_Audio ;
+    output [19:0]Left_Peak_Audio ;
+    output [19:0]Right_Peak_Audio ;
+
+    wire GND;
+    wire [1439:0] xmplr_dummy ;
+
+
+
+
+    assign GND = 1'b0 ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_0_ (.o (Left_Average_Audio[0])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_1_ (.o (Left_Average_Audio[1])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_2_ (.o (Left_Average_Audio[2])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_3_ (.o (Left_Average_Audio[3])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_4_ (.o (Left_Average_Audio[4])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_5_ (.o (Left_Average_Audio[5])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_6_ (.o (Left_Average_Audio[6])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_7_ (.o (Left_Average_Audio[7])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_8_ (.o (Left_Average_Audio[8])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_9_ (.o (Left_Average_Audio[9])
+                       , .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_10_ (.o (
+                       Left_Average_Audio[10]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_11_ (.o (
+                       Left_Average_Audio[11]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_12_ (.o (
+                       Left_Average_Audio[12]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_13_ (.o (
+                       Left_Average_Audio[13]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_14_ (.o (
+                       Left_Average_Audio[14]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_15_ (.o (
+                       Left_Average_Audio[15]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_16_ (.o (
+                       Left_Average_Audio[16]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_17_ (.o (
+                       Left_Average_Audio[17]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_18_ (.o (
+                       Left_Average_Audio[18]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Average_Audio_triBus1_19_ (.o (
+                       Left_Average_Audio[19]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_0_ (.o (
+                       Right_Average_Audio[0]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_1_ (.o (
+                       Right_Average_Audio[1]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_2_ (.o (
+                       Right_Average_Audio[2]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_3_ (.o (
+                       Right_Average_Audio[3]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_4_ (.o (
+                       Right_Average_Audio[4]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_5_ (.o (
+                       Right_Average_Audio[5]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_6_ (.o (
+                       Right_Average_Audio[6]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_7_ (.o (
+                       Right_Average_Audio[7]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_8_ (.o (
+                       Right_Average_Audio[8]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_9_ (.o (
+                       Right_Average_Audio[9]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_10_ (.o (
+                       Right_Average_Audio[10]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_11_ (.o (
+                       Right_Average_Audio[11]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_12_ (.o (
+                       Right_Average_Audio[12]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_13_ (.o (
+                       Right_Average_Audio[13]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_14_ (.o (
+                       Right_Average_Audio[14]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_15_ (.o (
+                       Right_Average_Audio[15]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_16_ (.o (
+                       Right_Average_Audio[16]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_17_ (.o (
+                       Right_Average_Audio[17]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_18_ (.o (
+                       Right_Average_Audio[18]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Average_Audio_triBus2_19_ (.o (
+                       Right_Average_Audio[19]), .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_0_ (.o (Left_Peak_Audio[0]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_1_ (.o (Left_Peak_Audio[1]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_2_ (.o (Left_Peak_Audio[2]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_3_ (.o (Left_Peak_Audio[3]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_4_ (.o (Left_Peak_Audio[4]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_5_ (.o (Left_Peak_Audio[5]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_6_ (.o (Left_Peak_Audio[6]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_7_ (.o (Left_Peak_Audio[7]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_8_ (.o (Left_Peak_Audio[8]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_9_ (.o (Left_Peak_Audio[9]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_10_ (.o (Left_Peak_Audio[10]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_11_ (.o (Left_Peak_Audio[11]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_12_ (.o (Left_Peak_Audio[12]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_13_ (.o (Left_Peak_Audio[13]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_14_ (.o (Left_Peak_Audio[14]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_15_ (.o (Left_Peak_Audio[15]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_16_ (.o (Left_Peak_Audio[16]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_17_ (.o (Left_Peak_Audio[17]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_18_ (.o (Left_Peak_Audio[18]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Left_Peak_Audio_triBus3_19_ (.o (Left_Peak_Audio[19]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_0_ (.o (Right_Peak_Audio[0]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_1_ (.o (Right_Peak_Audio[1]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_2_ (.o (Right_Peak_Audio[2]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_3_ (.o (Right_Peak_Audio[3]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_4_ (.o (Right_Peak_Audio[4]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_5_ (.o (Right_Peak_Audio[5]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_6_ (.o (Right_Peak_Audio[6]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_7_ (.o (Right_Peak_Audio[7]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_8_ (.o (Right_Peak_Audio[8]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_9_ (.o (Right_Peak_Audio[9]), .i (
+                       GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_10_ (.o (Right_Peak_Audio[10]), 
+                       .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_11_ (.o (Right_Peak_Audio[11]), 
+                       .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_12_ (.o (Right_Peak_Audio[12]), 
+                       .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_13_ (.o (Right_Peak_Audio[13]), 
+                       .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_14_ (.o (Right_Peak_Audio[14]), 
+                       .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_15_ (.o (Right_Peak_Audio[15]), 
+                       .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_16_ (.o (Right_Peak_Audio[16]), 
+                       .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_17_ (.o (Right_Peak_Audio[17]), 
+                       .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_18_ (.o (Right_Peak_Audio[18]), 
+                       .i (GND), .oe (GND)) ;
+    cycloneive_io_obuf Right_Peak_Audio_triBus4_19_ (.o (Right_Peak_Audio[19]), 
+                       .i (GND), .oe (GND)) ;
+endmodule
+

@@ -1,0 +1,14 @@
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/one_pulse_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_ADC_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/PLL65M.vhd" -2002
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/reset_inv_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/ms_pulser_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2c_struct.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/Gruppnr_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/led_0_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/audio_clock_div_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/bclk_div_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd" -2008

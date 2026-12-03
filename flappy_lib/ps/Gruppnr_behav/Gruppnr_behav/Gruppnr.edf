@@ -1,0 +1,132 @@
+(edif Gruppnr 
+ (edifVersion 2 0 0)
+ (edifLevel 0)
+ (keywordMap (keywordLevel 0))
+ (status 
+  (written 
+   (timestamp 2026 11 27 08 28 15)
+   (program "Precision RTL Synthesis" (version "64-bit 2021.1.0.4"))
+   (author "Mentor Graphics Corporation")))
+ (external cycloneive 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell VCC (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port Y (direction OUTPUT)))))
+  (cell GND (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port Y (direction OUTPUT)))))
+  (cell cycloneive_io_obuf (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port i (direction INPUT))
+     (port oe (direction INPUT))
+     (port (array (rename seriesterminationcontrol "seriesterminationcontrol(15:0)") 16 )(direction INPUT))
+     (port devoe (direction INPUT))
+     (port o (direction OUTPUT))
+     (port obar (direction OUTPUT))))))
+ (library flappy_lib 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell Gruppnr (cellType GENERIC)
+   (view behav  (viewType NETLIST)
+    (interface 
+     (port (array (rename hex6 "hex6(6:0)") 7 )(direction OUTPUT))
+     (port (array (rename hex7 "hex7(6:0)") 7 )(direction OUTPUT)))
+    (property DESIGN_IS_RTL (string "NO"))
+    (contents 
+     (instance hex7_6_ (viewRef NETLIST  (cellRef VCC (libraryRef cycloneive ))))
+     (instance hex7_5_ (viewRef NETLIST  (cellRef GND (libraryRef cycloneive ))))
+     (instance hex6_obuf_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex6_obuf_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex6_obuf_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex6_obuf_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex6_obuf_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex6_obuf_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex6_obuf_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex7_obuf_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex7_obuf_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex7_obuf_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex7_obuf_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex7_obuf_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex7_obuf_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance hex7_obuf_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (net hex6_6_ 
+      (joined 
+       (portRef (member hex6 0))
+       (portRef o (instanceRef hex6_obuf_6_ ))))
+     (net hex6_5_ 
+      (joined 
+       (portRef (member hex6 1))
+       (portRef o (instanceRef hex6_obuf_5_ ))))
+     (net hex6_4_ 
+      (joined 
+       (portRef (member hex6 2))
+       (portRef o (instanceRef hex6_obuf_4_ ))))
+     (net hex6_3_ 
+      (joined 
+       (portRef (member hex6 3))
+       (portRef o (instanceRef hex6_obuf_3_ ))))
+     (net hex6_2_ 
+      (joined 
+       (portRef (member hex6 4))
+       (portRef o (instanceRef hex6_obuf_2_ ))))
+     (net hex6_1_ 
+      (joined 
+       (portRef (member hex6 5))
+       (portRef o (instanceRef hex6_obuf_1_ ))))
+     (net hex6_0_ 
+      (joined 
+       (portRef (member hex6 6))
+       (portRef o (instanceRef hex6_obuf_0_ ))))
+     (net hex7_6_ 
+      (joined 
+       (portRef (member hex7 0))
+       (portRef o (instanceRef hex7_obuf_6_ ))))
+     (net hex7_5_ 
+      (joined 
+       (portRef (member hex7 1))
+       (portRef o (instanceRef hex7_obuf_5_ ))))
+     (net hex7_4_ 
+      (joined 
+       (portRef (member hex7 2))
+       (portRef o (instanceRef hex7_obuf_4_ ))))
+     (net hex7_3_ 
+      (joined 
+       (portRef (member hex7 3))
+       (portRef o (instanceRef hex7_obuf_3_ ))))
+     (net hex7_2_ 
+      (joined 
+       (portRef (member hex7 4))
+       (portRef o (instanceRef hex7_obuf_2_ ))))
+     (net hex7_1_ 
+      (joined 
+       (portRef (member hex7 5))
+       (portRef o (instanceRef hex7_obuf_1_ ))))
+     (net hex7_0_ 
+      (joined 
+       (portRef (member hex7 6))
+       (portRef o (instanceRef hex7_obuf_0_ ))))
+     (net hex7_dup_0_6_ 
+      (joined 
+       (portRef Y (instanceRef hex7_6_ ))
+       (portRef i (instanceRef hex6_obuf_5_ ))
+       (portRef i (instanceRef hex6_obuf_2_ ))
+       (portRef i (instanceRef hex7_obuf_6_ ))))
+     (net hex7_dup_0_5_ 
+      (joined 
+       (portRef Y (instanceRef hex7_5_ ))
+       (portRef i (instanceRef hex6_obuf_6_ ))
+       (portRef i (instanceRef hex6_obuf_4_ ))
+       (portRef i (instanceRef hex6_obuf_3_ ))
+       (portRef i (instanceRef hex6_obuf_1_ ))
+       (portRef i (instanceRef hex6_obuf_0_ ))
+       (portRef i (instanceRef hex7_obuf_5_ ))
+       (portRef i (instanceRef hex7_obuf_4_ ))
+       (portRef i (instanceRef hex7_obuf_3_ ))
+       (portRef i (instanceRef hex7_obuf_2_ ))
+       (portRef i (instanceRef hex7_obuf_1_ ))
+       (portRef i (instanceRef hex7_obuf_0_ ))))))))
+ (design Gruppnr (cellRef Gruppnr (libraryRef flappy_lib ))))

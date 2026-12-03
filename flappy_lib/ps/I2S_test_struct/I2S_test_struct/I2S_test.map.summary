@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Fri Nov 27 09:30:10 2026
+Quartus Prime Version : 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+Revision Name : I2S_test
+Top-level Entity Name : I2S_test
+Family : Cyclone IV E
+Total logic elements : 246
+    Total combinational functions : 158
+    Dedicated logic registers : 173
+Total registers : 173
+Total pins : 57
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1

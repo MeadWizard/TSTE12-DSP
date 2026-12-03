@@ -1,0 +1,53 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "DACDAT",
+					"strict" : false
+				},
+				{
+					"name" : "XTIMCLK",
+					"strict" : false
+				},
+				{
+					"name" : "led0",
+					"strict" : false
+				},
+				{
+					"name" : "led1",
+					"strict" : false
+				},
+				{
+					"name" : "I2C_clk",
+					"strict" : false
+				},
+				{
+					"name" : "I2C_dat",
+					"strict" : false
+				},
+				{
+					"name" : "ADCDAT",
+					"strict" : false
+				},
+				{
+					"name" : "ADCLRC",
+					"strict" : false
+				},
+				{
+					"name" : "BCLK",
+					"strict" : false
+				},
+				{
+					"name" : "DACLRC",
+					"strict" : false
+				},
+				{
+					"name" : "reset",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

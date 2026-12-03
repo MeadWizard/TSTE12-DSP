@@ -1,0 +1,17 @@
+|Gruppnr
+hex6[0] <= hex6_obuf_0_.OUT
+hex6[1] <= hex6_obuf_1_.OUT
+hex6[2] <= hex6_obuf_2_.OUT
+hex6[3] <= hex6_obuf_3_.OUT
+hex6[4] <= hex6_obuf_4_.OUT
+hex6[5] <= hex6_obuf_5_.OUT
+hex6[6] <= hex6_obuf_6_.OUT
+hex7[0] <= hex7_obuf_0_.OUT
+hex7[1] <= hex7_obuf_1_.OUT
+hex7[2] <= hex7_obuf_2_.OUT
+hex7[3] <= hex7_obuf_3_.OUT
+hex7[4] <= hex7_obuf_4_.OUT
+hex7[5] <= hex7_obuf_5_.OUT
+hex7[6] <= hex7_obuf_6_.OUT
+
+

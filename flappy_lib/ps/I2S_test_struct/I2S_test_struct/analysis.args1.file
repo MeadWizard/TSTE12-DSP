@@ -1,0 +1,10 @@
+8:-out_dir
+93:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_test_struct/I2S_test_struct//rtlc.out
+10:-pipe_flow
+4:-vhf
+104:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_test_struct/I2S_test_struct//hdlAnalyze_vhdlfile
+25:-comment_transoff_regions
+13:-lib_map_file
+93:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_test_struct/I2S_test_struct//.jaguarc
+128:+incdir+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_test_struct
+17:+define+synthesis

@@ -1,0 +1,17 @@
+Inferred ROM
+------------
+  1. Instance: rtlc_new_reduced_rom_I4
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
+    port 1  address width: 9
+    port 1  data width: 1
+
+  2. Instance: rtlc_new_rom_I5
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
+    port 1  address width: 6
+    port 1  data width: 6
+
+  3. Instance: rtlc2n4794[0]_I1_I6
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: rtlc2n4794[0]
+    port 1  address width: 6
+    port 1  data width: 5
+

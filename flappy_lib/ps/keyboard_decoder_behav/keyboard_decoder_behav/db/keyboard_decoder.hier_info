@@ -1,0 +1,16 @@
+|keyboard_decoder
+fpga_clk => fpga_clk_ibuf.DATA
+kb_clk => kb_clk_ibuf.DATA
+kb_data => kb_data_ibuf.DATA
+reset => reset_ibuf.DATA
+scancode[0] <= scancode_obuf_0_.OUT
+scancode[1] <= scancode_obuf_1_.OUT
+scancode[2] <= scancode_obuf_2_.OUT
+scancode[3] <= scancode_obuf_3_.OUT
+scancode[4] <= scancode_obuf_4_.OUT
+scancode[5] <= scancode_obuf_5_.OUT
+scancode[6] <= scancode_obuf_6_.OUT
+scancode[7] <= scancode_obuf_7_.OUT
+scancode_enable <= scancode_enable_obuf.OUT
+
+

@@ -1,0 +1,15 @@
+# Info: [9569]: Logging project transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav_impl_1/precision.log
+# Info: [9569]: Logging suppressed messages transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav_impl_1/precision.log.suppressed
+# Info: [9552]: Activated implementation keyboard_decoder_behav_impl_1 in project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav.psp.
+new_impl -name keyboard_decoder_behav_impl_1
+# Info: [20026]: MultiProc: Precision will use a maximum of 20 logical processors.
+# Error: [530]: Command failed: run setup_design to choose a technology before executing compile.
+# Info: HDL Designer Synthesis run finished
+source /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/hds/precision.tcl
+# COMMAND: exit -force
+# Warning: [9526]: Discarded unsaved work in implementation keyboard_decoder_behav_impl_1.
+# Info: [9568]: Appending project transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav_impl_1/precision.log
+# Info: [9568]: Appending suppressed messages transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav_impl_1/precision.log.suppressed
+# Info: [9552]: Activated implementation keyboard_decoder_behav_impl_1 in project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav.psp.
+# Info: [9531]: Created directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav.
+# Info: [9557]: Created implementation keyboard_decoder_behav in project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav.psp.

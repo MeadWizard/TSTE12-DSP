@@ -1,0 +1,4 @@
+22 serialization::archive 18 0 1 0
+0 0 0 1 16 0 0 0 34 flappy_lib.settings_decoder(behav) 3 1 0
+1 34 flappy_lib.settings_decoder(behav) 37 flappy_lib.settings_decoder(behav)__0 8 _no_attr 34 flappy_lib.settings_decoder(behav) 79 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/settings_decoder_behav.vhd 14 0 0 1 16 0 0 0 37 flappy_lib.settings_decoder(behav)__0 6 1 0
+2 37 flappy_lib.settings_decoder(behav)__0 0 0 0 16 0 0 0 0 16 0 0

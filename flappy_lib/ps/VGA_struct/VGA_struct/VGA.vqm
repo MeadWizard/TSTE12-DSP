@@ -1,0 +1,1239 @@
+//
+// Verilog description for cell VGA, 
+// Mon Nov 30 16:38:11 2026
+//
+// Precision RTL Synthesis, 64-bit 2021.1.0.4//
+
+
+module VGA ( average_volume_left, average_volume_right, clk65M, reset_n, vga_b, 
+             vga_blank_n, vga_clk, vga_g, vga_hsync_n, vga_r, vga_sync, 
+             vga_vsync_n ) ;
+
+    input [9:0]average_volume_left ;
+    input [9:0]average_volume_right ;
+    input clk65M ;
+    input reset_n ;
+    output [7:0]vga_b ;
+    output vga_blank_n ;
+    output vga_clk ;
+    output [7:0]vga_g ;
+    output vga_hsync_n ;
+    output [7:0]vga_r ;
+    output vga_sync ;
+    output vga_vsync_n ;
+
+    wire [7:7]vga_b_dup_0;
+    wire vga_blank_n_dup_0;
+    wire [7:7]vga_g_dup_0;
+    wire vga_hsync_n_dup_0;
+    wire [7:7]vga_r_dup_0;
+    wire [11:0]hcnt;
+    wire vblank;
+    wire [11:0]vcnt;
+    wire vga_rgb_16_, vga_rgb_8_, vga_rgb_7_;
+    wire [9:1]U_5_rtlc2n4610;
+    wire [9:1]U_5_rtlc2n4643;
+    wire nx37671z1, nx37671z2, nx37671z3, nx37671z4, nx37671z5, nx37671z6;
+    wire [5:0]U_5_rtlc2n4736;
+    wire nx29450z66, nx29450z48, nx64258z1, inc_d_0_, nx27063z1, inc_d_1_, 
+         nx39256z1, inc_d_2_, nx57428z1, inc_d_3_, nx23040z1, inc_d_4_, 
+         nx58827z1, inc_d_5_, nx37857z1, inc_d_6_, nx21526z1, inc_d_7_, 
+         nx12862z1, inc_d_8_, nx47250z1, inc_d_9_, nx40133z1, inc_d_10_, 
+         nx55707z1, inc_d_11_, inc_d_0__dup_213, nx43392z1, inc_d_1__dup_215, 
+         nx37718z1, inc_d_2__dup_217, nx53292z1, inc_d_3__dup_219, nx3330z1, 
+         inc_d_4__dup_221, nx48146z1, inc_d_5__dup_223, nx32572z1, 
+         inc_d_6__dup_225, nx16998z1, inc_d_7__dup_227, nx64112z1, 
+         inc_d_8__dup_229, nx14150z1, inc_d_9__dup_231, nx47781z1, 
+         inc_d_10__dup_233, nx55568z1, inc_d_11__dup_235, nx29021z2, nx60926z2, 
+         nx20184z2, nx35758z2, nx51332z2, nx64166z2, nx30535z2, nx14961z2, 
+         nx613z2, nx16187z1, nx31761z1, nx61930z2, nx28299z2, nx52811z2, 
+         nx2849z2, nx18423z2, nx31539z2, nx63444z2, nx47870z2, nx32296z2, 
+         nx48814z1, nx64388z1, nx58891z1, nx37793z1, nx21462z1, nx12926z1, 
+         nx36279z1, nx1891z1, nx32497z1, nx64402z1, nx60324z1, nx36360z1, 
+         nx45507z1, nx14359z1, nx34846z1, nx65078z1, nx33930z1, nx299z1, 
+         nx30502z1, nx18703z1, nx49851z1, nx50073z1, nx868z1, nx30280z1, 
+         nx45854z1, nx29450z54, nx29450z101, nx29450z100, nx29450z96, nx29450z95, 
+         nx29450z93, nx29450z92, nx29450z108, nx29450z107, nx29450z106, 
+         nx29450z116, nx29450z115, nx29450z113, nx29450z112, nx29450z83, 
+         nx29450z84, nx29450z82, nx29450z79, nx29450z75, nx29450z73, nx29450z72, 
+         nx29450z65, nx29450z62, nx29450z57;
+    wire [9:0]average_volume_left_int;
+    wire [9:0]average_volume_right_int;
+    wire clk65M_int, reset_n_int, vga_vsync_n_dup_0, vga_clk_dup_0, 
+         vga_sync_dup_0, U_1_PWR, nx57253z2, nx51781z1, nx55169z1, nx55169z2, 
+         nx29450z67, nx29450z68, nx29450z78, nx29450z74, nx29450z71;
+    wire [4:1]U_5_rtlc2n4798;
+    wire nx29450z25, nx29450z10, nx29450z9, nx29450z32, nx29450z29, nx29450z1, 
+         nx21474z1, nx22449z1, nx48927z1, nx29450z98, nx29450z80, nx21474z3, 
+         nx41095z3, nx29450z14, nx41095z4, nx29450z8, a_4_, nx29450z77, 
+         nx29450z12, nx29450z15, nx7884z1, nx7884z4, nx29450z109, nx29450z118, 
+         nx29450z6, nx29450z3, nx29450z7, nx57253z6, nx29450z117, nx29450z33, 
+         nx29450z34, nx29450z94, nx29450z91, nx29450z31, nx29450z105, 
+         nx29450z114, nx29450z111, nx29450z5, nx51781z5, nx29450z53, nx57253z5, 
+         nx51781z4, nx29450z56, nx29450z81, nx29450z27, nx29450z51, nx29450z110, 
+         nx29450z102, nx29450z104, nx29450z86, nx29450z90, nx29450z97, 
+         nx29450z52, nx29450z49, nx7884z3, nx7884z6, nx22449z3, nx29450z13, 
+         nx29450z30, nx7884z5, nx7884z2, nx22449z2, nx29450z26, nx29450z11, 
+         nx29450z103, nx29450z88, nx29450z21, nx29450z22, nx29450z87, nx29450z99, 
+         nx29450z89, nx57253z4, nx29450z4, nx55169z6, nx55169z4, nx55169z3, 
+         nx55169z7, nx55169z5, nx41095z2, nx51781z3, nx51781z2, nx57253z3, 
+         nx21474z2, nx29450z2, nx29450z70, nx29450z23, nx29450z18, nx29450z24, 
+         nx29450z19, nx29450z20, nx29450z16, nx29450z17, nx29450z42, nx29450z46, 
+         nx29450z47, nx29450z37, nx29450z41, nx29450z35, nx29450z45, nx29450z44, 
+         nx29450z43, nx29450z38, nx29450z40, nx29450z36, nx29450z39, nx29450z28, 
+         nx29450z50, nx37859z1, nx48927z2, nx1178z1, nx57253z1, nx41095z1;
+    wire [1166:0] xmplr_dummy ;
+
+
+
+
+    inc_6_0 U_5_rtlc2_1678_inc_23 (.a ({nx37671z1,nx37671z2,nx37671z3,nx37671z4,
+            nx37671z5,nx37671z6}), .d (U_5_rtlc2n4736)) ;
+    latch U_4_lat_vblank (.q (vblank), .d (nx55169z1), .ena (nx55169z2)) ;
+    latch U_4_lat_vga_vsync_n (.q (vga_vsync_n_dup_0), .d (nx7884z1), .ena (
+          nx7884z4)) ;
+    assign vga_clk_dup_0 = ~clk65M_int ;
+    assign vga_sync_dup_0 = 1'b0 ;
+    assign U_1_PWR = 1'b1 ;
+    cycloneive_io_ibuf average_volume_left_ibuf_9_ (.o (
+                       average_volume_left_int[9]), .i (average_volume_left[9])
+                       ) ;
+    cycloneive_io_ibuf average_volume_left_ibuf_8_ (.o (
+                       average_volume_left_int[8]), .i (average_volume_left[8])
+                       ) ;
+    cycloneive_io_ibuf average_volume_left_ibuf_7_ (.o (
+                       average_volume_left_int[7]), .i (average_volume_left[7])
+                       ) ;
+    cycloneive_io_ibuf average_volume_left_ibuf_6_ (.o (
+                       average_volume_left_int[6]), .i (average_volume_left[6])
+                       ) ;
+    cycloneive_io_ibuf average_volume_left_ibuf_5_ (.o (
+                       average_volume_left_int[5]), .i (average_volume_left[5])
+                       ) ;
+    cycloneive_io_ibuf average_volume_left_ibuf_4_ (.o (
+                       average_volume_left_int[4]), .i (average_volume_left[4])
+                       ) ;
+    cycloneive_io_ibuf average_volume_left_ibuf_3_ (.o (
+                       average_volume_left_int[3]), .i (average_volume_left[3])
+                       ) ;
+    cycloneive_io_ibuf average_volume_left_ibuf_2_ (.o (
+                       average_volume_left_int[2]), .i (average_volume_left[2])
+                       ) ;
+    cycloneive_io_ibuf average_volume_left_ibuf_1_ (.o (
+                       average_volume_left_int[1]), .i (average_volume_left[1])
+                       ) ;
+    cycloneive_io_ibuf average_volume_left_ibuf_0_ (.o (
+                       average_volume_left_int[0]), .i (average_volume_left[0])
+                       ) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_9_ (.o (
+                       average_volume_right_int[9]), .i (average_volume_right[9]
+                       )) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_8_ (.o (
+                       average_volume_right_int[8]), .i (average_volume_right[8]
+                       )) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_7_ (.o (
+                       average_volume_right_int[7]), .i (average_volume_right[7]
+                       )) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_6_ (.o (
+                       average_volume_right_int[6]), .i (average_volume_right[6]
+                       )) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_5_ (.o (
+                       average_volume_right_int[5]), .i (average_volume_right[5]
+                       )) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_4_ (.o (
+                       average_volume_right_int[4]), .i (average_volume_right[4]
+                       )) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_3_ (.o (
+                       average_volume_right_int[3]), .i (average_volume_right[3]
+                       )) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_2_ (.o (
+                       average_volume_right_int[2]), .i (average_volume_right[2]
+                       )) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_1_ (.o (
+                       average_volume_right_int[1]), .i (average_volume_right[1]
+                       )) ;
+    cycloneive_io_ibuf average_volume_right_ibuf_0_ (.o (
+                       average_volume_right_int[0]), .i (average_volume_right[0]
+                       )) ;
+    cycloneive_io_ibuf clk65M_ibuf (.o (clk65M_int), .i (clk65M)) ;
+    cycloneive_io_ibuf reset_n_ibuf (.o (reset_n_int), .i (reset_n)) ;
+    cycloneive_io_obuf vga_b_obuf_7_ (.o (vga_b[7]), .i (vga_b_dup_0[7])) ;
+    cycloneive_io_obuf vga_b_obuf_6_ (.o (vga_b[6]), .i (vga_b_dup_0[7])) ;
+    cycloneive_io_obuf vga_b_obuf_5_ (.o (vga_b[5]), .i (vga_b_dup_0[7])) ;
+    cycloneive_io_obuf vga_b_obuf_4_ (.o (vga_b[4]), .i (vga_b_dup_0[7])) ;
+    cycloneive_io_obuf vga_b_obuf_3_ (.o (vga_b[3]), .i (vga_b_dup_0[7])) ;
+    cycloneive_io_obuf vga_b_obuf_2_ (.o (vga_b[2]), .i (vga_b_dup_0[7])) ;
+    cycloneive_io_obuf vga_b_obuf_1_ (.o (vga_b[1]), .i (vga_b_dup_0[7])) ;
+    cycloneive_io_obuf vga_b_obuf_0_ (.o (vga_b[0]), .i (vga_b_dup_0[7])) ;
+    cycloneive_io_obuf vga_blank_n_obuf (.o (vga_blank_n), .i (vga_blank_n_dup_0
+                       )) ;
+    cycloneive_io_obuf vga_clk_obuf (.o (vga_clk), .i (vga_clk_dup_0)) ;
+    cycloneive_io_obuf vga_g_obuf_7_ (.o (vga_g[7]), .i (vga_g_dup_0[7])) ;
+    cycloneive_io_obuf vga_g_obuf_6_ (.o (vga_g[6]), .i (vga_g_dup_0[7])) ;
+    cycloneive_io_obuf vga_g_obuf_5_ (.o (vga_g[5]), .i (vga_g_dup_0[7])) ;
+    cycloneive_io_obuf vga_g_obuf_4_ (.o (vga_g[4]), .i (vga_g_dup_0[7])) ;
+    cycloneive_io_obuf vga_g_obuf_3_ (.o (vga_g[3]), .i (vga_g_dup_0[7])) ;
+    cycloneive_io_obuf vga_g_obuf_2_ (.o (vga_g[2]), .i (vga_g_dup_0[7])) ;
+    cycloneive_io_obuf vga_g_obuf_1_ (.o (vga_g[1]), .i (vga_g_dup_0[7])) ;
+    cycloneive_io_obuf vga_g_obuf_0_ (.o (vga_g[0]), .i (vga_g_dup_0[7])) ;
+    cycloneive_io_obuf vga_hsync_n_obuf (.o (vga_hsync_n), .i (vga_hsync_n_dup_0
+                       )) ;
+    cycloneive_io_obuf vga_r_obuf_7_ (.o (vga_r[7]), .i (vga_r_dup_0[7])) ;
+    cycloneive_io_obuf vga_r_obuf_6_ (.o (vga_r[6]), .i (vga_r_dup_0[7])) ;
+    cycloneive_io_obuf vga_r_obuf_5_ (.o (vga_r[5]), .i (vga_r_dup_0[7])) ;
+    cycloneive_io_obuf vga_r_obuf_4_ (.o (vga_r[4]), .i (vga_r_dup_0[7])) ;
+    cycloneive_io_obuf vga_r_obuf_3_ (.o (vga_r[3]), .i (vga_r_dup_0[7])) ;
+    cycloneive_io_obuf vga_r_obuf_2_ (.o (vga_r[2]), .i (vga_r_dup_0[7])) ;
+    cycloneive_io_obuf vga_r_obuf_1_ (.o (vga_r[1]), .i (vga_r_dup_0[7])) ;
+    cycloneive_io_obuf vga_r_obuf_0_ (.o (vga_r[0]), .i (vga_r_dup_0[7])) ;
+    cycloneive_io_obuf vga_sync_obuf (.o (vga_sync), .i (vga_sync_dup_0)) ;
+    cycloneive_io_obuf vga_vsync_n_obuf (.o (vga_vsync_n), .i (vga_vsync_n_dup_0
+                       )) ;
+    assign nx1178z1 = ~nx29450z8 ;
+    assign vga_hsync_n_dup_0 = ~nx57253z1 ;
+    cycloneive_lcell_comb ix2_fadd (.combout (inc_d_0_), .cout (nx27063z1), .dataa (
+                          vcnt[0]), .datad (U_1_PWR)) ;
+                          defparam ix2_fadd.lut_mask = 16'h55aa;
+    cycloneive_lcell_comb ix6_fadd (.combout (inc_d_1_), .cout (nx39256z1), .dataa (
+                          vcnt[1]), .datad (U_1_PWR), .cin (nx27063z1)) ;
+                          defparam ix6_fadd.lut_mask = 16'h5aa0;
+                          defparam ix6_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix10_fadd (.combout (inc_d_2_), .cout (nx57428z1), .dataa (
+                          vcnt[2]), .datad (U_1_PWR), .cin (nx39256z1)) ;
+                          defparam ix10_fadd.lut_mask = 16'h5aa0;
+                          defparam ix10_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix14_fadd (.combout (inc_d_3_), .cout (nx23040z1), .dataa (
+                          vcnt[3]), .datad (U_1_PWR), .cin (nx57428z1)) ;
+                          defparam ix14_fadd.lut_mask = 16'h5aa0;
+                          defparam ix14_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix18_fadd (.combout (inc_d_4_), .cout (nx58827z1), .dataa (
+                          vcnt[4]), .datad (U_1_PWR), .cin (nx23040z1)) ;
+                          defparam ix18_fadd.lut_mask = 16'h5aa0;
+                          defparam ix18_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix22_fadd (.combout (inc_d_5_), .cout (nx37857z1), .dataa (
+                          vcnt[5]), .datad (U_1_PWR), .cin (nx58827z1)) ;
+                          defparam ix22_fadd.lut_mask = 16'h5aa0;
+                          defparam ix22_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix26_fadd (.combout (inc_d_6_), .cout (nx21526z1), .dataa (
+                          vcnt[6]), .datad (U_1_PWR), .cin (nx37857z1)) ;
+                          defparam ix26_fadd.lut_mask = 16'h5aa0;
+                          defparam ix26_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix30_fadd (.combout (inc_d_7_), .cout (nx12862z1), .dataa (
+                          vcnt[7]), .datad (U_1_PWR), .cin (nx21526z1)) ;
+                          defparam ix30_fadd.lut_mask = 16'h5aa0;
+                          defparam ix30_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix34_fadd (.combout (inc_d_8_), .cout (nx47250z1), .dataa (
+                          vcnt[8]), .datad (U_1_PWR), .cin (nx12862z1)) ;
+                          defparam ix34_fadd.lut_mask = 16'h5aa0;
+                          defparam ix34_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix38_fadd (.combout (inc_d_9_), .cout (nx40133z1), .dataa (
+                          vcnt[9]), .datad (U_1_PWR), .cin (nx47250z1)) ;
+                          defparam ix38_fadd.lut_mask = 16'h5aa0;
+                          defparam ix38_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix53_fadd (.combout (inc_d_10_), .cout (nx55707z1), .dataa (
+                          vcnt[10]), .datad (U_1_PWR), .cin (nx40133z1)) ;
+                          defparam ix53_fadd.lut_mask = 16'h5aa0;
+                          defparam ix53_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix55_fadd (.combout (inc_d_11_), .dataa (vcnt[11]), .datad (
+                          U_1_PWR), .cin (nx55707z1)) ;
+                          defparam ix55_fadd.lut_mask = 16'h5a5a;
+                          defparam ix55_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix191_fadd (.combout (inc_d_0__dup_213), .cout (
+                          nx43392z1), .dataa (hcnt[0]), .datad (U_1_PWR)) ;
+                          defparam ix191_fadd.lut_mask = 16'h55aa;
+    cycloneive_lcell_comb ix193_fadd (.combout (inc_d_1__dup_215), .cout (
+                          nx37718z1), .dataa (hcnt[1]), .datad (U_1_PWR), .cin (
+                          nx43392z1)) ;
+                          defparam ix193_fadd.lut_mask = 16'h5aa0;
+                          defparam ix193_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix195_fadd (.combout (inc_d_2__dup_217), .cout (
+                          nx53292z1), .dataa (hcnt[2]), .datad (U_1_PWR), .cin (
+                          nx37718z1)) ;
+                          defparam ix195_fadd.lut_mask = 16'h5aa0;
+                          defparam ix195_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix197_fadd (.combout (inc_d_3__dup_219), .cout (
+                          nx3330z1), .dataa (hcnt[3]), .datad (U_1_PWR), .cin (
+                          nx53292z1)) ;
+                          defparam ix197_fadd.lut_mask = 16'h5aa0;
+                          defparam ix197_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix199_fadd (.combout (inc_d_4__dup_221), .cout (
+                          nx48146z1), .dataa (hcnt[4]), .datad (U_1_PWR), .cin (
+                          nx3330z1)) ;
+                          defparam ix199_fadd.lut_mask = 16'h5aa0;
+                          defparam ix199_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix201_fadd (.combout (inc_d_5__dup_223), .cout (
+                          nx32572z1), .dataa (hcnt[5]), .datad (U_1_PWR), .cin (
+                          nx48146z1)) ;
+                          defparam ix201_fadd.lut_mask = 16'h5aa0;
+                          defparam ix201_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix203_fadd (.combout (inc_d_6__dup_225), .cout (
+                          nx16998z1), .dataa (hcnt[6]), .datad (U_1_PWR), .cin (
+                          nx32572z1)) ;
+                          defparam ix203_fadd.lut_mask = 16'h5aa0;
+                          defparam ix203_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix205_fadd (.combout (inc_d_7__dup_227), .cout (
+                          nx64112z1), .dataa (hcnt[7]), .datad (U_1_PWR), .cin (
+                          nx16998z1)) ;
+                          defparam ix205_fadd.lut_mask = 16'h5aa0;
+                          defparam ix205_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix207_fadd (.combout (inc_d_8__dup_229), .cout (
+                          nx14150z1), .dataa (hcnt[8]), .datad (U_1_PWR), .cin (
+                          nx64112z1)) ;
+                          defparam ix207_fadd.lut_mask = 16'h5aa0;
+                          defparam ix207_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix209_fadd (.combout (inc_d_9__dup_231), .cout (
+                          nx47781z1), .dataa (hcnt[9]), .datad (U_1_PWR), .cin (
+                          nx14150z1)) ;
+                          defparam ix209_fadd.lut_mask = 16'h5aa0;
+                          defparam ix209_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix211_fadd (.combout (inc_d_10__dup_233), .cout (
+                          nx55568z1), .dataa (hcnt[10]), .datad (U_1_PWR), .cin (
+                          nx47781z1)) ;
+                          defparam ix211_fadd.lut_mask = 16'h5aa0;
+                          defparam ix211_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix212_fadd (.combout (inc_d_11__dup_235), .dataa (
+                          hcnt[11]), .datad (U_1_PWR), .cin (nx55568z1)) ;
+                          defparam ix212_fadd.lut_mask = 16'h5a5a;
+                          defparam ix212_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix27_fadd (.cout (nx29021z2), .dataa (
+                          vcnt[0]), .datab (average_volume_left_int[0]), .datad (
+                          U_1_PWR)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix27_fadd.lut_mask = 16'h0022;
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix29_fadd (.cout (nx60926z2), .dataa (
+                          vcnt[1]), .datab (U_5_rtlc2n4643[1]), .datad (U_1_PWR)
+                          , .cin (nx29021z2)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix29_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1654_gt_5_ix29_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix31_fadd (.cout (nx20184z2), .dataa (
+                          vcnt[2]), .datab (U_5_rtlc2n4643[2]), .datad (U_1_PWR)
+                          , .cin (nx60926z2)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix31_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1654_gt_5_ix31_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix33_fadd (.cout (nx35758z2), .dataa (
+                          vcnt[3]), .datab (U_5_rtlc2n4643[3]), .datad (U_1_PWR)
+                          , .cin (nx20184z2)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix33_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1654_gt_5_ix33_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix35_fadd (.cout (nx51332z2), .dataa (
+                          vcnt[4]), .datab (U_5_rtlc2n4643[4]), .datad (U_1_PWR)
+                          , .cin (nx35758z2)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix35_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1654_gt_5_ix35_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix37_fadd (.cout (nx64166z2), .dataa (
+                          vcnt[5]), .datab (U_5_rtlc2n4643[5]), .datad (U_1_PWR)
+                          , .cin (nx51332z2)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix37_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1654_gt_5_ix37_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix39_fadd (.cout (nx30535z2), .dataa (
+                          vcnt[6]), .datab (U_5_rtlc2n4643[6]), .datad (U_1_PWR)
+                          , .cin (nx64166z2)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix39_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1654_gt_5_ix39_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix41_fadd (.cout (nx14961z2), .dataa (
+                          vcnt[7]), .datab (U_5_rtlc2n4643[7]), .datad (U_1_PWR)
+                          , .cin (nx30535z2)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix41_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1654_gt_5_ix41_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix43_fadd (.cout (nx613z2), .dataa (
+                          vcnt[8]), .datab (U_5_rtlc2n4643[8]), .datad (U_1_PWR)
+                          , .cin (nx14961z2)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix43_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1654_gt_5_ix43_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix45_fadd (.cout (nx16187z1), .dataa (
+                          vcnt[9]), .datab (U_5_rtlc2n4643[9]), .datad (U_1_PWR)
+                          , .cin (nx613z2)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix45_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1654_gt_5_ix45_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix47_fadd (.cout (nx31761z1), .dataa (
+                          vcnt[10]), .datad (U_1_PWR), .cin (nx16187z1)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix47_fadd.lut_mask = 16'h00fa;
+                          defparam U_5_rtlc2_1654_gt_5_ix47_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix49_fadd (.cout (nx37859z1), .dataa (
+                          vcnt[11]), .datad (U_1_PWR), .cin (nx31761z1)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix49_fadd.lut_mask = 16'h00fa;
+                          defparam U_5_rtlc2_1654_gt_5_ix49_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix27_fadd (.cout (nx61930z2), .dataa (
+                          vcnt[0]), .datab (average_volume_right_int[0]), .datad (
+                          U_1_PWR)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix27_fadd.lut_mask = 16'h0022;
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix29_fadd (.cout (nx28299z2), .dataa (
+                          vcnt[1]), .datab (U_5_rtlc2n4610[1]), .datad (U_1_PWR)
+                          , .cin (nx61930z2)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix29_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1666_gt_7_ix29_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix31_fadd (.cout (nx52811z2), .dataa (
+                          vcnt[2]), .datab (U_5_rtlc2n4610[2]), .datad (U_1_PWR)
+                          , .cin (nx28299z2)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix31_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1666_gt_7_ix31_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix33_fadd (.cout (nx2849z2), .dataa (
+                          vcnt[3]), .datab (U_5_rtlc2n4610[3]), .datad (U_1_PWR)
+                          , .cin (nx52811z2)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix33_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1666_gt_7_ix33_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix35_fadd (.cout (nx18423z2), .dataa (
+                          vcnt[4]), .datab (U_5_rtlc2n4610[4]), .datad (U_1_PWR)
+                          , .cin (nx2849z2)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix35_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1666_gt_7_ix35_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix37_fadd (.cout (nx31539z2), .dataa (
+                          vcnt[5]), .datab (U_5_rtlc2n4610[5]), .datad (U_1_PWR)
+                          , .cin (nx18423z2)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix37_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1666_gt_7_ix37_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix39_fadd (.cout (nx63444z2), .dataa (
+                          vcnt[6]), .datab (U_5_rtlc2n4610[6]), .datad (U_1_PWR)
+                          , .cin (nx31539z2)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix39_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1666_gt_7_ix39_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix41_fadd (.cout (nx47870z2), .dataa (
+                          vcnt[7]), .datab (U_5_rtlc2n4610[7]), .datad (U_1_PWR)
+                          , .cin (nx63444z2)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix41_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1666_gt_7_ix41_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix43_fadd (.cout (nx32296z2), .dataa (
+                          vcnt[8]), .datab (U_5_rtlc2n4610[8]), .datad (U_1_PWR)
+                          , .cin (nx47870z2)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix43_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1666_gt_7_ix43_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix45_fadd (.cout (nx48814z1), .dataa (
+                          vcnt[9]), .datab (U_5_rtlc2n4610[9]), .datad (U_1_PWR)
+                          , .cin (nx32296z2)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix45_fadd.lut_mask = 16'h00b2;
+                          defparam U_5_rtlc2_1666_gt_7_ix45_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix47_fadd (.cout (nx64388z1), .dataa (
+                          vcnt[10]), .datad (U_1_PWR), .cin (nx48814z1)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix47_fadd.lut_mask = 16'h00fa;
+                          defparam U_5_rtlc2_1666_gt_7_ix47_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1666_gt_7_ix49_fadd (.cout (nx64258z1), .dataa (
+                          vcnt[11]), .datad (U_1_PWR), .cin (nx64388z1)) ;
+                          defparam U_5_rtlc2_1666_gt_7_ix49_fadd.lut_mask = 16'h00fa;
+                          defparam U_5_rtlc2_1666_gt_7_ix49_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix366_fadd (.combout (nx29450z97), .dataa (nx29450z15)
+                          , .datab (nx29450z25), .datad (U_1_PWR), .cin (
+                          nx64258z1)) ;
+                          defparam ix366_fadd.lut_mask = 16'h8080;
+                          defparam ix366_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1653_sub_4_ix31_fadd (.combout (
+                          U_5_rtlc2n4643[1]), .cout (nx58891z1), .dataa (
+                          average_volume_left_int[1]), .datab (
+                          average_volume_left_int[0]), .datad (U_1_PWR)) ;
+                          defparam U_5_rtlc2_1653_sub_4_ix31_fadd.lut_mask = 16'h6611;
+    cycloneive_lcell_comb U_5_rtlc2_1653_sub_4_ix35_fadd (.combout (
+                          U_5_rtlc2n4643[2]), .cout (nx37793z1), .dataa (
+                          average_volume_left_int[2]), .datad (U_1_PWR), .cin (
+                          nx58891z1)) ;
+                          defparam U_5_rtlc2_1653_sub_4_ix35_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1653_sub_4_ix35_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1653_sub_4_ix39_fadd (.combout (
+                          U_5_rtlc2n4643[3]), .cout (nx21462z1), .dataa (
+                          average_volume_left_int[3]), .datad (U_1_PWR), .cin (
+                          nx37793z1)) ;
+                          defparam U_5_rtlc2_1653_sub_4_ix39_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1653_sub_4_ix39_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1653_sub_4_ix43_fadd (.combout (
+                          U_5_rtlc2n4643[4]), .cout (nx12926z1), .dataa (
+                          average_volume_left_int[4]), .datad (U_1_PWR), .cin (
+                          nx21462z1)) ;
+                          defparam U_5_rtlc2_1653_sub_4_ix43_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1653_sub_4_ix43_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1653_sub_4_ix47_fadd (.combout (
+                          U_5_rtlc2n4643[5]), .cout (nx36279z1), .dataa (
+                          average_volume_left_int[5]), .datad (U_1_PWR), .cin (
+                          nx12926z1)) ;
+                          defparam U_5_rtlc2_1653_sub_4_ix47_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1653_sub_4_ix47_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1653_sub_4_ix51_fadd (.combout (
+                          U_5_rtlc2n4643[6]), .cout (nx1891z1), .dataa (
+                          average_volume_left_int[6]), .datad (U_1_PWR), .cin (
+                          nx36279z1)) ;
+                          defparam U_5_rtlc2_1653_sub_4_ix51_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1653_sub_4_ix51_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1653_sub_4_ix55_fadd (.combout (
+                          U_5_rtlc2n4643[7]), .cout (nx32497z1), .dataa (
+                          average_volume_left_int[7]), .datad (U_1_PWR), .cin (
+                          nx1891z1)) ;
+                          defparam U_5_rtlc2_1653_sub_4_ix55_fadd.lut_mask = 16'h5af5;
+                          defparam U_5_rtlc2_1653_sub_4_ix55_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1653_sub_4_ix59_fadd (.combout (
+                          U_5_rtlc2n4643[8]), .cout (nx64402z1), .dataa (
+                          average_volume_left_int[8]), .datad (U_1_PWR), .cin (
+                          nx32497z1)) ;
+                          defparam U_5_rtlc2_1653_sub_4_ix59_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1653_sub_4_ix59_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1653_sub_4_ix61_fadd (.combout (
+                          U_5_rtlc2n4643[9]), .dataa (average_volume_left_int[9]
+                          ), .datad (U_1_PWR), .cin (nx64402z1)) ;
+                          defparam U_5_rtlc2_1653_sub_4_ix61_fadd.lut_mask = 16'h5a5a;
+                          defparam U_5_rtlc2_1653_sub_4_ix61_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1665_sub_6_ix31_fadd (.combout (
+                          U_5_rtlc2n4610[1]), .cout (nx60324z1), .dataa (
+                          average_volume_right_int[1]), .datab (
+                          average_volume_right_int[0]), .datad (U_1_PWR)) ;
+                          defparam U_5_rtlc2_1665_sub_6_ix31_fadd.lut_mask = 16'h6611;
+    cycloneive_lcell_comb U_5_rtlc2_1665_sub_6_ix35_fadd (.combout (
+                          U_5_rtlc2n4610[2]), .cout (nx36360z1), .dataa (
+                          average_volume_right_int[2]), .datad (U_1_PWR), .cin (
+                          nx60324z1)) ;
+                          defparam U_5_rtlc2_1665_sub_6_ix35_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1665_sub_6_ix35_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1665_sub_6_ix39_fadd (.combout (
+                          U_5_rtlc2n4610[3]), .cout (nx45507z1), .dataa (
+                          average_volume_right_int[3]), .datad (U_1_PWR), .cin (
+                          nx36360z1)) ;
+                          defparam U_5_rtlc2_1665_sub_6_ix39_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1665_sub_6_ix39_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1665_sub_6_ix43_fadd (.combout (
+                          U_5_rtlc2n4610[4]), .cout (nx14359z1), .dataa (
+                          average_volume_right_int[4]), .datad (U_1_PWR), .cin (
+                          nx45507z1)) ;
+                          defparam U_5_rtlc2_1665_sub_6_ix43_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1665_sub_6_ix43_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1665_sub_6_ix47_fadd (.combout (
+                          U_5_rtlc2n4610[5]), .cout (nx34846z1), .dataa (
+                          average_volume_right_int[5]), .datad (U_1_PWR), .cin (
+                          nx14359z1)) ;
+                          defparam U_5_rtlc2_1665_sub_6_ix47_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1665_sub_6_ix47_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1665_sub_6_ix51_fadd (.combout (
+                          U_5_rtlc2n4610[6]), .cout (nx65078z1), .dataa (
+                          average_volume_right_int[6]), .datad (U_1_PWR), .cin (
+                          nx34846z1)) ;
+                          defparam U_5_rtlc2_1665_sub_6_ix51_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1665_sub_6_ix51_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1665_sub_6_ix55_fadd (.combout (
+                          U_5_rtlc2n4610[7]), .cout (nx33930z1), .dataa (
+                          average_volume_right_int[7]), .datad (U_1_PWR), .cin (
+                          nx65078z1)) ;
+                          defparam U_5_rtlc2_1665_sub_6_ix55_fadd.lut_mask = 16'h5af5;
+                          defparam U_5_rtlc2_1665_sub_6_ix55_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1665_sub_6_ix59_fadd (.combout (
+                          U_5_rtlc2n4610[8]), .cout (nx299z1), .dataa (
+                          average_volume_right_int[8]), .datad (U_1_PWR), .cin (
+                          nx33930z1)) ;
+                          defparam U_5_rtlc2_1665_sub_6_ix59_fadd.lut_mask = 16'ha550;
+                          defparam U_5_rtlc2_1665_sub_6_ix59_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1665_sub_6_ix61_fadd (.combout (
+                          U_5_rtlc2n4610[9]), .dataa (
+                          average_volume_right_int[9]), .datad (U_1_PWR), .cin (
+                          nx299z1)) ;
+                          defparam U_5_rtlc2_1665_sub_6_ix61_fadd.lut_mask = 16'h5a5a;
+                          defparam U_5_rtlc2_1665_sub_6_ix61_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc_275_sub_28_ix15_fadd (.cout (nx30502z1), .dataa (
+                          hcnt[2]), .datab (hcnt[1]), .datad (U_1_PWR)) ;
+                          defparam U_5_rtlc_275_sub_28_ix15_fadd.lut_mask = 16'h00ee;
+    cycloneive_lcell_comb U_5_rtlc_275_sub_28_ix17_fadd (.cout (nx18703z1), .dataa (
+                          hcnt[3]), .datad (U_1_PWR), .cin (nx30502z1)) ;
+                          defparam U_5_rtlc_275_sub_28_ix17_fadd.lut_mask = 16'h00fa;
+                          defparam U_5_rtlc_275_sub_28_ix17_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc_275_sub_28_ix21_fadd (.combout (nx37671z6), .cout (
+                          nx49851z1), .dataa (hcnt[4]), .datad (U_1_PWR), .cin (
+                          nx18703z1)) ;
+                          defparam U_5_rtlc_275_sub_28_ix21_fadd.lut_mask = 16'h5aa0;
+                          defparam U_5_rtlc_275_sub_28_ix21_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc_275_sub_28_ix25_fadd (.combout (nx37671z5), .cout (
+                          nx50073z1), .dataa (hcnt[5]), .datad (U_1_PWR), .cin (
+                          nx49851z1)) ;
+                          defparam U_5_rtlc_275_sub_28_ix25_fadd.lut_mask = 16'h5aa0;
+                          defparam U_5_rtlc_275_sub_28_ix25_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc_275_sub_28_ix29_fadd (.combout (nx37671z4), .cout (
+                          nx868z1), .dataa (hcnt[6]), .datad (U_1_PWR), .cin (
+                          nx50073z1)) ;
+                          defparam U_5_rtlc_275_sub_28_ix29_fadd.lut_mask = 16'ha5fa;
+                          defparam U_5_rtlc_275_sub_28_ix29_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc_275_sub_28_ix33_fadd (.combout (nx37671z3), .cout (
+                          nx30280z1), .dataa (hcnt[7]), .datad (U_1_PWR), .cin (
+                          nx868z1)) ;
+                          defparam U_5_rtlc_275_sub_28_ix33_fadd.lut_mask = 16'ha5fa;
+                          defparam U_5_rtlc_275_sub_28_ix33_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc_275_sub_28_ix37_fadd (.combout (nx37671z2), .cout (
+                          nx45854z1), .dataa (hcnt[8]), .datad (U_1_PWR), .cin (
+                          nx30280z1)) ;
+                          defparam U_5_rtlc_275_sub_28_ix37_fadd.lut_mask = 16'ha5fa;
+                          defparam U_5_rtlc_275_sub_28_ix37_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc_275_sub_28_ix39_fadd (.combout (nx37671z1), .dataa (
+                          hcnt[9]), .datad (U_1_PWR), .cin (nx45854z1)) ;
+                          defparam U_5_rtlc_275_sub_28_ix39_fadd.lut_mask = 16'ha5a5;
+                          defparam U_5_rtlc_275_sub_28_ix39_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb U_5_rtlc2_1654_gt_5_ix49_fadd_buf (.combout (
+                          nx29450z48), .datad (U_1_PWR), .cin (nx37859z1)) ;
+                          defparam U_5_rtlc2_1654_gt_5_ix49_fadd_buf.lut_mask = 16'hf0f0;
+                          defparam U_5_rtlc2_1654_gt_5_ix49_fadd_buf.sum_lutc_input = "cin";
+    dffeas U_1_reg_vga_blank_n (.q (vga_blank_n_dup_0), .d (nx48927z1), .clk (
+           clk65M_int), .ena (U_1_PWR), .clrn (U_1_PWR), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0)) ;
+    dffeas reg_q_11_ (.q (vcnt[11]), .d (inc_d_11_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_10_ (.q (vcnt[10]), .d (inc_d_10_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_9_ (.q (vcnt[9]), .d (inc_d_9_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_8_ (.q (vcnt[8]), .d (inc_d_8_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_7_ (.q (vcnt[7]), .d (inc_d_7_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_6_ (.q (vcnt[6]), .d (inc_d_6_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_5_ (.q (vcnt[5]), .d (inc_d_5_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_4_ (.q (vcnt[4]), .d (inc_d_4_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_3_ (.q (vcnt[3]), .d (inc_d_3_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_2_ (.q (vcnt[2]), .d (inc_d_2_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_1_ (.q (vcnt[1]), .d (inc_d_1_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_0_ (.q (vcnt[0]), .d (inc_d_0_), .clk (vga_hsync_n_dup_0), .ena (
+           U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx57253z2), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_11__dup_0 (.q (hcnt[11]), .d (inc_d_11__dup_235), .clk (
+           clk65M_int), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_10__dup_1 (.q (hcnt[10]), .d (inc_d_10__dup_233), .clk (
+           clk65M_int), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_9__dup_2 (.q (hcnt[9]), .d (inc_d_9__dup_231), .clk (clk65M_int
+           ), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_8__dup_3 (.q (hcnt[8]), .d (inc_d_8__dup_229), .clk (clk65M_int
+           ), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_7__dup_4 (.q (hcnt[7]), .d (inc_d_7__dup_227), .clk (clk65M_int
+           ), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_6__dup_5 (.q (hcnt[6]), .d (inc_d_6__dup_225), .clk (clk65M_int
+           ), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_5__dup_6 (.q (hcnt[5]), .d (inc_d_5__dup_223), .clk (clk65M_int
+           ), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_4__dup_7 (.q (hcnt[4]), .d (inc_d_4__dup_221), .clk (clk65M_int
+           ), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_3__dup_8 (.q (hcnt[3]), .d (inc_d_3__dup_219), .clk (clk65M_int
+           ), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_2__dup_9 (.q (hcnt[2]), .d (inc_d_2__dup_217), .clk (clk65M_int
+           ), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_1__dup_10 (.q (hcnt[1]), .d (inc_d_1__dup_215), .clk (
+           clk65M_int), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    dffeas reg_q_0__dup_11 (.q (hcnt[0]), .d (inc_d_0__dup_213), .clk (
+           clk65M_int), .ena (U_1_PWR), .clrn (reset_n_int), .prn (U_1_PWR), .asdata (
+           vga_sync_dup_0), .sclr (nx51781z1), .sload (vga_sync_dup_0)) ;
+    cycloneive_lcell_comb ix29450z49322 (.combout (nx29450z54), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49322.lut_mask = 16'hff97;
+    cycloneive_lcell_comb ix29450z49362 (.combout (nx29450z101), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49362.lut_mask = 16'hff75;
+    cycloneive_lcell_comb ix29450z49361 (.combout (nx29450z100), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49361.lut_mask = 16'hcbab;
+    cycloneive_lcell_comb ix29450z49358 (.combout (nx29450z96), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49358.lut_mask = 16'h0151;
+    cycloneive_lcell_comb ix29450z49357 (.combout (nx29450z95), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49357.lut_mask = 16'hdf52;
+    cycloneive_lcell_comb ix29450z49355 (.combout (nx29450z93), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49355.lut_mask = 16'hcbd5;
+    cycloneive_lcell_comb ix29450z49354 (.combout (nx29450z92), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49354.lut_mask = 16'hd77c;
+    cycloneive_lcell_comb ix29450z49369 (.combout (nx29450z108), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (U_5_rtlc2n4798[3])) ;
+                          defparam ix29450z49369.lut_mask = 16'h0068;
+    cycloneive_lcell_comb ix29450z49368 (.combout (nx29450z107), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49368.lut_mask = 16'h961a;
+    cycloneive_lcell_comb ix29450z49367 (.combout (nx29450z106), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49367.lut_mask = 16'hd319;
+    cycloneive_lcell_comb ix29450z49377 (.combout (nx29450z116), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49377.lut_mask = 16'h5445;
+    cycloneive_lcell_comb ix29450z49376 (.combout (nx29450z115), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49376.lut_mask = 16'h8faf;
+    cycloneive_lcell_comb ix29450z49374 (.combout (nx29450z113), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49374.lut_mask = 16'h75c0;
+    cycloneive_lcell_comb ix29450z49373 (.combout (nx29450z112), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49373.lut_mask = 16'h87d3;
+    cycloneive_lcell_comb ix29450z49345 (.combout (nx29450z83), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49345.lut_mask = 16'h0141;
+    cycloneive_lcell_comb ix29450z49346 (.combout (nx29450z84), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49346.lut_mask = 16'hb757;
+    cycloneive_lcell_comb ix29450z49344 (.combout (nx29450z82), .dataa (
+                          U_5_rtlc2n4798[1]), .datab (nx29450z67), .datac (
+                          nx29450z68), .datad (nx29450z66)) ;
+                          defparam ix29450z49344.lut_mask = 16'hebee;
+    cycloneive_lcell_comb ix29450z49341 (.combout (nx29450z79), .dataa (
+                          U_5_rtlc2n4736[2]), .datab (U_5_rtlc2n4736[0]), .datac (
+                          U_5_rtlc2n4736[4]), .datad (U_5_rtlc2n4736[1])) ;
+                          defparam ix29450z49341.lut_mask = 16'h1050;
+    cycloneive_lcell_comb ix29450z49337 (.combout (nx29450z75), .dataa (
+                          U_5_rtlc2n4736[4]), .datab (U_5_rtlc2n4736[1]), .datac (
+                          U_5_rtlc2n4736[0]), .datad (U_5_rtlc2n4736[2])) ;
+                          defparam ix29450z49337.lut_mask = 16'h557f;
+    cycloneive_lcell_comb ix29450z49335 (.combout (nx29450z73), .dataa (
+                          U_5_rtlc2n4736[1]), .datab (U_5_rtlc2n4736[2]), .datac (
+                          U_5_rtlc2n4736[4]), .datad (U_5_rtlc2n4736[0])) ;
+                          defparam ix29450z49335.lut_mask = 16'h0001;
+    cycloneive_lcell_comb ix29450z49334 (.combout (nx29450z72), .dataa (
+                          U_5_rtlc2n4736[1]), .datab (U_5_rtlc2n4736[2]), .datac (
+                          U_5_rtlc2n4736[4]), .datad (U_5_rtlc2n4736[3])) ;
+                          defparam ix29450z49334.lut_mask = 16'h8ccc;
+    cycloneive_lcell_comb ix29450z49327 (.combout (nx29450z65), .dataa (
+                          U_5_rtlc2n4736[1]), .datab (U_5_rtlc2n4736[3]), .datac (
+                          U_5_rtlc2n4736[5]), .datad (U_5_rtlc2n4736[4])) ;
+                          defparam ix29450z49327.lut_mask = 16'h060a;
+    cycloneive_lcell_comb ix29450z49326 (.combout (nx29450z62), .dataa (
+                          U_5_rtlc2n4736[1]), .datab (U_5_rtlc2n4736[3]), .datac (
+                          U_5_rtlc2n4736[0]), .datad (U_5_rtlc2n4736[5])) ;
+                          defparam ix29450z49326.lut_mask = 16'h002a;
+    cycloneive_lcell_comb ix29450z49325 (.combout (nx29450z57), .dataa (
+                          U_5_rtlc2n4736[1]), .datab (U_5_rtlc2n4736[3]), .datac (
+                          U_5_rtlc2n4736[0]), .datad (U_5_rtlc2n4736[5])) ;
+                          defparam ix29450z49325.lut_mask = 16'h01aa;
+    cycloneive_lcell_comb ix29450z49328 (.combout (nx29450z66), .datac (
+                          U_5_rtlc2n4736[5]), .datad (U_5_rtlc2n4736[0])) ;
+                          defparam ix29450z49328.lut_mask = 16'h0f00;
+    cycloneive_lcell_comb ix57253z49270 (.combout (nx57253z2), .dataa (nx57253z3
+                          ), .datab (nx57253z4), .datac (nx57253z5), .datad (
+                          nx57253z6)) ;
+                          defparam ix57253z49270.lut_mask = 16'h8000;
+    cycloneive_lcell_comb ix51781z49269 (.combout (nx51781z1), .dataa (nx51781z2
+                          ), .datab (nx51781z3), .datac (nx51781z4), .datad (
+                          nx51781z5)) ;
+                          defparam ix51781z49269.lut_mask = 16'h8000;
+    cycloneive_lcell_comb ix41095z49269 (.combout (nx41095z1), .dataa (nx41095z2
+                          ), .datab (nx41095z4), .datac (hcnt[10]), .datad (
+                          hcnt[11])) ;
+                          defparam ix41095z49269.lut_mask = 16'h0010;
+    cycloneive_lcell_comb ix55169z49269 (.combout (nx55169z1), .dataa (nx57253z4
+                          ), .datab (reset_n_int), .datac (vcnt[8]), .datad (
+                          vcnt[9])) ;
+                          defparam ix55169z49269.lut_mask = 16'hf777;
+    cycloneive_lcell_comb ix55169z49270 (.combout (nx55169z2), .dataa (nx55169z3
+                          ), .datab (nx55169z4), .datac (nx55169z6), .datad (
+                          nx57253z4)) ;
+                          defparam ix55169z49270.lut_mask = 16'hfdf0;
+    cycloneive_lcell_comb ix29450z49329 (.combout (nx29450z67), .datab (vcnt[1])
+                          , .datac (vcnt[2]), .datad (vcnt[3])) ;
+                          defparam ix29450z49329.lut_mask = 16'hfc03;
+    cycloneive_lcell_comb ix29450z49330 (.combout (nx29450z68), .datac (vcnt[1])
+                          , .datad (vcnt[2])) ;
+                          defparam ix29450z49330.lut_mask = 16'hf00f;
+    cycloneive_lcell_comb ix29450z49340 (.combout (nx29450z78), .dataa (
+                          nx29450z79), .datab (U_5_rtlc2n4736[3]), .datac (
+                          U_5_rtlc2n4736[4]), .datad (U_5_rtlc2n4736[5])) ;
+                          defparam ix29450z49340.lut_mask = 16'hff47;
+    cycloneive_lcell_comb ix29450z49336 (.combout (nx29450z74), .datab (
+                          nx29450z75), .datac (U_5_rtlc2n4736[3]), .datad (
+                          U_5_rtlc2n4736[5])) ;
+                          defparam ix29450z49336.lut_mask = 16'h00c0;
+    cycloneive_lcell_comb ix29450z49333 (.combout (nx29450z71), .dataa (
+                          nx29450z72), .datab (nx29450z73), .datac (
+                          U_5_rtlc2n4736[3]), .datad (U_5_rtlc2n4736[5])) ;
+                          defparam ix29450z49333.lut_mask = 16'h0caa;
+    cycloneive_lcell_comb ix29450z49338 (.combout (U_5_rtlc2n4798[4]), .dataa (
+                          nx29450z77), .datab (nx29450z71), .datac (nx29450z74)
+                          , .datad (nx29450z78)) ;
+                          defparam ix29450z49338.lut_mask = 16'h807f;
+    cycloneive_lcell_comb ix29450z49331 (.combout (U_5_rtlc2n4798[3]), .dataa (
+                          nx29450z70), .datab (nx29450z56), .datac (nx29450z71)
+                          , .datad (nx29450z74)) ;
+                          defparam ix29450z49331.lut_mask = 16'h1fe0;
+    cycloneive_lcell_comb ix29450z49347 (.combout (U_5_rtlc2n4798[2]), .datab (
+                          nx29450z70), .datac (nx29450z56), .datad (nx29450z71)
+                          ) ;
+                          defparam ix29450z49347.lut_mask = 16'h03fc;
+    cycloneive_lcell_comb ix29450z49323 (.combout (U_5_rtlc2n4798[1]), .dataa (
+                          nx29450z56), .datab (nx29450z65), .datac (nx29450z66)
+                          , .datad (U_5_rtlc2n4736[2])) ;
+                          defparam ix29450z49323.lut_mask = 16'he1a5;
+    cycloneive_lcell_comb ix29450z49294 (.combout (nx29450z25), .dataa (
+                          nx57253z4), .datab (vcnt[7]), .datac (vcnt[8]), .datad (
+                          vcnt[9])) ;
+                          defparam ix29450z49294.lut_mask = 16'h02aa;
+    cycloneive_lcell_comb ix29450z49279 (.combout (nx29450z10), .dataa (
+                          nx29450z11), .datab (hcnt[1]), .datac (hcnt[4]), .datad (
+                          hcnt[5])) ;
+                          defparam ix29450z49279.lut_mask = 16'hd000;
+    cycloneive_lcell_comb ix29450z49278 (.combout (nx29450z9), .datab (hcnt[6])
+                          , .datac (hcnt[7]), .datad (hcnt[8])) ;
+                          defparam ix29450z49278.lut_mask = 16'hfffc;
+    cycloneive_lcell_comb ix29450z49301 (.combout (nx29450z32), .dataa (
+                          nx29450z33), .datab (nx29450z9), .datac (hcnt[4]), .datad (
+                          hcnt[5])) ;
+                          defparam ix29450z49301.lut_mask = 16'heccc;
+    cycloneive_lcell_comb ix29450z49298 (.combout (nx29450z29), .dataa (
+                          nx29450z30), .datab (hcnt[5]), .datac (hcnt[6]), .datad (
+                          hcnt[7])) ;
+                          defparam ix29450z49298.lut_mask = 16'h02ff;
+    cycloneive_lcell_comb ix29450z49269 (.combout (nx29450z1), .dataa (nx29450z2
+                          ), .datab (nx29450z26), .datac (nx29450z49), .datad (
+                          nx29450z51)) ;
+                          defparam ix29450z49269.lut_mask = 16'hffce;
+    cycloneive_lcell_comb ix21474z49269 (.combout (nx21474z1), .dataa (nx21474z2
+                          ), .datab (nx29450z26), .datac (nx29450z49), .datad (
+                          nx29450z51)) ;
+                          defparam ix21474z49269.lut_mask = 16'hffce;
+    cycloneive_lcell_comb ix22449z49269 (.combout (nx22449z1), .dataa (
+                          nx29450z26), .datab (nx22449z2), .datac (nx29450z49), 
+                          .datad (nx29450z51)) ;
+                          defparam ix22449z49269.lut_mask = 16'hffae;
+    cycloneive_lcell_comb ix48927z49269 (.combout (nx48927z1), .datac (vblank), 
+                          .datad (nx48927z2)) ;
+                          defparam ix48927z49269.lut_mask = 16'h0f00;
+    cycloneive_lcell_comb ix29450z49359 (.combout (nx29450z98), .dataa (
+                          nx29450z99), .datab (nx29450z101), .datac (
+                          U_5_rtlc2n4798[3]), .datad (nx29450z78)) ;
+                          defparam ix29450z49359.lut_mask = 16'heaaa;
+    cycloneive_lcell_comb ix29450z49342 (.combout (nx29450z80), .dataa (
+                          nx29450z81), .datab (nx29450z84), .datac (
+                          U_5_rtlc2n4798[3]), .datad (U_5_rtlc2n4798[4])) ;
+                          defparam ix29450z49342.lut_mask = 16'haeaf;
+    cycloneive_lcell_comb ix21474z49271 (.combout (nx21474z3), .datac (vcnt[0])
+                          , .datad (vcnt[1])) ;
+                          defparam ix21474z49271.lut_mask = 16'h00f0;
+    cycloneive_lcell_comb ix41095z49271 (.combout (nx41095z3), .datac (hcnt[5])
+                          , .datad (hcnt[6])) ;
+                          defparam ix41095z49271.lut_mask = 16'h000f;
+    cycloneive_lcell_comb ix29450z49283 (.combout (nx29450z14), .datac (hcnt[6])
+                          , .datad (hcnt[7])) ;
+                          defparam ix29450z49283.lut_mask = 16'hfff0;
+    cycloneive_lcell_comb ix41095z49272 (.combout (nx41095z4), .datac (hcnt[8])
+                          , .datad (hcnt[9])) ;
+                          defparam ix41095z49272.lut_mask = 16'hfff0;
+    cycloneive_lcell_comb ix29450z49277 (.combout (nx29450z8), .datac (hcnt[10])
+                          , .datad (hcnt[11])) ;
+                          defparam ix29450z49277.lut_mask = 16'hfff0;
+    cycloneive_lcell_comb ix29450z49275 (.combout (a_4_), .datac (vcnt[4]), .datad (
+                          vcnt[5])) ;
+                          defparam ix29450z49275.lut_mask = 16'hfff0;
+    cycloneive_lcell_comb ix29450z49339 (.combout (nx29450z77), .dataa (
+                          nx29450z56), .datab (nx29450z65), .datac (nx29450z66)
+                          , .datad (U_5_rtlc2n4736[2])) ;
+                          defparam ix29450z49339.lut_mask = 16'hfefa;
+    cycloneive_lcell_comb ix29450z49281 (.combout (nx29450z12), .dataa (
+                          nx29450z13), .datab (nx41095z4), .datac (nx29450z14), 
+                          .datad (nx29450z10)) ;
+                          defparam ix29450z49281.lut_mask = 16'haaa8;
+    cycloneive_lcell_comb ix29450z49284 (.combout (nx29450z15), .dataa (
+                          nx29450z16), .datab (nx29450z19), .datac (nx29450z23)
+                          , .datad (hcnt[7])) ;
+                          defparam ix29450z49284.lut_mask = 16'hc888;
+    cycloneive_lcell_comb ix7884z49269 (.combout (nx7884z1), .dataa (nx55169z7)
+                          , .datab (nx7884z2), .datac (nx7884z3), .datad (
+                          nx57253z6)) ;
+                          defparam ix7884z49269.lut_mask = 16'hfeff;
+    cycloneive_lcell_comb ix7884z49272 (.combout (nx7884z4), .dataa (nx55169z5)
+                          , .datab (nx7884z2), .datac (nx7884z5), .datad (
+                          nx7884z6)) ;
+                          defparam ix7884z49272.lut_mask = 16'hfeff;
+    cycloneive_lcell_comb ix29450z49370 (.combout (nx29450z109), .datab (hcnt[1]
+                          ), .datac (hcnt[2]), .datad (hcnt[3])) ;
+                          defparam ix29450z49370.lut_mask = 16'h03c0;
+    cycloneive_lcell_comb ix29450z49379 (.combout (nx29450z118), .datab (hcnt[1]
+                          ), .datac (hcnt[2]), .datad (hcnt[3])) ;
+                          defparam ix29450z49379.lut_mask = 16'h003c;
+    cycloneive_lcell_comb ix29450z49274 (.combout (nx29450z6), .datab (vcnt[1])
+                          , .datac (vcnt[2]), .datad (vcnt[3])) ;
+                          defparam ix29450z49274.lut_mask = 16'h0003;
+    cycloneive_lcell_comb ix29450z49271 (.combout (nx29450z3), .dataa (nx29450z4
+                          ), .datab (nx29450z5), .datac (nx29450z7), .datad (
+                          nx29450z12)) ;
+                          defparam ix29450z49271.lut_mask = 16'h8000;
+    cycloneive_lcell_comb ix29450z49276 (.combout (nx29450z7), .dataa (nx29450z8
+                          ), .datab (nx29450z9), .datac (nx29450z10), .datad (
+                          hcnt[9])) ;
+                          defparam ix29450z49276.lut_mask = 16'h0155;
+    cycloneive_lcell_comb ix57253z49274 (.combout (nx57253z6), .datac (vcnt[6])
+                          , .datad (vcnt[7])) ;
+                          defparam ix57253z49274.lut_mask = 16'h000f;
+    cycloneive_lcell_comb ix29450z49378 (.combout (nx29450z117), .dataa (
+                          nx29450z70), .datab (nx29450z56), .datac (nx29450z3), 
+                          .datad (nx29450z71)) ;
+                          defparam ix29450z49378.lut_mask = 16'he010;
+    cycloneive_lcell_comb ix29450z49302 (.combout (nx29450z33), .dataa (hcnt[0])
+                          , .datab (hcnt[1]), .datac (hcnt[2]), .datad (hcnt[3])
+                          ) ;
+                          defparam ix29450z49302.lut_mask = 16'hfff8;
+    cycloneive_lcell_comb ix29450z49303 (.combout (nx29450z34), .dataa (
+                          nx29450z35), .datab (nx29450z41), .datac (nx29450z42)
+                          , .datad (nx29450z47)) ;
+                          defparam ix29450z49303.lut_mask = 16'hea00;
+    cycloneive_lcell_comb ix29450z49356 (.combout (nx29450z94), .datab (
+                          nx29450z95), .datac (nx29450z96), .datad (
+                          U_5_rtlc2n4798[3])) ;
+                          defparam ix29450z49356.lut_mask = 16'hf0cc;
+    cycloneive_lcell_comb ix29450z49353 (.combout (nx29450z91), .datab (
+                          nx29450z92), .datac (nx29450z93), .datad (
+                          U_5_rtlc2n4798[3])) ;
+                          defparam ix29450z49353.lut_mask = 16'hf0cc;
+    cycloneive_lcell_comb ix29450z49300 (.combout (nx29450z31), .datab (hcnt[9])
+                          , .datac (hcnt[10]), .datad (hcnt[11])) ;
+                          defparam ix29450z49300.lut_mask = 16'h000c;
+    cycloneive_lcell_comb ix29450z49366 (.combout (nx29450z105), .datab (
+                          nx29450z106), .datac (nx29450z107), .datad (
+                          U_5_rtlc2n4798[3])) ;
+                          defparam ix29450z49366.lut_mask = 16'hf0cc;
+    cycloneive_lcell_comb ix29450z49375 (.combout (nx29450z114), .datab (
+                          nx29450z115), .datac (nx29450z116), .datad (
+                          U_5_rtlc2n4798[3])) ;
+                          defparam ix29450z49375.lut_mask = 16'hf0cc;
+    cycloneive_lcell_comb ix29450z49372 (.combout (nx29450z111), .datab (
+                          nx29450z112), .datac (nx29450z113), .datad (
+                          U_5_rtlc2n4798[3])) ;
+                          defparam ix29450z49372.lut_mask = 16'hf0cc;
+    cycloneive_lcell_comb ix29450z49273 (.combout (nx29450z5), .dataa (nx57253z4
+                          ), .datab (nx29450z6), .datac (a_4_), .datad (vcnt[6])
+                          ) ;
+                          defparam ix29450z49273.lut_mask = 16'h08aa;
+    cycloneive_lcell_comb ix51781z49273 (.combout (nx51781z5), .datac (hcnt[7])
+                          , .datad (hcnt[8])) ;
+                          defparam ix51781z49273.lut_mask = 16'h0f00;
+    cycloneive_lcell_comb ix29450z49321 (.combout (nx29450z53), .datab (
+                          nx29450z54), .datac (U_5_rtlc2n4798[3]), .datad (
+                          U_5_rtlc2n4798[4])) ;
+                          defparam ix29450z49321.lut_mask = 16'h0cff;
+    cycloneive_lcell_comb ix57253z49273 (.combout (nx57253z5), .dataa (vcnt[2])
+                          , .datab (vcnt[3]), .datac (vcnt[4]), .datad (vcnt[5])
+                          ) ;
+                          defparam ix57253z49273.lut_mask = 16'h0200;
+    cycloneive_lcell_comb ix51781z49272 (.combout (nx51781z4), .dataa (hcnt[6])
+                          , .datab (hcnt[9]), .datac (hcnt[10]), .datad (
+                          hcnt[11])) ;
+                          defparam ix51781z49272.lut_mask = 16'h0020;
+    cycloneive_lcell_comb ix29450z49324 (.combout (nx29450z56), .dataa (
+                          nx29450z57), .datab (nx29450z62), .datac (
+                          U_5_rtlc2n4736[2]), .datad (U_5_rtlc2n4736[4])) ;
+                          defparam ix29450z49324.lut_mask = 16'h0c0a;
+    cycloneive_lcell_comb ix29450z49343 (.combout (nx29450z81), .dataa (
+                          nx29450z82), .datab (nx29450z83), .datac (
+                          U_5_rtlc2n4798[3]), .datad (U_5_rtlc2n4798[4])) ;
+                          defparam ix29450z49343.lut_mask = 16'hc0aa;
+    cycloneive_lcell_comb ix29450z49296 (.combout (nx29450z27), .dataa (
+                          nx29450z28), .datab (nx29450z31), .datac (nx29450z32)
+                          , .datad (hcnt[8])) ;
+                          defparam ix29450z49296.lut_mask = 16'h0080;
+    cycloneive_lcell_comb ix29450z49319 (.combout (nx29450z51), .dataa (
+                          nx29450z52), .datab (nx29450z86), .datac (nx29450z102)
+                          , .datad (nx29450z118)) ;
+                          defparam ix29450z49319.lut_mask = 16'hfefc;
+    cycloneive_lcell_comb ix29450z49371 (.combout (nx29450z110), .datab (
+                          nx29450z111), .datac (nx29450z114), .datad (
+                          U_5_rtlc2n4798[4])) ;
+                          defparam ix29450z49371.lut_mask = 16'hf0cc;
+    cycloneive_lcell_comb ix29450z49363 (.combout (nx29450z102), .dataa (
+                          nx29450z103), .datab (nx29450z110), .datac (
+                          nx29450z117), .datad (nx29450z109)) ;
+                          defparam ix29450z49363.lut_mask = 16'heaaa;
+    cycloneive_lcell_comb ix29450z49365 (.combout (nx29450z104), .datab (
+                          nx29450z105), .datac (nx29450z108), .datad (
+                          U_5_rtlc2n4798[4])) ;
+                          defparam ix29450z49365.lut_mask = 16'hf0cc;
+    cycloneive_lcell_comb ix29450z49348 (.combout (nx29450z86), .dataa (
+                          nx29450z87), .datab (nx29450z88), .datac (nx29450z97)
+                          , .datad (nx29450z98)) ;
+                          defparam ix29450z49348.lut_mask = 16'hfefc;
+    cycloneive_lcell_comb ix29450z49352 (.combout (nx29450z90), .datab (
+                          nx29450z91), .datac (nx29450z94), .datad (
+                          U_5_rtlc2n4798[4])) ;
+                          defparam ix29450z49352.lut_mask = 16'hf0cc;
+    cycloneive_lcell_comb ix29450z49320 (.combout (nx29450z52), .dataa (
+                          nx29450z53), .datab (nx29450z3), .datac (nx29450z80), 
+                          .datad (U_5_rtlc2n4798[2])) ;
+                          defparam ix29450z49320.lut_mask = 16'h88c0;
+    cycloneive_lcell_comb ix29450z49317 (.combout (nx29450z49), .dataa (
+                          nx29450z50), .datab (nx29450z28), .datac (nx29450z34)
+                          , .datad (nx29450z25)) ;
+                          defparam ix29450z49317.lut_mask = 16'hf800;
+    cycloneive_lcell_comb ix7884z49271 (.combout (nx7884z3), .dataa (vcnt[0]), .datab (
+                          vcnt[1]), .datac (vcnt[2]), .datad (vcnt[3])) ;
+                          defparam ix7884z49271.lut_mask = 16'hfc07;
+    cycloneive_lcell_comb ix7884z49274 (.combout (nx7884z6), .dataa (nx57253z4)
+                          , .datab (nx57253z6), .datac (vcnt[4]), .datad (
+                          vcnt[5])) ;
+                          defparam ix7884z49274.lut_mask = 16'h0008;
+    cycloneive_lcell_comb ix22449z49271 (.combout (nx22449z3), .datac (vcnt[0])
+                          , .datad (vcnt[1])) ;
+                          defparam ix22449z49271.lut_mask = 16'hf00f;
+    cycloneive_lcell_comb ix29450z49282 (.combout (nx29450z13), .dataa (
+                          nx57253z6), .datab (nx29450z6), .datac (vcnt[4]), .datad (
+                          vcnt[5])) ;
+                          defparam ix29450z49282.lut_mask = 16'h7555;
+    cycloneive_lcell_comb ix29450z49299 (.combout (nx29450z30), .dataa (hcnt[1])
+                          , .datab (hcnt[2]), .datac (hcnt[3]), .datad (hcnt[4])
+                          ) ;
+                          defparam ix29450z49299.lut_mask = 16'h07ff;
+    cycloneive_lcell_comb ix7884z49273 (.combout (nx7884z5), .datac (vcnt[0]), .datad (
+                          vcnt[1])) ;
+                          defparam ix7884z49273.lut_mask = 16'hf000;
+    cycloneive_lcell_comb ix7884z49270 (.combout (nx7884z2), .dataa (nx55169z3)
+                          , .datab (reset_n_int), .datac (vcnt[0]), .datad (
+                          vcnt[3])) ;
+                          defparam ix7884z49270.lut_mask = 16'hf777;
+    cycloneive_lcell_comb ix22449z49270 (.combout (nx22449z2), .dataa (nx22449z3
+                          ), .datab (nx29450z3), .datac (nx29450z15), .datad (
+                          nx29450z25)) ;
+                          defparam ix22449z49270.lut_mask = 16'h0222;
+    cycloneive_lcell_comb ix29450z49295 (.combout (nx29450z26), .dataa (
+                          nx29450z27), .datab (nx29450z34), .datac (nx29450z48)
+                          , .datad (nx29450z25)) ;
+                          defparam ix29450z49295.lut_mask = 16'he000;
+    cycloneive_lcell_comb ix29450z49280 (.combout (nx29450z11), .datac (hcnt[2])
+                          , .datad (hcnt[3])) ;
+                          defparam ix29450z49280.lut_mask = 16'h000f;
+    cycloneive_lcell_comb ix29450z49364 (.combout (nx29450z103), .dataa (
+                          nx29450z104), .datab (nx29450z3), .datac (nx29450z109)
+                          , .datad (U_5_rtlc2n4798[2])) ;
+                          defparam ix29450z49364.lut_mask = 16'h8000;
+    cycloneive_lcell_comb ix29450z49350 (.combout (nx29450z88), .dataa (
+                          nx29450z89), .datab (nx29450z90), .datac (nx29450z3), 
+                          .datad (U_5_rtlc2n4798[2])) ;
+                          defparam ix29450z49350.lut_mask = 16'h0080;
+    cycloneive_lcell_comb ix29450z49290 (.combout (nx29450z21), .dataa (
+                          nx29450z22), .datab (nx29450z6), .datac (a_4_), .datad (
+                          vcnt[7])) ;
+                          defparam ix29450z49290.lut_mask = 16'hfb00;
+    cycloneive_lcell_comb ix29450z49291 (.combout (nx29450z22), .datac (vcnt[0])
+                          , .datad (vcnt[6])) ;
+                          defparam ix29450z49291.lut_mask = 16'hfff0;
+    cycloneive_lcell_comb ix29450z49349 (.combout (nx29450z87), .dataa (
+                          nx29450z3), .datab (U_5_rtlc2n4798[2]), .datac (
+                          hcnt[1]), .datad (hcnt[2])) ;
+                          defparam ix29450z49349.lut_mask = 16'h0880;
+    cycloneive_lcell_comb ix29450z49360 (.combout (nx29450z99), .dataa (
+                          nx29450z100), .datab (nx29450z54), .datac (nx29450z74)
+                          , .datad (nx29450z78)) ;
+                          defparam ix29450z49360.lut_mask = 16'h0a0c;
+    cycloneive_lcell_comb ix29450z49351 (.combout (nx29450z89), .datab (hcnt[1])
+                          , .datac (hcnt[2]), .datad (hcnt[3])) ;
+                          defparam ix29450z49351.lut_mask = 16'h3c00;
+    cycloneive_lcell_comb ix57253z49272 (.combout (nx57253z4), .datac (vcnt[10])
+                          , .datad (vcnt[11])) ;
+                          defparam ix57253z49272.lut_mask = 16'h000f;
+    cycloneive_lcell_comb ix29450z49272 (.combout (nx29450z4), .datab (vcnt[7])
+                          , .datac (vcnt[8]), .datad (vcnt[9])) ;
+                          defparam ix29450z49272.lut_mask = 16'h0003;
+    cycloneive_lcell_comb ix55169z49274 (.combout (nx55169z6), .dataa (nx55169z7
+                          ), .datab (nx57253z6), .datac (nx29450z6), .datad (
+                          reset_n_int)) ;
+                          defparam ix55169z49274.lut_mask = 16'h40ff;
+    cycloneive_lcell_comb ix55169z49272 (.combout (nx55169z4), .dataa (nx55169z5
+                          ), .datab (nx57253z6), .datac (a_4_), .datad (vcnt[0])
+                          ) ;
+                          defparam ix55169z49272.lut_mask = 16'h0004;
+    cycloneive_lcell_comb ix55169z49271 (.combout (nx55169z3), .datac (vcnt[8])
+                          , .datad (vcnt[9])) ;
+                          defparam ix55169z49271.lut_mask = 16'hf000;
+    cycloneive_lcell_comb ix55169z49275 (.combout (nx55169z7), .dataa (vcnt[4])
+                          , .datab (vcnt[5]), .datac (vcnt[10]), .datad (
+                          vcnt[11])) ;
+                          defparam ix55169z49275.lut_mask = 16'hfffe;
+    cycloneive_lcell_comb ix55169z49273 (.combout (nx55169z5), .datac (vcnt[2])
+                          , .datad (vcnt[3])) ;
+                          defparam ix55169z49273.lut_mask = 16'hfff0;
+    cycloneive_lcell_comb ix41095z49270 (.combout (nx41095z2), .dataa (nx41095z3
+                          ), .datab (hcnt[3]), .datac (hcnt[4]), .datad (hcnt[7]
+                          )) ;
+                          defparam ix41095z49270.lut_mask = 16'h552a;
+    cycloneive_lcell_comb ix51781z49271 (.combout (nx51781z3), .datac (hcnt[0])
+                          , .datad (hcnt[1])) ;
+                          defparam ix51781z49271.lut_mask = 16'h000f;
+    cycloneive_lcell_comb ix51781z49270 (.combout (nx51781z2), .dataa (hcnt[2])
+                          , .datab (hcnt[3]), .datac (hcnt[4]), .datad (hcnt[5])
+                          ) ;
+                          defparam ix51781z49270.lut_mask = 16'h0001;
+    cycloneive_lcell_comb ix57253z49271 (.combout (nx57253z3), .dataa (vcnt[0])
+                          , .datab (vcnt[1]), .datac (vcnt[8]), .datad (vcnt[9])
+                          ) ;
+                          defparam ix57253z49271.lut_mask = 16'h2000;
+    cycloneive_lcell_comb ix21474z49270 (.combout (nx21474z2), .dataa (nx29450z3
+                          ), .datab (nx29450z15), .datac (nx21474z3), .datad (
+                          nx29450z25)) ;
+                          defparam ix21474z49270.lut_mask = 16'h1050;
+    cycloneive_lcell_comb ix29450z49270 (.combout (nx29450z2), .dataa (nx29450z3
+                          ), .datab (nx29450z15), .datac (nx29450z25), .datad (
+                          vcnt[1])) ;
+                          defparam ix29450z49270.lut_mask = 16'h1500;
+    cycloneive_lcell_comb ix29450z49292 (.combout (nx29450z23), .dataa (
+                          nx29450z24), .datab (hcnt[5]), .datac (hcnt[6]), .datad (
+                          hcnt[4])) ;
+                          defparam ix29450z49292.lut_mask = 16'h0f2f;
+    cycloneive_lcell_comb ix29450z49287 (.combout (nx29450z18), .datab (hcnt[0])
+                          , .datac (hcnt[1]), .datad (hcnt[2])) ;
+                          defparam ix29450z49287.lut_mask = 16'hffc0;
+    cycloneive_lcell_comb ix29450z49293 (.combout (nx29450z24), .datab (hcnt[1])
+                          , .datac (hcnt[2]), .datad (hcnt[3])) ;
+                          defparam ix29450z49293.lut_mask = 16'h3fff;
+    cycloneive_lcell_comb ix29450z49288 (.combout (nx29450z19), .dataa (
+                          nx29450z20), .datab (vcnt[8]), .datac (vcnt[9]), .datad (
+                          nx29450z21)) ;
+                          defparam ix29450z49288.lut_mask = 16'haaa8;
+    cycloneive_lcell_comb ix29450z49289 (.combout (nx29450z20), .dataa (hcnt[9])
+                          , .datab (hcnt[10]), .datac (hcnt[11]), .datad (
+                          hcnt[8])) ;
+                          defparam ix29450z49289.lut_mask = 16'h0100;
+    cycloneive_lcell_comb ix29450z49285 (.combout (nx29450z16), .dataa (
+                          nx29450z17), .datab (nx29450z18), .datac (hcnt[3]), .datad (
+                          hcnt[4])) ;
+                          defparam ix29450z49285.lut_mask = 16'haa80;
+    cycloneive_lcell_comb ix29450z49286 (.combout (nx29450z17), .datab (hcnt[7])
+                          , .datac (hcnt[5]), .datad (hcnt[6])) ;
+                          defparam ix29450z49286.lut_mask = 16'h3000;
+    cycloneive_lcell_comb ix29450z49311 (.combout (nx29450z42), .dataa (
+                          nx29450z43), .datab (nx29450z44), .datac (nx29450z45)
+                          , .datad (nx29450z46)) ;
+                          defparam ix29450z49311.lut_mask = 16'heac0;
+    cycloneive_lcell_comb ix29450z49315 (.combout (nx29450z46), .dataa (
+                          nx29450z33), .datab (hcnt[5]), .datac (hcnt[6]), .datad (
+                          hcnt[4])) ;
+                          defparam ix29450z49315.lut_mask = 16'hfcf8;
+    cycloneive_lcell_comb ix29450z49316 (.combout (nx29450z47), .datab (
+                          nx29450z21), .datac (vcnt[8]), .datad (vcnt[9])) ;
+                          defparam ix29450z49316.lut_mask = 16'hfffc;
+    cycloneive_lcell_comb ix29450z49306 (.combout (nx29450z37), .dataa (hcnt[3])
+                          , .datab (hcnt[4]), .datac (hcnt[1]), .datad (hcnt[2])
+                          ) ;
+                          defparam ix29450z49306.lut_mask = 16'h7fff;
+    cycloneive_lcell_comb ix29450z49310 (.combout (nx29450z41), .datab (hcnt[9])
+                          , .datac (hcnt[10]), .datad (hcnt[11])) ;
+                          defparam ix29450z49310.lut_mask = 16'h0003;
+    cycloneive_lcell_comb ix29450z49304 (.combout (nx29450z35), .dataa (
+                          nx29450z36), .datab (nx29450z38), .datac (nx29450z8), 
+                          .datad (hcnt[9])) ;
+                          defparam ix29450z49304.lut_mask = 16'h0e00;
+    cycloneive_lcell_comb ix29450z49313 (.combout (nx29450z44), .dataa (hcnt[3])
+                          , .datab (hcnt[4]), .datac (hcnt[7]), .datad (
+                          nx41095z4)) ;
+                          defparam ix29450z49313.lut_mask = 16'h0100;
+    cycloneive_lcell_comb ix29450z49312 (.combout (nx29450z43), .datac (hcnt[8])
+                          , .datad (hcnt[7])) ;
+                          defparam ix29450z49312.lut_mask = 16'h0f00;
+    cycloneive_lcell_comb ix29450z49307 (.combout (nx29450z38), .dataa (
+                          nx29450z39), .datab (nx29450z40), .datac (hcnt[6]), .datad (
+                          hcnt[8])) ;
+                          defparam ix29450z49307.lut_mask = 16'h0040;
+    cycloneive_lcell_comb ix29450z49309 (.combout (nx29450z40), .dataa (hcnt[0])
+                          , .datab (hcnt[5]), .datac (hcnt[1]), .datad (hcnt[2])
+                          ) ;
+                          defparam ix29450z49309.lut_mask = 16'hcc80;
+    cycloneive_lcell_comb ix29450z49305 (.combout (nx29450z36), .dataa (
+                          nx29450z37), .datab (nx51781z5), .datac (hcnt[5]), .datad (
+                          hcnt[6])) ;
+                          defparam ix29450z49305.lut_mask = 16'h08cc;
+    cycloneive_lcell_comb ix29450z49308 (.combout (nx29450z39), .datac (hcnt[3])
+                          , .datad (hcnt[4])) ;
+                          defparam ix29450z49308.lut_mask = 16'h0fff;
+    cycloneive_lcell_comb ix29450z49297 (.combout (nx29450z28), .dataa (
+                          nx29450z21), .datab (vcnt[8]), .datac (vcnt[9]), .datad (
+                          nx29450z29)) ;
+                          defparam ix29450z49297.lut_mask = 16'hfe00;
+    cycloneive_lcell_comb ix29450z49318 (.combout (nx29450z50), .dataa (
+                          nx29450z32), .datab (hcnt[8]), .datac (nx29450z8), .datad (
+                          hcnt[9])) ;
+                          defparam ix29450z49318.lut_mask = 16'h0200;
+    dffeas U_7_reg_vga_b_0_ (.q (vga_b_dup_0[7]), .d (vga_rgb_7_), .clk (
+           clk65M_int), .clrn (reset_n_int), .prn (U_1_PWR)) ;
+    dffeas U_7_reg_vga_g_0_ (.q (vga_g_dup_0[7]), .d (vga_rgb_8_), .clk (
+           clk65M_int), .clrn (reset_n_int), .prn (U_1_PWR)) ;
+    dffeas U_7_reg_vga_r_0_ (.q (vga_r_dup_0[7]), .d (vga_rgb_16_), .clk (
+           clk65M_int), .clrn (reset_n_int), .prn (U_1_PWR)) ;
+    dffeas U_2_reg_hblank (.q (nx48927z2), .d (nx1178z1), .clk (clk65M_int), .clrn (
+           reset_n_int), .prn (U_1_PWR)) ;
+    dffeas U_2_reg_vga_hsync_n (.q (nx57253z1), .d (nx41095z1), .clk (clk65M_int
+           ), .clrn (reset_n_int), .prn (U_1_PWR)) ;
+    dffeas U_5_reg_vga_rgb_16_ (.q (vga_rgb_16_), .d (nx22449z1), .clk (
+           clk65M_int), .clrn (reset_n_int), .prn (U_1_PWR)) ;
+    dffeas U_5_reg_vga_rgb_8_ (.q (vga_rgb_8_), .d (nx21474z1), .clk (clk65M_int
+           ), .clrn (reset_n_int), .prn (U_1_PWR)) ;
+    dffeas U_5_reg_vga_rgb_0_ (.q (vga_rgb_7_), .d (nx29450z1), .clk (clk65M_int
+           ), .clrn (reset_n_int), .prn (U_1_PWR)) ;
+    cycloneive_lcell_comb ix29450z49332 (.combout (nx29450z70), .dataa (
+                          U_5_rtlc2n4736[0]), .datab (U_5_rtlc2n4736[5]), .datac (
+                          U_5_rtlc2n4736[2]), .datad (nx29450z65)) ;
+                          defparam ix29450z49332.lut_mask = 16'hf222;
+    cycloneive_lcell_comb ix29450z49314 (.combout (nx29450z45), .dataa (hcnt[6])
+                          , .datab (hcnt[5]), .datac (hcnt[2]), .datad (hcnt[1])
+                          ) ;
+                          defparam ix29450z49314.lut_mask = 16'h0111;
+endmodule
+
+
+module inc_6_0 ( cin, a, d, cout ) ;
+
+    input cin ;
+    input [5:0]a ;
+    output [5:0]d ;
+    output cout ;
+
+    wire nx53431z2, nx28436z2, nx62824z2, nx51917z2, nx1955z3, nx1955z2;
+    wire [13:0] xmplr_dummy ;
+
+
+
+
+    cycloneive_lcell_comb ix24_fadd (.combout (d[0]), .cout (nx53431z2), .dataa (
+                          a[0]), .datad (nx1955z2)) ;
+                          defparam ix24_fadd.lut_mask = 16'h55aa;
+    cycloneive_lcell_comb ix28_fadd (.combout (d[1]), .cout (nx28436z2), .dataa (
+                          a[1]), .datad (nx1955z2), .cin (nx53431z2)) ;
+                          defparam ix28_fadd.lut_mask = 16'h5aa0;
+                          defparam ix28_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix32_fadd (.combout (d[2]), .cout (nx62824z2), .dataa (
+                          a[2]), .datad (nx1955z2), .cin (nx28436z2)) ;
+                          defparam ix32_fadd.lut_mask = 16'h5aa0;
+                          defparam ix32_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix36_fadd (.combout (d[3]), .cout (nx51917z2), .dataa (
+                          a[3]), .datad (nx1955z2), .cin (nx62824z2)) ;
+                          defparam ix36_fadd.lut_mask = 16'h5aa0;
+                          defparam ix36_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix40_fadd (.combout (d[4]), .cout (nx1955z3), .dataa (
+                          a[4]), .datad (nx1955z2), .cin (nx51917z2)) ;
+                          defparam ix40_fadd.lut_mask = 16'h5aa0;
+                          defparam ix40_fadd.sum_lutc_input = "cin";
+    cycloneive_lcell_comb ix42_fadd (.combout (d[5]), .dataa (a[5]), .datad (
+                          nx1955z2), .cin (nx1955z3)) ;
+                          defparam ix42_fadd.lut_mask = 16'h5a5a;
+                          defparam ix42_fadd.sum_lutc_input = "cin";
+    assign nx1955z2 = 1'b1 ;
+endmodule
+

@@ -1,0 +1,15 @@
+Delay model for flappy_lib audio_clock_div1 not specified.
+No timing arcs found for model 'audio_clock_div1' in technology 'flappy_lib'.
+    Creating black box model.
+Delay model for flappy_lib bclk_div1 not specified.
+No timing arcs found for model 'bclk_div1' in technology 'flappy_lib'.
+    Creating black box model.
+Delay model for flappy_lib reset_inv1 not specified.
+No timing arcs found for model 'reset_inv1' in technology 'flappy_lib'.
+    Creating black box model.
+Delay model for flappy_lib reset_led1 not specified.
+No timing arcs found for model 'reset_led1' in technology 'flappy_lib'.
+    Creating black box model.
+Delay model for flappy_lib altpll_RTLC_LONGENTBBox0 not specified.
+No timing arcs found for model 'altpll_RTLC_LONGENTBBox0' in technology 'flappy_lib'.
+    Creating black box model.

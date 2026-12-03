@@ -1,0 +1,267 @@
+//
+// Verilog description for cell settings_decoder, 
+// Tue Dec  1 13:53:09 2026
+//
+// Precision RTL Synthesis, 64-bit 2021.1.0.4//
+
+
+module settings_decoder ( scancode, scancode_enable, filter_enable_setting, 
+                          frequency_setting, peak_average_enable_setting, 
+                          volume_setting, fpga_clk, reset ) ;
+
+    input [7:0]scancode ;
+    input scancode_enable ;
+    output filter_enable_setting ;
+    output [15:0]frequency_setting ;
+    output peak_average_enable_setting ;
+    output [3:0]volume_setting ;
+    input fpga_clk ;
+    input reset ;
+
+    wire peak_average_enable_setting_dup_0;
+    wire [3:0]volume_setting_dup_0;
+    wire [7:0]scancode_int;
+    wire scancode_enable_int, fpga_clk_int, reset_int;
+    wire [15:15]filter_enable_setting_dup_0;
+    wire nx33342z3, nx46816z20, nx46816z9, nx46816z4, nx46816z18, nx35336z4, 
+         nx46816z19, nx46816z25, nx46816z8, nx46816z7, nx46816z5, nx46816z6, 
+         nx33342z2, nx35336z3, nx33342z1, nx34339z1, nx35336z1, nx36333z1, 
+         nx46816z1, nx46816z22, nx46816z17, nx46816z15, nx34339z2, nx35336z2, 
+         nx36333z2, nx46816z21, nx33342z5, nx46816z16, nx46816z12, nx46816z14, 
+         nx46816z23, nx46816z13, nx46816z3, nx46816z11, nx46816z10, nx46816z24, 
+         nx46816z2, nx33342z4, nx46816z27, nx46816z26;
+    wire [540:0] xmplr_dummy ;
+
+
+
+
+    assign filter_enable_setting_dup_0[15] = 1'b0 ;
+    cycloneive_io_ibuf scancode_ibuf_7_ (.o (scancode_int[7]), .i (scancode[7])
+                       ) ;
+    cycloneive_io_ibuf scancode_ibuf_6_ (.o (scancode_int[6]), .i (scancode[6])
+                       ) ;
+    cycloneive_io_ibuf scancode_ibuf_5_ (.o (scancode_int[5]), .i (scancode[5])
+                       ) ;
+    cycloneive_io_ibuf scancode_ibuf_4_ (.o (scancode_int[4]), .i (scancode[4])
+                       ) ;
+    cycloneive_io_ibuf scancode_ibuf_3_ (.o (scancode_int[3]), .i (scancode[3])
+                       ) ;
+    cycloneive_io_ibuf scancode_ibuf_2_ (.o (scancode_int[2]), .i (scancode[2])
+                       ) ;
+    cycloneive_io_ibuf scancode_ibuf_1_ (.o (scancode_int[1]), .i (scancode[1])
+                       ) ;
+    cycloneive_io_ibuf scancode_ibuf_0_ (.o (scancode_int[0]), .i (scancode[0])
+                       ) ;
+    cycloneive_io_ibuf scancode_enable_ibuf (.o (scancode_enable_int), .i (
+                       scancode_enable)) ;
+    cycloneive_io_ibuf fpga_clk_ibuf (.o (fpga_clk_int), .i (fpga_clk)) ;
+    cycloneive_io_ibuf reset_ibuf (.o (reset_int), .i (reset)) ;
+    cycloneive_io_obuf filter_enable_setting_obuf (.o (filter_enable_setting), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_15_ (.o (frequency_setting[15]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_14_ (.o (frequency_setting[14]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_13_ (.o (frequency_setting[13]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_12_ (.o (frequency_setting[12]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_11_ (.o (frequency_setting[11]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_10_ (.o (frequency_setting[10]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_9_ (.o (frequency_setting[9]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_8_ (.o (frequency_setting[8]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_7_ (.o (frequency_setting[7]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_6_ (.o (frequency_setting[6]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_5_ (.o (frequency_setting[5]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_4_ (.o (frequency_setting[4]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_3_ (.o (frequency_setting[3]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_2_ (.o (frequency_setting[2]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_1_ (.o (frequency_setting[1]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf frequency_setting_obuf_0_ (.o (frequency_setting[0]), .i (
+                       filter_enable_setting_dup_0[15])) ;
+    cycloneive_io_obuf peak_average_enable_setting_obuf (.o (
+                       peak_average_enable_setting), .i (
+                       peak_average_enable_setting_dup_0)) ;
+    cycloneive_io_obuf volume_setting_obuf_3_ (.o (volume_setting[3]), .i (
+                       volume_setting_dup_0[3])) ;
+    cycloneive_io_obuf volume_setting_obuf_2_ (.o (volume_setting[2]), .i (
+                       volume_setting_dup_0[2])) ;
+    cycloneive_io_obuf volume_setting_obuf_1_ (.o (volume_setting[1]), .i (
+                       volume_setting_dup_0[1])) ;
+    cycloneive_io_obuf volume_setting_obuf_0_ (.o (volume_setting[0]), .i (
+                       volume_setting_dup_0[0])) ;
+    assign nx46816z27 = 1'b1 ;
+    dffeas reg_volume_setting_3_ (.q (volume_setting_dup_0[3]), .d (nx33342z1), 
+           .clk (fpga_clk_int), .ena (nx33342z3), .clrn (nx46816z26), .prn (
+           nx46816z27), .asdata (filter_enable_setting_dup_0[15])) ;
+    assign nx46816z26 = ~reset_int ;
+    dffeas reg_volume_setting_2_ (.q (volume_setting_dup_0[2]), .d (nx34339z1), 
+           .clk (fpga_clk_int), .ena (nx33342z3), .clrn (nx46816z26), .prn (
+           nx46816z27), .asdata (filter_enable_setting_dup_0[15])) ;
+    dffeas reg_volume_setting_1_ (.q (volume_setting_dup_0[1]), .d (nx35336z1), 
+           .clk (fpga_clk_int), .ena (nx33342z3), .clrn (nx46816z26), .prn (
+           nx46816z27), .asdata (filter_enable_setting_dup_0[15])) ;
+    dffeas reg_volume_setting_0_ (.q (volume_setting_dup_0[0]), .d (nx36333z1), 
+           .clk (fpga_clk_int), .ena (nx33342z3), .clrn (nx46816z26), .prn (
+           nx46816z27), .asdata (filter_enable_setting_dup_0[15])) ;
+    dffeas reg_peak_average (.q (peak_average_enable_setting_dup_0), .d (
+           nx46816z1), .clk (fpga_clk_int), .ena (nx46816z20), .clrn (nx46816z26
+           ), .prn (nx46816z27), .asdata (filter_enable_setting_dup_0[15])) ;
+    cycloneive_lcell_comb ix33342z49271 (.combout (nx33342z3), .dataa (nx33342z4
+                          ), .datab (nx46816z12), .datac (nx33342z5), .datad (
+                          nx46816z9)) ;
+                          defparam ix33342z49271.lut_mask = 16'hf0e0;
+    cycloneive_lcell_comb ix46816z49288 (.combout (nx46816z20), .dataa (
+                          nx46816z3), .datab (nx46816z21), .datac (nx46816z22), 
+                          .datad (nx46816z9)) ;
+                          defparam ix46816z49288.lut_mask = 16'h0004;
+    cycloneive_lcell_comb ix46816z49277 (.combout (nx46816z9), .dataa (
+                          nx46816z10), .datab (nx46816z11), .datac (
+                          scancode_int[3]), .datad (scancode_int[4])) ;
+                          defparam ix46816z49277.lut_mask = 16'h0008;
+    cycloneive_lcell_comb ix46816z49272 (.combout (nx46816z4), .dataa (
+                          scancode_int[0]), .datab (scancode_int[2]), .datac (
+                          scancode_int[6]), .datad (scancode_int[7])) ;
+                          defparam ix46816z49272.lut_mask = 16'h0004;
+    cycloneive_lcell_comb ix46816z49286 (.combout (nx46816z18), .dataa (
+                          scancode_int[1]), .datab (scancode_int[4]), .datac (
+                          nx46816z19), .datad (nx46816z4)) ;
+                          defparam ix46816z49286.lut_mask = 16'h4000;
+    cycloneive_lcell_comb ix35336z49272 (.combout (nx35336z4), .datac (
+                          scancode_int[1]), .datad (scancode_int[4])) ;
+                          defparam ix35336z49272.lut_mask = 16'h0f00;
+    cycloneive_lcell_comb ix46816z49287 (.combout (nx46816z19), .datac (
+                          scancode_int[3]), .datad (scancode_int[5])) ;
+                          defparam ix46816z49287.lut_mask = 16'h00f0;
+    cycloneive_lcell_comb ix46816z49293 (.combout (nx46816z25), .datac (
+                          scancode_int[1]), .datad (scancode_int[6])) ;
+                          defparam ix46816z49293.lut_mask = 16'h000f;
+    cycloneive_lcell_comb ix46816z49276 (.combout (nx46816z8), .datab (
+                          scancode_int[0]), .datac (scancode_int[2]), .datad (
+                          scancode_int[7])) ;
+                          defparam ix46816z49276.lut_mask = 16'h00c0;
+    cycloneive_lcell_comb ix46816z49275 (.combout (nx46816z7), .datac (
+                          scancode_int[1]), .datad (scancode_int[4])) ;
+                          defparam ix46816z49275.lut_mask = 16'h000f;
+    cycloneive_lcell_comb ix46816z49273 (.combout (nx46816z5), .dataa (
+                          scancode_int[5]), .datab (nx46816z6), .datac (
+                          nx46816z7), .datad (nx46816z8)) ;
+                          defparam ix46816z49273.lut_mask = 16'h4000;
+    cycloneive_lcell_comb ix46816z49274 (.combout (nx46816z6), .datac (
+                          scancode_int[1]), .datad (scancode_int[6])) ;
+                          defparam ix46816z49274.lut_mask = 16'h0f00;
+    cycloneive_lcell_comb ix33342z49270 (.combout (nx33342z2), .datab (
+                          scancode_int[1]), .datac (scancode_int[3]), .datad (
+                          scancode_int[4])) ;
+                          defparam ix33342z49270.lut_mask = 16'hc000;
+    cycloneive_lcell_comb ix35336z49271 (.combout (nx35336z3), .datab (
+                          scancode_int[3]), .datac (scancode_int[4]), .datad (
+                          scancode_int[5])) ;
+                          defparam ix35336z49271.lut_mask = 16'h3000;
+    cycloneive_lcell_comb ix33342z49269 (.combout (nx33342z1), .dataa (
+                          scancode_int[1]), .datab (scancode_int[5]), .datac (
+                          scancode_int[6]), .datad (nx33342z2)) ;
+                          defparam ix33342z49269.lut_mask = 16'heca0;
+    cycloneive_lcell_comb ix34339z49269 (.combout (nx34339z1), .dataa (nx34339z2
+                          ), .datab (scancode_int[1]), .datac (scancode_int[4])
+                          , .datad (scancode_int[6])) ;
+                          defparam ix34339z49269.lut_mask = 16'hbabb;
+    cycloneive_lcell_comb ix35336z49269 (.combout (nx35336z1), .dataa (nx35336z2
+                          ), .datab (nx35336z3), .datac (nx46816z19), .datad (
+                          nx35336z4)) ;
+                          defparam ix35336z49269.lut_mask = 16'hfffe;
+    cycloneive_lcell_comb ix36333z49269 (.combout (nx36333z1), .dataa (nx36333z2
+                          ), .datab (scancode_int[1]), .datac (scancode_int[4])
+                          , .datad (scancode_int[6])) ;
+                          defparam ix36333z49269.lut_mask = 16'h88a8;
+    cycloneive_lcell_comb ix46816z49269 (.combout (nx46816z1), .datab (nx46816z2
+                          ), .datac (nx46816z12), .datad (nx46816z18)) ;
+                          defparam ix46816z49269.lut_mask = 16'hff0c;
+    cycloneive_lcell_comb ix46816z49290 (.combout (nx46816z22), .dataa (
+                          nx46816z23), .datab (nx46816z15), .datac (nx46816z8), 
+                          .datad (nx46816z25)) ;
+                          defparam ix46816z49290.lut_mask = 16'heaaa;
+    cycloneive_lcell_comb ix46816z49285 (.combout (nx46816z17), .dataa (
+                          scancode_int[1]), .datab (scancode_int[3]), .datac (
+                          scancode_int[4]), .datad (scancode_int[6])) ;
+                          defparam ix46816z49285.lut_mask = 16'h0040;
+    cycloneive_lcell_comb ix46816z49283 (.combout (nx46816z15), .dataa (
+                          scancode_int[1]), .datab (scancode_int[3]), .datac (
+                          scancode_int[4]), .datad (scancode_int[5])) ;
+                          defparam ix46816z49283.lut_mask = 16'h0100;
+    cycloneive_lcell_comb ix34339z49270 (.combout (nx34339z2), .datab (
+                          scancode_int[3]), .datac (scancode_int[4]), .datad (
+                          scancode_int[5])) ;
+                          defparam ix34339z49270.lut_mask = 16'h3c0c;
+    cycloneive_lcell_comb ix35336z49270 (.combout (nx35336z2), .dataa (
+                          scancode_int[1]), .datab (scancode_int[3]), .datac (
+                          scancode_int[4]), .datad (scancode_int[6])) ;
+                          defparam ix35336z49270.lut_mask = 16'h0002;
+    cycloneive_lcell_comb ix36333z49270 (.combout (nx36333z2), .dataa (
+                          scancode_int[1]), .datab (scancode_int[3]), .datac (
+                          scancode_int[4]), .datad (scancode_int[5])) ;
+                          defparam ix36333z49270.lut_mask = 16'h4f33;
+    cycloneive_lcell_comb ix46816z49289 (.combout (nx46816z21), .dataa (
+                          nx46816z16), .datab (scancode_enable_int), .datac (
+                          scancode_int[3]), .datad (nx46816z5)) ;
+                          defparam ix46816z49289.lut_mask = 16'h4044;
+    cycloneive_lcell_comb ix33342z49273 (.combout (nx33342z5), .dataa (
+                          scancode_enable_int), .datab (scancode_int[3]), .datac (
+                          nx46816z5), .datad (nx46816z18)) ;
+                          defparam ix33342z49273.lut_mask = 16'h002a;
+    cycloneive_lcell_comb ix46816z49284 (.combout (nx46816z16), .datab (
+                          scancode_int[1]), .datac (scancode_int[4]), .datad (
+                          nx46816z4)) ;
+                          defparam ix46816z49284.lut_mask = 16'hc000;
+    cycloneive_lcell_comb ix46816z49280 (.combout (nx46816z12), .dataa (
+                          nx46816z13), .datab (nx46816z14), .datac (nx46816z16)
+                          , .datad (nx46816z17)) ;
+                          defparam ix46816z49280.lut_mask = 16'hfefc;
+    cycloneive_lcell_comb ix46816z49282 (.combout (nx46816z14), .dataa (
+                          nx46816z15), .datab (scancode_int[1]), .datac (
+                          scancode_int[6]), .datad (nx46816z8)) ;
+                          defparam ix46816z49282.lut_mask = 16'h0200;
+    cycloneive_lcell_comb ix46816z49291 (.combout (nx46816z23), .dataa (
+                          nx46816z24), .datab (nx46816z17), .datac (
+                          scancode_int[0]), .datad (scancode_int[5])) ;
+                          defparam ix46816z49291.lut_mask = 16'h8000;
+    cycloneive_lcell_comb ix46816z49281 (.combout (nx46816z13), .dataa (
+                          scancode_int[0]), .datab (scancode_int[2]), .datac (
+                          scancode_int[5]), .datad (scancode_int[7])) ;
+                          defparam ix46816z49281.lut_mask = 16'h0080;
+    cycloneive_lcell_comb ix46816z49271 (.combout (nx46816z3), .datab (
+                          scancode_int[1]), .datac (scancode_int[5]), .datad (
+                          nx46816z4)) ;
+                          defparam ix46816z49271.lut_mask = 16'hc000;
+    cycloneive_lcell_comb ix46816z49279 (.combout (nx46816z11), .datab (
+                          scancode_int[0]), .datac (scancode_int[2]), .datad (
+                          scancode_int[7])) ;
+                          defparam ix46816z49279.lut_mask = 16'h0030;
+    cycloneive_lcell_comb ix46816z49278 (.combout (nx46816z10), .datab (
+                          scancode_int[1]), .datac (scancode_int[5]), .datad (
+                          scancode_int[6])) ;
+                          defparam ix46816z49278.lut_mask = 16'h0c00;
+    cycloneive_lcell_comb ix46816z49292 (.combout (nx46816z24), .datac (
+                          scancode_int[2]), .datad (scancode_int[7])) ;
+                          defparam ix46816z49292.lut_mask = 16'h00f0;
+    cycloneive_lcell_comb ix46816z49270 (.combout (nx46816z2), .dataa (nx46816z3
+                          ), .datab (nx46816z5), .datac (nx46816z9), .datad (
+                          peak_average_enable_setting_dup_0)) ;
+                          defparam ix46816z49270.lut_mask = 16'h0001;
+    cycloneive_lcell_comb ix33342z49272 (.combout (nx33342z4), .dataa (
+                          scancode_int[1]), .datab (scancode_int[5]), .datac (
+                          nx46816z5), .datad (nx46816z4)) ;
+                          defparam ix33342z49272.lut_mask = 16'hf8f0;
+endmodule
+

@@ -1,0 +1,60 @@
+//  Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+//  
+//  Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+//             Portions copyright 1991-2008 Compuware Corporation
+//                       UNPUBLISHED, LICENSED SOFTWARE.
+//            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+//  
+//  Running on Linux simel521@muxen1-113.ad.liu.se #1 SMP Wed Nov 25 00:01:59 EST 2026 4.18.0-553.190.1.el8_10.x86_64 x86_64
+//  
+//  Start time Fri Nov 27 09:00:50 2026
+
+***************************************************************
+Device Utilization for EP4CE115F29C7
+***************************************************************
+Resource                          Used    Avail   Utilization
+---------------------------------------------------------------
+IOs                               57      529      10.78%
+LUTs                              104     114480    0.09%
+Registers                         147     117053    0.13%
+Memory Bits                       0       3981312   0.00%
+DSP block 9-bit elems             0       532       0.00%
+---------------------------------------------------------------
+
+*****************************************************
+
+Library: flappy_lib    Cell: I2S_TEST    View: struct
+
+*****************************************************
+
+  Cell                   Library  References     Total Area
+
+ GND                     cycloneive     1 x
+ NOT                     cycloneive    25 x
+ VCC                     cycloneive     1 x
+ altpll_RTLC_LONGENTBBox0    flappy_lib     1 x      1      1 altpll_RTLC_LONGENTBBox0
+ audio_clock_div1        flappy_lib     1 x      1      1 audio_clock_div1
+ bclk_div1               flappy_lib     1 x      1      1 bclk_div1
+ cycloneive_io_ibuf      cycloneive     6 x
+ cycloneive_io_obuf      cycloneive    51 x
+ cycloneive_lcell_comb    cycloneive    88 x      1     88 LUTs
+ dec_16_0                OPERATORS      1 x     16     16 LUTs
+ dffeas                  cycloneive   147 x      1    147 Registers
+ reset_inv1              flappy_lib     1 x      1      1 reset_inv1
+ reset_led1              flappy_lib     1 x      1      1 reset_led1
+
+ Number of ports :                           57
+ Number of nets :                           347
+ Number of instances :                      325
+ Number of references to this view :          0
+
+Total accumulated area : 
+ Number of LUTs :                           104
+ Number of Registers :                      147
+ Black Box altpll_RTLC_LONGENTBBox0 :         1
+ Black Box audio_clock_div1 :                 1
+ Black Box bclk_div1 :                        1
+ Black Box reset_inv1 :                       1
+ Black Box reset_led1 :                       1
+ Number of accumulated instances :          341

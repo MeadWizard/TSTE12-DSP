@@ -1,0 +1,54 @@
+//  Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+//  
+//  Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+//             Portions copyright 1991-2008 Compuware Corporation
+//                       UNPUBLISHED, LICENSED SOFTWARE.
+//            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+//  
+//  Running on Linux simel521@muxen1-113.ad.liu.se #1 SMP Wed Nov 25 00:01:59 EST 2026 4.18.0-553.190.1.el8_10.x86_64 x86_64
+//  
+//  Start time Fri Nov 27 09:30:02 2026
+
+***************************************************************
+Device Utilization for EP4CE115F29C7
+***************************************************************
+Resource                          Used    Avail   Utilization
+---------------------------------------------------------------
+IOs                               57      529      10.78%
+LUTs                              136     114480    0.12%
+Registers                         172     117053    0.15%
+Memory Bits                       0       3981312   0.00%
+DSP block 9-bit elems             0       532       0.00%
+---------------------------------------------------------------
+
+*****************************************************
+
+Library: flappy_lib    Cell: I2S_test    View: struct
+
+*****************************************************
+
+  Cell                   Library  References     Total Area
+
+ GND                     cycloneive     1 x
+ NOT                     cycloneive    41 x
+ VCC                     cycloneive     1 x
+ altpll_RTLC_LONGENTBBox0    flappy_lib     1 x      1      1 altpll_RTLC_LONGENTBBox0
+ cycloneive_io_ibuf      cycloneive     6 x
+ cycloneive_io_obuf      cycloneive    51 x
+ cycloneive_lcell_comb    cycloneive    99 x      1     99 LUTs
+ dec_16_0                OPERATORS      1 x     16     16 LUTs
+ dec_21_0                OPERATORS      1 x     21     21 LUTs
+ dffeas                  cycloneive   172 x      1    172 Registers
+
+ Number of ports :                           57
+ Number of nets :                           416
+ Number of instances :                      374
+ Number of references to this view :          0
+
+Total accumulated area : 
+ Number of LCs :                              0
+ Number of LUTs :                           136
+ Number of Registers :                      172
+ Black Box altpll_RTLC_LONGENTBBox0 :         1
+ Number of accumulated instances :          411

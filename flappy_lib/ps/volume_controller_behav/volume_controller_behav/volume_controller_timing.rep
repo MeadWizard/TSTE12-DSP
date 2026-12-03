@@ -1,0 +1,97 @@
+//  Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+//  
+//  Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+//             Portions copyright 1991-2008 Compuware Corporation
+//                       UNPUBLISHED, LICENSED SOFTWARE.
+//            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+//  
+//  Running on Linux sorho210@muxen1-115.ad.liu.se #1 SMP Sun Nov 29 19:55:47 EST 2026 4.18.0-553.191.1.el8_10.x86_64 x86_64
+//  
+//  Start time Tue Dec  1 14:07:50 2026
+
+-- Device: Intel FPGA - Cyclone IV E : EP4CE115F29C7 : 7
+-- CTE report summary..
+-- POST-SYNTHESIS TIMING REPORTS ARE ESTIMATES AND SHOULD NOT BE RELIED ON TO MAKE QoR DECISIONS. For accurate timing information, please run place-and-route (P&R) and review P&R generated timing reports.
+
+================================================================================================
+                   Clock Frequency Report
+
+	Domain                  Clock Name                            Min Period (Freq)             Required Period (Freq)
+	------                  ----------                            -----------------             ----------------------
+	clk_PS                  clk                                   2.646 (377.929 MHz)           20.000 (50.000 MHz)
+
+
+================================================================================================
+Setup Timing Analysis of clk
+
+Setup Slack Path Summary
+
+               Data                                                                                                            Data        
+       Setup   Path   Source  Dest.                                                                                            End   Logic 
+Index  Slack   Delay  Clock   Clock                Data Start Pin                                Data End Pin                  Edge  Levels
+-----  ------  -----  ------  -----  -------------------------------------------  -------------------------------------------  ----  ------
+  1    17.354  1.938  clk     clk    reg_balance_level(1)_dup/clk                 reg_pipe_cycloneive_mac_mult_0_dataa(0)/ena  Rise       3
+  2    17.481  1.811  clk     clk    reg_pipe_cycloneive_mac_mult_0_datab(1)/clk  reg_pipe_cycloneive_mac_mult_0_datab(3)/ena  Rise       3
+  3    17.496  1.796  clk     clk    reg_balance_level(2)_dup/clk                 reg_pipe_cycloneive_mac_mult_0_dataa(0)/ena  Rise       3
+  4    17.598  1.694  clk     clk    reg_volume_increase_2/clk                    reg_pipe_cycloneive_mac_mult_0_datab(3)/ena  Rise       3
+  5    17.702  1.590  clk     clk    reg_pipe_cycloneive_mac_mult_0_datab(2)/clk  reg_pipe_cycloneive_mac_mult_0_datab(3)/ena  Rise       3
+  6    17.844  1.448  clk     clk    reg_pipe_cycloneive_mac_mult_0_datab(0)/clk  reg_pipe_cycloneive_mac_mult_0_datab(3)/ena  Rise       2
+  7    17.851  1.441  clk     clk    reg_balance_increase_2/clk                   reg_pipe_cycloneive_mac_mult_0_dataa(0)/ena  Rise       3
+  8    17.862  1.430  clk     clk    reg_balance_level(3)_dup/clk                 reg_pipe_cycloneive_mac_mult_0_dataa(0)/ena  Rise       2
+  9    18.152  1.140  clk     clk    reg_pipe_cycloneive_mac_mult_0_dataa(0)/clk  reg_pipe_cycloneive_mac_mult_0_dataa(0)/ena  Rise       2
+ 10    18.161  1.131  clk     clk    reg_pipe_cycloneive_mac_mult_0_datab(3)/clk  reg_pipe_cycloneive_mac_mult_0_datab(3)/ena  Rise       2
+
+                  CTE Path Report
+
+
+Critical path #1, (path slack = 17.354):, Logic Levels = 3
+
+SOURCE CLOCK: name: clk period: 20.000000
+     Times are relative to the 1st rising edge
+  DEST CLOCK: name: clk period: 20.000000
+     Times are relative to the 2nd rising edge
+
+NAME                                           GATE                      DELAY    ARRIVAL DIR  FANOUT LEVEL
+reg_balance_level(1)_dup/clk                dffeas                                0.000   up
+reg_balance_level(1)_dup/q                  dffeas                      0.232     0.232   up
+balance_out_dup_0(1)                        (net)                       0.372                  15     0  
+ix778z49272/datac                           cycloneive_lcell_comb                 0.604   up
+ix778z49272/combout                         cycloneive_lcell_comb       0.348     0.952   up
+nx778z4                                     (net)                       0.053                   2     1  
+ix2954z49272/dataa                          cycloneive_lcell_comb                 1.005   up
+ix2954z49272/combout                        cycloneive_lcell_comb       0.417     1.422   up
+nx2954z3                                    (net)                       0.084                   4     2  
+ix2954z49270/datac                          cycloneive_lcell_comb                 1.506   up
+ix2954z49270/combout                        cycloneive_lcell_comb       0.348     1.854   up
+nx2954z1                                    (net)                       0.084                   4     3  
+reg_pipe_cycloneive_mac_mult_0_dataa(0)/ena dffeas                                1.938   up
+
+		Initial edge separation:     20.000
+		Source clock delay:      -    1.053
+		Dest clock delay:        +    1.053
+		                        -----------
+		Edge separation:             20.000
+		Setup constraint:        -    0.708
+		                        -----------
+		Data required time:          19.292
+		Data arrival time:       -    1.938   ( 69.40% cell delay, 30.60% net delay )
+		                        -----------
+		Slack:                       17.354
+
+
+
+================================================================================================
+                   Input Delay Report
+
+	Input                  Clock Name                            Slack (ns)
+	-----                  ----------                            ----------
+	No input delay constraints.
+
+
+================================================================================================
+                   Output Delay Report
+
+	Output                 Clock Name                            Slack (ns)
+	------                 ----------                            ----------
+	No output delay constraints.

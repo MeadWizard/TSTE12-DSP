@@ -1,0 +1,29 @@
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/one_pulse_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_ADC_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/PLL65M.vhd"} -format {VHDL} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/volume_controller_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/settings_decoder_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/keyboard_decoder_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/reset_inv_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/ms_pulser_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2c_struct.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/Gruppnr_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/led_0_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixelcounter_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/blank_syncr_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/hsyncr_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/linecounter_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vsyncr_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_clk_gen_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_gen_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/audio_clock_div_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/TEST_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/bclk_div_behav.vhd"} -format {VHDL_2008} -work flappy_lib
+add_input_file {"/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd"} -format {VHDL_2008} -work flappy_lib
+setup_design -design top_view
+setup_design -architecture struct

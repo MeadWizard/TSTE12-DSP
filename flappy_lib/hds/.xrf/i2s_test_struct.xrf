@@ -1,0 +1,365 @@
+DESIGN @i2@s_test
+VIEW symbol.sb
+NO_GRAPHIC 0
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 50,0 8 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 137,0 14 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 142,0 15 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 157,0 16 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 167,0 17 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 182,0 18 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 238,0 19 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 162,0 20 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 479,0 21 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 310,0 22 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 315,0 23 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 329,0 24 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 334,0 25 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 343,0 26 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 348,0 27 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 544,0 28 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 519,0 29 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 509,0 30 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 539,0 31 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 529,0 32 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 534,0 33 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 514,0 34 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 524,0 35 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 403,0 36 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 291,0 37 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 1,0 40 0 
+DESIGN @i2@s_test
+VIEW symbol.sb
+GRAPHIC 1,0 40 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 92
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 217,0 101 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 104
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 0,0 107 2 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 616,0 112 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 622,0 113 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 426,0 114 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 752,0 115 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 746,0 116 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 117
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 118
+LIBRARY flappy_lib
+DESIGN @gruppnr
+VIEW behav
+GRAPHIC 1023,0 120 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 124
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1092,0 126 0 
+DESIGN @i2@c
+VIEW symbol.sb
+GRAPHIC 108,0 128 0 
+DESIGN @i2@c
+VIEW symbol.sb
+GRAPHIC 113,0 129 0 
+DESIGN @i2@c
+VIEW symbol.sb
+GRAPHIC 189,0 130 0 
+DESIGN @i2@c
+VIEW symbol.sb
+GRAPHIC 159,0 131 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 598,0 134 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 123,0 136 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 113,0 137 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 108,0 138 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 118,0 139 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 164,0 140 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 176,0 141 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 240,0 142 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 208,0 143 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 157,0 144 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 171,0 145 0 
+DESIGN @i2@s
+VIEW symbol.sb
+GRAPHIC 128,0 146 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 355,0 149 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 155
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1977,0 157 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 162
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1937,0 164 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 170
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1995,0 172 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 176
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1955,0 178 0 
+DESIGN reset_led
+VIEW behav
+GRAPHIC 240,0 180 0 
+DESIGN reset_led
+VIEW behav
+GRAPHIC 235,0 181 0 
+LIBRARY flappy_lib
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 184
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1023,0 187 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1092,0 188 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 598,0 189 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 355,0 190 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1977,0 191 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1937,0 192 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1995,0 193 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1955,0 194 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 197
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 199
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1023,0 201 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 816,0 203 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 830,0 204 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1092,0 206 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1403,0 208 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1397,0 209 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 798,0 210 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 784,0 211 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 598,0 213 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 43,0 215 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 57,0 216 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 71,0 217 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 127,0 218 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 618,0 219 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 624,0 220 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1418,0 221 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1412,0 222 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 618,0 223 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 624,0 224 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 113,0 225 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 355,0 227 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 428,0 229 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 141,0 230 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1355,0 231 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1363,0 232 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1977,0 234 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1202,0 236 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1373,0 237 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1381,0 238 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1937,0 240 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1300,0 242 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1308,0 243 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1316,0 244 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 872,0 245 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1995,0 247 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 685,0 249 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 428,0 250 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1955,0 252 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 1389,0 254 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+GRAPHIC 858,0 255 0 
+DESIGN @i2@s_test
+VIEW struct.bd
+NO_GRAPHIC 258

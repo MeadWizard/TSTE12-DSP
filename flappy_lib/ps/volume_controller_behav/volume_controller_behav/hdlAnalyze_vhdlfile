@@ -1,0 +1,7 @@
+altera_lnsim "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_lnsim_components.vhd" -2002
+lpm "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_lpm_components.vhd" -2002
+altera_mf "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_mf_components.vhd" -2002
+altera "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_primitives_components.vhd" -2002
+cycloneive "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_atoms.vhd" -2002
+CYCLONEIVE "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_components.vhd" -2002
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/volume_controller_behav.vhd" -2008

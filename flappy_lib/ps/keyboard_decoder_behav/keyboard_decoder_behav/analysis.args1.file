@@ -1,0 +1,10 @@
+8:-out_dir
+107:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav//rtlc.out
+10:-pipe_flow
+4:-vhf
+118:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav//hdlAnalyze_vhdlfile
+25:-comment_transoff_regions
+13:-lib_map_file
+107:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav/keyboard_decoder_behav//.jaguarc
+135:+incdir+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/keyboard_decoder_behav
+17:+define+synthesis

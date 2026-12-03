@@ -1,0 +1,94 @@
+//  Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+//  
+//  Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+//             Portions copyright 1991-2008 Compuware Corporation
+//                       UNPUBLISHED, LICENSED SOFTWARE.
+//            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+//  
+//  Running on Linux jesan804@muxen1-101.ad.liu.se #1 SMP Sun Nov 29 19:55:47 EST 2026 4.18.0-553.191.1.el8_10.x86_64 x86_64
+//  
+//  Start time Tue Dec  1 13:46:04 2026
+
+-- Device: Intel FPGA - Cyclone IV E : EP4CE115F29C7 : 7
+-- CTE report summary..
+-- POST-SYNTHESIS TIMING REPORTS ARE ESTIMATES AND SHOULD NOT BE RELIED ON TO MAKE QoR DECISIONS. For accurate timing information, please run place-and-route (P&R) and review P&R generated timing reports.
+
+================================================================================================
+                   Clock Frequency Report
+
+	Domain                  Clock Name                            Min Period (Freq)             Required Period (Freq)
+	------                  ----------                            -----------------             ----------------------
+	fpga_clk_PS             fpga_clk                              2.014 (496.524 MHz)           20.000 (50.000 MHz)
+
+
+================================================================================================
+Setup Timing Analysis of fpga_clk
+
+Setup Slack Path Summary
+
+               Data                                                                                                 Data        
+       Setup   Path    Source    Dest.                                                                              End   Logic 
+Index  Slack   Delay   Clock     Clock              Data Start Pin                        Data End Pin              Edge  Levels
+-----  ------  -----  --------  --------  -----------------------------------  -----------------------------------  ----  ------
+  1    17.986  1.306  fpga_clk  fpga_clk  modgen_counter_counter_reg_q(0)/clk  modgen_counter_counter_reg_q(3)/ena  Rise       2
+  2    18.003  1.289  fpga_clk  fpga_clk  modgen_counter_counter_reg_q(1)/clk  modgen_counter_counter_reg_q(3)/ena  Rise       2
+  3    18.089  1.203  fpga_clk  fpga_clk  modgen_counter_counter_reg_q(2)/clk  modgen_counter_counter_reg_q(3)/ena  Rise       2
+  4    18.282  1.010  fpga_clk  fpga_clk  modgen_counter_counter_reg_q(3)/clk  modgen_counter_counter_reg_q(3)/ena  Rise       2
+  5    18.447  0.845  fpga_clk  fpga_clk  reg_KB_Clk_Q2/clk                    reg_shift_data(6)/ena                Rise       1
+  6    18.625  0.667  fpga_clk  fpga_clk  reg_KB_Clk_Q1/clk                    reg_shift_data(6)/ena                Rise       1
+  7    19.611  0.285  fpga_clk  fpga_clk  reg_shift_data(4)/clk                reg_shift_data(3)/d                  Rise       1
+  8    19.611  0.285  fpga_clk  fpga_clk  reg_shift_data(1)/clk                reg_shift_data(0)/d                  Rise       1
+  9    19.611  0.285  fpga_clk  fpga_clk  reg_shift_data(3)/clk                reg_shift_data(2)/d                  Rise       1
+ 10    19.611  0.285  fpga_clk  fpga_clk  reg_shift_data(2)/clk                reg_shift_data(1)/d                  Rise       1
+
+                  CTE Path Report
+
+
+Critical path #1, (path slack = 17.986):, Logic Levels = 2
+
+SOURCE CLOCK: name: fpga_clk period: 20.000000
+     Times are relative to the 1st rising edge
+  DEST CLOCK: name: fpga_clk period: 20.000000
+     Times are relative to the 2nd rising edge
+
+NAME                                   GATE                      DELAY    ARRIVAL DIR  FANOUT LEVEL
+modgen_counter_counter_reg_q(0)/clk dffeas                                0.000   up
+modgen_counter_counter_reg_q(0)/q   dffeas                      0.232     0.232   up
+counter(0)                          (net)                       0.102                   5     0  
+ix27743z49269/dataa                 cycloneive_lcell_comb                 0.334   up
+ix27743z49269/combout               cycloneive_lcell_comb       0.417     0.751   up
+nx27743z1                           (net)                       0.053                   2     1  
+ix20602z49270/datab                 cycloneive_lcell_comb                 0.804   up
+ix20602z49270/combout               cycloneive_lcell_comb       0.418     1.222   up
+nx20602z2                           (net)                       0.084                   4     2  
+modgen_counter_counter_reg_q(3)/ena dffeas                                1.306   up
+
+		Initial edge separation:     20.000
+		Source clock delay:      -    1.268
+		Dest clock delay:        +    1.268
+		                        -----------
+		Edge separation:             20.000
+		Setup constraint:        -    0.708
+		                        -----------
+		Data required time:          19.292
+		Data arrival time:       -    1.306   ( 81.70% cell delay, 18.30% net delay )
+		                        -----------
+		Slack:                       17.986
+
+
+
+================================================================================================
+                   Input Delay Report
+
+	Input                  Clock Name                            Slack (ns)
+	-----                  ----------                            ----------
+	No input delay constraints.
+
+
+================================================================================================
+                   Output Delay Report
+
+	Output                 Clock Name                            Slack (ns)
+	------                 ----------                            ----------
+	No output delay constraints.

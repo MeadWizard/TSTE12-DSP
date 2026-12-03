@@ -1,0 +1,209 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "vga_b[0]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_b[1]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_b[2]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_b[3]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_b[4]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_b[5]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_b[6]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_b[7]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_blank_n",
+					"strict" : false
+				},
+				{
+					"name" : "vga_clk",
+					"strict" : false
+				},
+				{
+					"name" : "vga_g[0]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_g[1]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_g[2]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_g[3]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_g[4]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_g[5]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_g[6]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_g[7]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_hsync_n",
+					"strict" : false
+				},
+				{
+					"name" : "vga_r[0]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_r[1]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_r[2]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_r[3]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_r[4]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_r[5]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_r[6]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_r[7]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_vsync_n",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[9]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[8]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[7]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[6]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[5]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[4]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[3]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[2]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[1]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_left[0]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[9]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[8]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[7]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[6]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[5]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[4]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[3]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[2]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[1]",
+					"strict" : false
+				},
+				{
+					"name" : "average_volume_right[0]",
+					"strict" : false
+				},
+				{
+					"name" : "clk65M",
+					"strict" : false
+				},
+				{
+					"name" : "reset_n",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

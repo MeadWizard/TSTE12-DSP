@@ -1,0 +1,30 @@
+--
+-- VHDL Architecture flappy_lib.analyzer_generate.behav
+--
+-- Created:
+--          by - jesan804.student-liu.se (muxen1-101.ad.liu.se)
+--          at - 16:01:47 12/01/26
+--
+-- using Siemens HDL Designer(TM) 2024.1 Built on 24 Jan 2024 at 18:06:06
+--
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE ieee.numeric_std.all;
+
+ENTITY analyzer_generate IS
+   PORT( 
+      Modifed_Amplitude_in : OUT    std_logic_vector (19 DOWNTO 0);
+      Modified_Channel_in  : OUT    std_logic;
+      fpga_clk             : OUT    std_logic;
+      reset                : OUT    std_logic
+   );
+
+-- Declarations
+
+END analyzer_generate ;
+
+--
+ARCHITECTURE behav OF analyzer_generate IS
+BEGIN
+END ARCHITECTURE behav;
+

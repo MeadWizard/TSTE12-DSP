@@ -1,0 +1,9 @@
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixelcounter_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/blank_syncr_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/hsyncr_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/linecounter_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vsyncr_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_clk_gen_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_gen_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd" -2008

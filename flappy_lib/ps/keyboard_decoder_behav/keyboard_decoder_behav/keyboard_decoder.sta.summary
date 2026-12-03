@@ -1,0 +1,41 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'fpga_clk'
+Slack : 16.387
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'fpga_clk'
+Slack : 0.402
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'fpga_clk'
+Slack : 9.758
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'fpga_clk'
+Slack : 16.668
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'fpga_clk'
+Slack : 0.354
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'fpga_clk'
+Slack : 9.777
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'fpga_clk'
+Slack : 18.193
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'fpga_clk'
+Slack : 0.181
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'fpga_clk'
+Slack : 9.438
+TNS   : 0.000
+
+------------------------------------------------------------

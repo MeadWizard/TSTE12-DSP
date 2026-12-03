@@ -1,0 +1,323 @@
+# Info: [9569]: Logging session transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/precision.log
+//  Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+//  
+//  Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+//             Portions copyright 1991-2008 Compuware Corporation
+//                       UNPUBLISHED, LICENSED SOFTWARE.
+//            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+//  
+//  Running on Linux simel521@muxen1-113.ad.liu.se #1 SMP Wed Nov 25 00:01:59 EST 2026 4.18.0-553.190.1.el8_10.x86_64 x86_64
+//  
+//  Start time Fri Nov 27 09:00:50 2026
+# -------------------------------------------------
+# Warning: [9570]: Unable to open session transcript to file /sw/mentor/precision_2021.1/Mgc_home/bin/precision.log
+# COMMAND: source /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/hds/precision.tcl
+# Info: HDL Designer Synthesis run started
+# Info: [9558]: Created project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct.psp in folder /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct.
+# Info: [9531]: Created directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct.
+# Info: [9557]: Created implementation I2S_TEST_struct in project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct.psp.
+# Info: [9578]: The Results Directory has been set to: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/
+# Info: [9569]: Logging project transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/precision.log
+# Info: [9569]: Logging suppressed messages transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/precision.log.suppressed
+# Info: [9552]: Activated implementation I2S_TEST_struct in project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct.psp.
+# Info: [20026]: MultiProc: Precision will use a maximum of 20 logical processors.
+# Info: [15302]: Setting up the design to use synthesis library "cycloneive.syn"
+# Info: [585]: The global max fanout is currently set to 1000 for Intel FPGA - Cyclone IV E.
+# Info: [15328]: Setting Part to: "EP4CE115F29C7".
+# Info: [15329]: Setting Process to: "7".
+# Info: [3052]: Decompressing file : /sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive.syn in /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/synlib.
+# Info: [3022]: Reading file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/synlib/cycloneive.syn.
+# Info: [645]: Loading library initialization file /sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/userware/yeager_rename.tcl
+# Info: [40000]: vhdlorder, Release 2021a.12
+# Info: [40000]: Files sorted successfully.
+# Info: [40000]: hdl-analyze, Release RTLC-Precision 2021a.12
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_lnsim_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_lpm_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_mf_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_primitives_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_atoms.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_components.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/one_pulse_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_ADC_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/PLL65M.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/ms_pulser_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2c_struct.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/Guppnr_behav.vhd" ...
+# Info: [668]: Current working directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct.
+# Info: [40000]: RTLC-Driver, Release RTLC-Precision 2021a.12
+# Info: [40000]: Last compiled on Jul  2 2021 08:23:33
+# Info: [44512]: Initializing...
+# Info: [44504]: Partitioning design ....
+# Info: [40000]: RTLCompiler, Release RTLC-Precision 2021a.12
+# Info: [40000]: Last compiled on Jul  2 2021 08:49:53
+# Info: [44512]: Initializing...
+# Info: [44522]: Root Module flappy_lib.I2S_TEST(struct): Pre-processing...
+# Info: [44506]: Module flappy_lib.Gruppnr(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2C(struct): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2C_stream(behav): Pre-processing...
+# Info: [45143]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 49: Enumerated type states with 5 elements encoded as onehot.
+# Info: [45144]: Encodings for states values.
+# Info: [40000]: value                              	                        states[4-0]
+# Info: [40000]: lm                                 	                         00001
+# Info: [40000]: re                                 	                         00010
+# Info: [40000]: hm                                 	                         00100
+# Info: [40000]: fe                                 	                         01000
+# Info: [40000]: done                               	                         10000
+# Info: [45144]: Extracted FSM in module flappy_lib.I2C_stream(behav), with state variable = state[4:0], async set/reset state(s) = 00100 , number of states = 5.
+# Info: [45144]: Re-encoding 5 state FSM as "onehot".
+# Info: [45144]: FSM: State encoding table.
+# Info: [40000]: FSM:	Index	     State Name	                            Literal	                      Encoding
+# Info: [40000]: FSM:	    0	             lm	                              00001	                         00001
+# Info: [40000]: FSM:	    1	             re	                              00010	                         00010
+# Info: [40000]: FSM:	    2	             hm	                              00100	                         00100
+# Info: [40000]: FSM:	    3	             fe	                              01000	                         01000
+# Info: [40000]: FSM:	    4	           done	                              10000	                         10000
+# Info: [44506]: Module flappy_lib.ms_pulser(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2S(struct): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2S_ADC(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2S_DAC(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.one_pulse(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.PLL65M(SYN): Pre-processing...
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 34: signal WM8731_register has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd", line 19: Input port bclk_pulse has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/PLL65M.vhd", line 56: signal sub_wire0[4:1] has never been used.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 27: Output port led2 has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 28: Output port led3 has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 29: Output port vga_b has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 30: Output port vga_blank has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 31: Output port vga_clk has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 32: Output port vga_g has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 33: Output port vga_hsync_n has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 34: Output port vga_r has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 35: Output port vga_sync has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 36: Output port vga_vsync_n has never been assigned a value.
+# Info: [44508]: Module flappy_lib.Gruppnr(behav): Compiling...
+# Info: [44508]: Module flappy_lib.I2C_stream(behav): Compiling...
+# Warning: [45784]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 109: Module flappy_lib.I2C_stream(behav), Net(s) reset_n: Although this signal is not part of the sensitivity list of this block, it is being read. This may lead to simulation mismatch.
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 83: Macro Selcounter "selcounter_5_5_5_0_1_flatten" inferred for node "tx_index".
+# Info: [44508]: Module flappy_lib.ms_pulser(behav): Compiling...
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/ms_pulser_behav.vhd", line 42: Macro Selcounter "selcounter_16_16_16_0_1_flatten" inferred for node "counter".
+# Info: [44508]: Module flappy_lib.I2C(struct): Compiling...
+# Info: [44508]: Module flappy_lib.I2S_ADC(behav): Compiling...
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_ADC_behav.vhd", line 45: Macro Selcounter "selcounter_5_5_5_0_1_flatten" inferred for node "counter".
+# Info: [44508]: Module flappy_lib.I2S_DAC(behav): Compiling...
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd", line 90: Macro Selcounter "selcounter_5_5_5_0_1_flatten" inferred for node "counter".
+# Info: [44508]: Module flappy_lib.one_pulse(behav): Compiling...
+# Info: [44508]: Module flappy_lib.I2S(struct): Compiling...
+# Info: [44508]: Module flappy_lib.PLL65M(SYN): Compiling...
+# Info: [44523]: Root Module flappy_lib.I2S_TEST(struct): Compiling...
+# Warning: [45581]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd", line 95: No Set/Reset assignment to signal DACDAT. Please check if this was not intended.
+# Warning: [45581]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/one_pulse_behav.vhd", line 30: No Set/Reset assignment to signal bclk_pulse. Please check if this was not intended.
+# Warning: [45581]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/one_pulse_behav.vhd", line 30: No Set/Reset assignment to signal bclk_pulse_fall. Please check if this was not intended.
+# Info: [44842]: Compilation successfully completed.
+# Info: [44841]: Counter Inferencing === Detected : 4, Inferred (Modgen/Selcounter/AddSub) : 4 (0 / 4 / 0), AcrossDH (Merged/Not-Merged) : (0 / 0), Not-Inferred (Acrossdh/Attempted) : (0 / 0), Local Vars : 0 ===
+# Info: [44856]: Total lines of RTL compiled: 861.
+# Info: [44835]: Total CPU time for compilation: 0.0 secs.
+# Info: [44513]: Overall running time for compilation: 0.0 secs.
+# Warning: [4560]: Found black-box: flappy_lib.reset_led1; "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 179:.
+# Warning: [4560]: Found black-box: flappy_lib.reset_inv1; "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 173:.
+# Warning: [4560]: Found black-box: flappy_lib.bclk_div1; "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 165:.
+# Warning: [4560]: Found black-box: flappy_lib.audio_clock_div1; "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_test_struct.vhd", line 158:.
+# Warning: [4560]: Found black-box: flappy_lib.altpll_RTLC_LONGENTBBox0; "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/PLL65M.vhd", line 66:.
+# Info: [668]: Current working directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct.
+# Info: [15334]: Doing rtl optimizations.
+# Info: [9029]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 83: : Inferred selective counter Instance 'instance:U_3.U_1.ix152' of type 'cell:selcounter_5_5_5_0_1_dn'
+# Info: [9029]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_ADC_behav.vhd", line 45: : Inferred selective counter Instance 'instance:U_0.U_1.ix226' of type 'cell:selcounter_5_5_5_0_0_dn'
+# Info: [9029]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd", line 90: : Inferred selective counter Instance 'instance:U_0.U_2.ix28' of type 'cell:selcounter_5_5_5_0_0_dn'
+# Info: [1078]: Constraints: Precision will generate the constraint: create_clock [get_ports {fpga_clk}] -name {fpga_clk} -period 20 -waveform {0 10} on port:fpga_clk. Reason: setup_design -frequency. Please override the constraint if needed.
+# Info: [1078]: Constraints: Precision will generate the constraint: create_generated_clock -name {U_1/altpll_component/clk(0)} -source [get_ports {fpga_clk}] -multiply_by 13 -divide_by 10 -duty_cycle 50 [get_pins {U_1|altpll_component|clk(0)}] on portinst:U_1.altpll_component.clk(0). Reason: Clock is generated from DLL/PLL/MMCM cell. Please override the constraint if needed.
+# Info: [1081]: Constraints: Precision will generate the following clock domain information against the clocks. Since the clock domain information is not provided by the user for the below clocks, all clocks are assumed to be synchronous clocks. This will result in all paths between the clock domains to be analyzed for timing. If this behaviour is not intended for any clock domain or path, please override using -domain option or false path constraint. Among these clocks, clock with the smallest period will be chosen as the default domain and the rest of the clock periods specified using multiply-by or divide-by factor.
+# Info: Constraints: Precision Generated Clock Domains:
+# Info: 	Domain Name: fpga_clk_PS		Clock Name: fpga_clk
+# Info: [671]: Finished compiling design.
+# Info: [668]: Current working directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct.
+# Info: [4558]: instance:U_0.U_1 Instance is flattened in hierarchical block view:.flappy_lib.I2S.struct_unfold_1108.
+# Info: [4558]: instance:U_0.U_2 Instance is flattened in hierarchical block view:.flappy_lib.I2S.struct_unfold_1108.
+# Info: [4558]: instance:U_3.U_1 Instance is flattened in hierarchical block view:.flappy_lib.I2C_notri.struct.
+# Info: [4558]: instance:U_3.U_0 Instance is flattened in hierarchical block view:.flappy_lib.I2C_notri.struct.
+# Info: [4558]: instance:U_1 Instance is flattened in hierarchical block view:.flappy_lib.I2S_TEST.struct.
+# Info: [4558]: instance:U_0 Instance is flattened in hierarchical block view:.flappy_lib.I2S_TEST.struct.
+# Info: [4558]: instance:U_3 Instance is flattened in hierarchical block view:.flappy_lib.I2S_TEST.struct.
+# Info: [20013]: Precision will use 4 processor(s).
+# Info: [15002]: Optimizing design view:.flappy_lib.I2S_TEST.struct
+# Warning: [1621]: Port led2 is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port led3 is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_b(0) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_b(1) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_b(2) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_b(3) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_b(4) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_b(5) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_b(6) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_b(7) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_blank is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_clk is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_g(0) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_g(1) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_g(2) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_g(3) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_g(4) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_g(5) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_g(6) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_g(7) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_hsync_n is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_r(0) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_r(1) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_r(2) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_r(3) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_r(4) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_r(5) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_r(6) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_r(7) is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_sync is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port vga_vsync_n is connected to a disabled tristate, possibly unconnected Port in design.
+# Info: [8010]: Gated clock transformations: Begin...
+# Info: [8010]: Gated clock transformations: End...
+# Info: [1078]: Constraints: Precision will generate the constraint: create_generated_clock -name {U_1/altpll_component/clk(0)} -source [get_ports {fpga_clk}] -multiply_by 13 -divide_by 10 -duty_cycle 50 [get_pins {U_1_altpll_component|clk(0)}] on portinst:U_1_altpll_component.clk(0). Reason: Clock is generated from DLL/PLL/MMCM cell. Please override the constraint if needed.
+# Info: [1081]: Constraints: Precision will generate the following clock domain information against the clocks. Since the clock domain information is not provided by the user for the below clocks, all clocks are assumed to be synchronous clocks. This will result in all paths between the clock domains to be analyzed for timing. If this behaviour is not intended for any clock domain or path, please override using -domain option or false path constraint. Among these clocks, clock with the smallest period will be chosen as the default domain and the rest of the clock periods specified using multiply-by or divide-by factor.
+# Info: Constraints: Precision Generated Clock Domains:
+# Info: 	Domain Name: fpga_clk_PS		Clock Name: fpga_clk
+# Error: [3009]: Unable to open file: /sw/mentor/precision_2021.1/Mgc_home/bin/fb37.2.xdb.
+# Info: [3027]: Writing file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.edf.
+# Info: Info, Writing xrf file '/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.xrf'
+# Info: [3027]: Writing file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.xrf.
+# Error: [3009]: Unable to open file: /sw/mentor/precision_2021.1/Mgc_home/bin/fb37.3.xdb.
+# Info: [3027]: Writing file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm.
+# Info: [3027]: Writing file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.xrf.
+# Info: -- Writing file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.tcl
+# Info: exq_pr_compile_project gen_vcf I2S_TEST 1
+# Info: [12045]: Starting timing reports generation...
+# Info: [12046]: Timing reports generation done.
+# Info: [12048]: POST-SYNTHESIS TIMING REPORTS ARE ESTIMATES AND SHOULD NOT BE RELIED ON TO MAKE QoR DECISIONS. For accurate timing information, please run place-and-route (P&R) and review P&R generated timing reports.
+# Info: [671]: Finished synthesizing design.
+# Info: [11019]: Total CPU time for synthesis: 0.6 s secs.
+# Info: [11020]: Overall running time for synthesis: 0.8 s secs.
+# Info: -- Writing file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.tcl
+# Info: exq_pr_compile_project cl I2S_TEST 1
+# Info: -- starting QUARTUS Prime ...
+# Info: Running /sw/altera/quartus_2023.1/quartus/bin/quartus_sh -t /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.tcl
+# Info: -chdir /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct /sw/altera/quartus_2023.1/quartus/bin/quartus_sh -t /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.tcl
+# Info: PNR COMMAND: /sw/altera/quartus_2023.1/quartus/bin/quartus_sh -t /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.tcl
+# Info: [722]: Info: *******************************************************************
+# Info: [722]: Info: Running Quartus Prime Shell
+# Info: [722]:     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+# Info: [722]:     Info: Copyright (C) 2023  Intel Corporation. All rights reserved.
+# Info: [722]:     Info: Your use of Intel Corporation's design tools, logic functions 
+# Info: [722]:     Info: and other software and tools, and any partner logic 
+# Info: [722]:     Info: functions, and any output files from any of the foregoing 
+# Info: [722]:     Info: (including device programming or simulation files), and any 
+# Info: [722]:     Info: associated documentation or information are expressly subject 
+# Info: [722]:     Info: to the terms and conditions of the Intel Program License 
+# Info: [722]:     Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+# Info: [722]:     Info: the Intel FPGA IP License Agreement, or other applicable license
+# Info: [722]:     Info: agreement, including, without limitation, that your use is for
+# Info: [722]:     Info: the sole purpose of programming logic devices manufactured by
+# Info: [722]:     Info: Intel and sold by Intel or its authorized distributors.  Please
+# Info: [722]:     Info: refer to the applicable agreement for further details, at
+# Info: [722]:     Info: https://fpgasoftware.intel.com/eula.
+# Info: [722]:     Info: Processing started: Fri Nov 27 09:00:53 2026
+# Info: [722]: Info: Command: quartus_sh -t /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.tcl
+# Info: [722]: Info: *******************************************************************
+# Info: [722]: Info: Running Quartus Prime Analysis & Synthesis
+# Info: [722]:     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+# Info: [722]:     Info: Processing started: Fri Nov 27 09:00:53 2026
+# Info: [722]: Info: Command: quartus_map --read_settings_files=on --write_settings_files=off I2S_TEST -c I2S_TEST
+# Info: [722]: Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+# Info: [722]: Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+# Info: [722]: Info (12021): Found 2 design units, including 2 entities, in source file I2S_TEST.vqm
+# Info: [722]:     Info (12023): Found entity 1: I2S_TEST File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 8
+# Info: [722]:     Info (12023): Found entity 2: dec_16_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 1007
+# Info: [722]: Info (12127): Elaborating entity "I2S_TEST" for the top level hierarchy
+# Info: [722]: Info (12128): Elaborating entity "altpll" for hierarchy "U_1_altpll_component" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 89
+# Info: [722]: Info (12130): Elaborated megafunction instantiation "U_1_altpll_component" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 89
+# Info: [722]: Info (12133): Instantiated megafunction "U_1_altpll_component" with the following parameter: File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 89
+# Info: [722]:     Info (12134): Parameter "width_clock" = "5"
+# Info: [722]:     Info (12134): Parameter "self_reset_on_loss_lock" = "OFF"
+# Info: [722]:     Info (12134): Parameter "port_extclk3" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_extclk2" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_extclk1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_extclk0" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena5" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena4" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena3" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena2" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena0" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk5" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk4" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk3" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk2" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk0" = "PORT_USED"
+# Info: [722]:     Info (12134): Parameter "port_scanwrite" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scanread" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scandone" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scandataout" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scandata" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scanclkena" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scanclk" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scanaclr" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_pllena" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_phaseupdown" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_phasestep" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_phasedone" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_phasecounterselect" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_pfdena" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_locked" = "PORT_USED"
+# Info: [722]:     Info (12134): Parameter "port_inclk1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_inclk0" = "PORT_USED"
+# Info: [722]:     Info (12134): Parameter "port_fbin" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_configupdate" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkswitch" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkloss" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkbad1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkbad0" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_areset" = "PORT_USED"
+# Info: [722]:     Info (12134): Parameter "port_activeclock" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "pll_type" = "AUTO"
+# Info: [722]:     Info (12134): Parameter "operation_mode" = "NORMAL"
+# Info: [722]:     Info (12134): Parameter "lpm_type" = "altpll"
+# Info: [722]:     Info (12134): Parameter "lpm_hint" = "CBX_MODULE_PREFIX=PLL65M"
+# Info: [722]:     Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+# Info: [722]:     Info (12134): Parameter "inclk0_input_frequency" = "20000"
+# Info: [722]:     Info (12134): Parameter "compensate_clock" = "CLK0"
+# Info: [722]:     Info (12134): Parameter "clk0_phase_shift" = "0"
+# Info: [722]:     Info (12134): Parameter "clk0_multiply_by" = "13"
+# Info: [722]:     Info (12134): Parameter "clk0_duty_cycle" = "50"
+# Info: [722]:     Info (12134): Parameter "clk0_divide_by" = "10"
+# Info: [722]:     Info (12134): Parameter "bandwidth_type" = "AUTO"
+# Info: [722]: Info (12021): Found 1 design units, including 1 entities, in source file db/PLL65M_altpll.v
+# Info: [722]:     Info (12023): Found entity 1: PLL65M_altpll File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/db/PLL65M_altpll.v Line: 31
+# Info: [722]: Info (12128): Elaborating entity "PLL65M_altpll" for hierarchy "U_1_altpll_component|auto_generated" File: /sw/altera/quartus_2023.1/quartus/libraries/megafunctions/altpll.tdf Line: 898
+# Info: [722]: Info (12128): Elaborating entity "dec_16_0" for hierarchy "U_3_U_0_modgen_dec_4" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 150
+# Info: [722]: Error (12006): Node instance "U_7" instantiates undefined entity "audio_clock_div1". Ensure that required library paths are specified correctly, define the specified entity, or change the instantiation. If this entity represents Intel FPGA or third-party IP, generate the synthesis files for the IP. File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 83
+# Info: [722]: Error (12006): Node instance "U_9" instantiates undefined entity "bclk_div1". Ensure that required library paths are specified correctly, define the specified entity, or change the instantiation. If this entity represents Intel FPGA or third-party IP, generate the synthesis files for the IP. File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 85
+# Info: [722]: Error (12006): Node instance "U_2" instantiates undefined entity "reset_inv1". Ensure that required library paths are specified correctly, define the specified entity, or change the instantiation. If this entity represents Intel FPGA or third-party IP, generate the synthesis files for the IP. File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 86
+# Info: [722]: Error (12006): Node instance "U_5" instantiates undefined entity "reset_led1". Ensure that required library paths are specified correctly, define the specified entity, or change the instantiation. If this entity represents Intel FPGA or third-party IP, generate the synthesis files for the IP. File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.vqm Line: 87
+# Info: [722]: Error: Quartus Prime Analysis & Synthesis was unsuccessful. 4 errors, 1 warning
+# Info: [722]:     Error: Peak virtual memory: 407 megabytes
+# Info: [722]:     Error: Processing ended: Fri Nov 27 09:00:57 2026
+# Info: [722]:     Error: Elapsed time: 00:00:04
+# Info: [722]:     Error: Total CPU time (on all processors): 00:00:11
+# Info: [722]: Error running quartus_map ERROR: Error(s) found while running an executable. See report file(s) for error message(s). Message log indicates which executable was run last.
+# Info: [722]: Error (23031): Evaluation of Tcl script /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct/I2S_TEST.tcl unsuccessful
+# Info: [722]: Error: Quartus Prime Shell was unsuccessful. 10 errors, 1 warning
+# Info: [722]:     Error: Peak virtual memory: 523 megabytes
+# Info: [722]:     Error: Processing ended: Fri Nov 27 09:00:58 2026
+# Info: [722]:     Error: Elapsed time: 00:00:05
+# Info: [722]:     Error: Total CPU time (on all processors): 00:00:11
+# Info: [722]: child process exited abnormally
+# Error: [529]: Command failed: /sw/altera/quartus_2023.1/quartus/bin/quartus_sh.
+# Error: [7508]: Unable to place and route: Error executing quartus_sh: 3
+# Info: HDL Designer Synthesis run finished
+source /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/hds/precision.tcl
+# COMMAND: exit -force
+# Warning: [9526]: Discarded unsaved work in implementation I2S_TEST_struct.
+# Info: [9530]: Closed project: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/I2S_TEST_struct/I2S_TEST_struct.psp.
+close_project -discard
+exit -force

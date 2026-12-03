@@ -1,0 +1,606 @@
+(edif analyzer 
+ (edifVersion 2 0 0)
+ (edifLevel 0)
+ (keywordMap (keywordLevel 0))
+ (status 
+  (written 
+   (timestamp 2026 12 01 14 58 20)
+   (program "Precision RTL Synthesis" (version "64-bit 2021.1.0.4"))
+   (author "Mentor Graphics Corporation")))
+ (external cycloneive 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell GND (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port Y (direction OUTPUT)))))
+  (cell cycloneive_io_obuf (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port i (direction INPUT))
+     (port oe (direction INPUT))
+     (port (array (rename seriesterminationcontrol "seriesterminationcontrol(15:0)") 16 )(direction INPUT))
+     (port devoe (direction INPUT))
+     (port o (direction OUTPUT))
+     (port obar (direction OUTPUT))))))
+ (library flappy_lib 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell analyzer (cellType GENERIC)
+   (view behav  (viewType NETLIST)
+    (interface 
+     (port fpga_clk (direction INPUT))
+     (port reset (direction INPUT))
+     (port (array (rename Modifed_Amplitude_in "Modifed_Amplitude_in(19:0)") 20 )(direction INPUT))
+     (port Modified_Channel_in (direction INPUT))
+     (port (array (rename Left_Average_Audio "Left_Average_Audio(19:0)") 20 )(direction OUTPUT))
+     (port (array (rename Right_Average_Audio "Right_Average_Audio(19:0)") 20 )(direction OUTPUT))
+     (port (array (rename Left_Peak_Audio "Left_Peak_Audio(19:0)") 20 )(direction OUTPUT))
+     (port (array (rename Right_Peak_Audio "Right_Peak_Audio(19:0)") 20 )(direction OUTPUT)))
+    (property DESIGN_IS_RTL (string "NO"))
+    (contents 
+     (instance GND (viewRef NETLIST  (cellRef GND (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_7_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_8_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_9_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_10_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_11_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_12_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_13_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_14_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_15_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_16_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_17_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_18_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Average_Audio_triBus1_19_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_7_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_8_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_9_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_10_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_11_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_12_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_13_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_14_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_15_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_16_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_17_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_18_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Average_Audio_triBus2_19_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_7_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_8_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_9_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_10_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_11_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_12_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_13_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_14_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_15_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_16_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_17_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_18_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Left_Peak_Audio_triBus3_19_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_7_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_8_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_9_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_10_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_11_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_12_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_13_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_14_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_15_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_16_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_17_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_18_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance Right_Peak_Audio_triBus4_19_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (net Left_Average_Audio_19_ 
+      (joined 
+       (portRef (member Left_Average_Audio 0))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_19_ ))))
+     (net Left_Average_Audio_18_ 
+      (joined 
+       (portRef (member Left_Average_Audio 1))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_18_ ))))
+     (net Left_Average_Audio_17_ 
+      (joined 
+       (portRef (member Left_Average_Audio 2))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_17_ ))))
+     (net Left_Average_Audio_16_ 
+      (joined 
+       (portRef (member Left_Average_Audio 3))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_16_ ))))
+     (net Left_Average_Audio_15_ 
+      (joined 
+       (portRef (member Left_Average_Audio 4))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_15_ ))))
+     (net Left_Average_Audio_14_ 
+      (joined 
+       (portRef (member Left_Average_Audio 5))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_14_ ))))
+     (net Left_Average_Audio_13_ 
+      (joined 
+       (portRef (member Left_Average_Audio 6))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_13_ ))))
+     (net Left_Average_Audio_12_ 
+      (joined 
+       (portRef (member Left_Average_Audio 7))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_12_ ))))
+     (net Left_Average_Audio_11_ 
+      (joined 
+       (portRef (member Left_Average_Audio 8))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_11_ ))))
+     (net Left_Average_Audio_10_ 
+      (joined 
+       (portRef (member Left_Average_Audio 9))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_10_ ))))
+     (net Left_Average_Audio_9_ 
+      (joined 
+       (portRef (member Left_Average_Audio 10))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_9_ ))))
+     (net Left_Average_Audio_8_ 
+      (joined 
+       (portRef (member Left_Average_Audio 11))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_8_ ))))
+     (net Left_Average_Audio_7_ 
+      (joined 
+       (portRef (member Left_Average_Audio 12))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_7_ ))))
+     (net Left_Average_Audio_6_ 
+      (joined 
+       (portRef (member Left_Average_Audio 13))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_6_ ))))
+     (net Left_Average_Audio_5_ 
+      (joined 
+       (portRef (member Left_Average_Audio 14))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_5_ ))))
+     (net Left_Average_Audio_4_ 
+      (joined 
+       (portRef (member Left_Average_Audio 15))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_4_ ))))
+     (net Left_Average_Audio_3_ 
+      (joined 
+       (portRef (member Left_Average_Audio 16))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_3_ ))))
+     (net Left_Average_Audio_2_ 
+      (joined 
+       (portRef (member Left_Average_Audio 17))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_2_ ))))
+     (net Left_Average_Audio_1_ 
+      (joined 
+       (portRef (member Left_Average_Audio 18))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_1_ ))))
+     (net Left_Average_Audio_0_ 
+      (joined 
+       (portRef (member Left_Average_Audio 19))
+       (portRef o (instanceRef Left_Average_Audio_triBus1_0_ ))))
+     (net Right_Average_Audio_19_ 
+      (joined 
+       (portRef (member Right_Average_Audio 0))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_19_ ))))
+     (net Right_Average_Audio_18_ 
+      (joined 
+       (portRef (member Right_Average_Audio 1))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_18_ ))))
+     (net Right_Average_Audio_17_ 
+      (joined 
+       (portRef (member Right_Average_Audio 2))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_17_ ))))
+     (net Right_Average_Audio_16_ 
+      (joined 
+       (portRef (member Right_Average_Audio 3))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_16_ ))))
+     (net Right_Average_Audio_15_ 
+      (joined 
+       (portRef (member Right_Average_Audio 4))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_15_ ))))
+     (net Right_Average_Audio_14_ 
+      (joined 
+       (portRef (member Right_Average_Audio 5))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_14_ ))))
+     (net Right_Average_Audio_13_ 
+      (joined 
+       (portRef (member Right_Average_Audio 6))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_13_ ))))
+     (net Right_Average_Audio_12_ 
+      (joined 
+       (portRef (member Right_Average_Audio 7))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_12_ ))))
+     (net Right_Average_Audio_11_ 
+      (joined 
+       (portRef (member Right_Average_Audio 8))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_11_ ))))
+     (net Right_Average_Audio_10_ 
+      (joined 
+       (portRef (member Right_Average_Audio 9))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_10_ ))))
+     (net Right_Average_Audio_9_ 
+      (joined 
+       (portRef (member Right_Average_Audio 10))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_9_ ))))
+     (net Right_Average_Audio_8_ 
+      (joined 
+       (portRef (member Right_Average_Audio 11))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_8_ ))))
+     (net Right_Average_Audio_7_ 
+      (joined 
+       (portRef (member Right_Average_Audio 12))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_7_ ))))
+     (net Right_Average_Audio_6_ 
+      (joined 
+       (portRef (member Right_Average_Audio 13))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_6_ ))))
+     (net Right_Average_Audio_5_ 
+      (joined 
+       (portRef (member Right_Average_Audio 14))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_5_ ))))
+     (net Right_Average_Audio_4_ 
+      (joined 
+       (portRef (member Right_Average_Audio 15))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_4_ ))))
+     (net Right_Average_Audio_3_ 
+      (joined 
+       (portRef (member Right_Average_Audio 16))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_3_ ))))
+     (net Right_Average_Audio_2_ 
+      (joined 
+       (portRef (member Right_Average_Audio 17))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_2_ ))))
+     (net Right_Average_Audio_1_ 
+      (joined 
+       (portRef (member Right_Average_Audio 18))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_1_ ))))
+     (net Right_Average_Audio_0_ 
+      (joined 
+       (portRef (member Right_Average_Audio 19))
+       (portRef o (instanceRef Right_Average_Audio_triBus2_0_ ))))
+     (net Left_Peak_Audio_19_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 0))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_19_ ))))
+     (net Left_Peak_Audio_18_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 1))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_18_ ))))
+     (net Left_Peak_Audio_17_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 2))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_17_ ))))
+     (net Left_Peak_Audio_16_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 3))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_16_ ))))
+     (net Left_Peak_Audio_15_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 4))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_15_ ))))
+     (net Left_Peak_Audio_14_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 5))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_14_ ))))
+     (net Left_Peak_Audio_13_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 6))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_13_ ))))
+     (net Left_Peak_Audio_12_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 7))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_12_ ))))
+     (net Left_Peak_Audio_11_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 8))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_11_ ))))
+     (net Left_Peak_Audio_10_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 9))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_10_ ))))
+     (net Left_Peak_Audio_9_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 10))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_9_ ))))
+     (net Left_Peak_Audio_8_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 11))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_8_ ))))
+     (net Left_Peak_Audio_7_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 12))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_7_ ))))
+     (net Left_Peak_Audio_6_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 13))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_6_ ))))
+     (net Left_Peak_Audio_5_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 14))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_5_ ))))
+     (net Left_Peak_Audio_4_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 15))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_4_ ))))
+     (net Left_Peak_Audio_3_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 16))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_3_ ))))
+     (net Left_Peak_Audio_2_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 17))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_2_ ))))
+     (net Left_Peak_Audio_1_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 18))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_1_ ))))
+     (net Left_Peak_Audio_0_ 
+      (joined 
+       (portRef (member Left_Peak_Audio 19))
+       (portRef o (instanceRef Left_Peak_Audio_triBus3_0_ ))))
+     (net Right_Peak_Audio_19_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 0))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_19_ ))))
+     (net Right_Peak_Audio_18_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 1))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_18_ ))))
+     (net Right_Peak_Audio_17_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 2))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_17_ ))))
+     (net Right_Peak_Audio_16_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 3))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_16_ ))))
+     (net Right_Peak_Audio_15_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 4))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_15_ ))))
+     (net Right_Peak_Audio_14_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 5))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_14_ ))))
+     (net Right_Peak_Audio_13_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 6))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_13_ ))))
+     (net Right_Peak_Audio_12_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 7))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_12_ ))))
+     (net Right_Peak_Audio_11_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 8))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_11_ ))))
+     (net Right_Peak_Audio_10_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 9))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_10_ ))))
+     (net Right_Peak_Audio_9_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 10))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_9_ ))))
+     (net Right_Peak_Audio_8_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 11))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_8_ ))))
+     (net Right_Peak_Audio_7_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 12))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_7_ ))))
+     (net Right_Peak_Audio_6_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 13))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_6_ ))))
+     (net Right_Peak_Audio_5_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 14))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_5_ ))))
+     (net Right_Peak_Audio_4_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 15))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_4_ ))))
+     (net Right_Peak_Audio_3_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 16))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_3_ ))))
+     (net Right_Peak_Audio_2_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 17))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_2_ ))))
+     (net Right_Peak_Audio_1_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 18))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_1_ ))))
+     (net Right_Peak_Audio_0_ 
+      (joined 
+       (portRef (member Right_Peak_Audio 19))
+       (portRef o (instanceRef Right_Peak_Audio_triBus4_0_ ))))
+     (net GND 
+      (joined 
+       (portRef Y (instanceRef GND ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_0_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_0_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_1_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_1_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_2_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_2_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_3_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_3_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_4_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_4_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_5_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_5_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_6_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_6_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_7_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_7_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_8_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_8_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_9_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_9_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_10_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_10_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_11_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_11_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_12_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_12_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_13_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_13_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_14_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_14_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_15_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_15_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_16_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_16_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_17_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_17_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_18_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_18_ ))
+       (portRef i (instanceRef Left_Average_Audio_triBus1_19_ ))
+       (portRef oe (instanceRef Left_Average_Audio_triBus1_19_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_0_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_0_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_1_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_1_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_2_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_2_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_3_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_3_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_4_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_4_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_5_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_5_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_6_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_6_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_7_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_7_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_8_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_8_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_9_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_9_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_10_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_10_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_11_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_11_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_12_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_12_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_13_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_13_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_14_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_14_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_15_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_15_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_16_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_16_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_17_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_17_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_18_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_18_ ))
+       (portRef i (instanceRef Right_Average_Audio_triBus2_19_ ))
+       (portRef oe (instanceRef Right_Average_Audio_triBus2_19_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_0_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_0_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_1_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_1_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_2_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_2_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_3_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_3_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_4_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_4_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_5_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_5_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_6_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_6_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_7_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_7_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_8_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_8_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_9_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_9_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_10_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_10_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_11_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_11_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_12_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_12_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_13_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_13_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_14_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_14_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_15_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_15_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_16_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_16_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_17_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_17_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_18_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_18_ ))
+       (portRef i (instanceRef Left_Peak_Audio_triBus3_19_ ))
+       (portRef oe (instanceRef Left_Peak_Audio_triBus3_19_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_0_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_0_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_1_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_1_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_2_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_2_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_3_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_3_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_4_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_4_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_5_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_5_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_6_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_6_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_7_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_7_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_8_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_8_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_9_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_9_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_10_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_10_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_11_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_11_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_12_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_12_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_13_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_13_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_14_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_14_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_15_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_15_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_16_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_16_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_17_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_17_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_18_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_18_ ))
+       (portRef i (instanceRef Right_Peak_Audio_triBus4_19_ ))
+       (portRef oe (instanceRef Right_Peak_Audio_triBus4_19_ ))))))))
+ (design analyzer (cellRef analyzer (libraryRef flappy_lib ))))

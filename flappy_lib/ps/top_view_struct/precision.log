@@ -1,0 +1,1259 @@
+# Info: [9569]: Logging session transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/precision.log
+//  Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+//  
+//  Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+//             Portions copyright 1991-2008 Compuware Corporation
+//                       UNPUBLISHED, LICENSED SOFTWARE.
+//            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+//  
+//  Running on Linux sorho210@muxen1-115.ad.liu.se #1 SMP Sun Nov 29 19:55:47 EST 2026 4.18.0-553.191.1.el8_10.x86_64 x86_64
+//  
+//  Start time Tue Dec  1 16:47:37 2026
+# -------------------------------------------------
+# Warning: [9570]: Unable to open session transcript to file /sw/mentor/precision_2021.1/Mgc_home/bin/precision.log
+# COMMAND: source /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/hds/precision.tcl
+# Info: HDL Designer Synthesis run started
+# Info: [9578]: The Results Directory has been set to: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/
+# Info: [9568]: Appending project transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/precision.log
+# Info: [9568]: Appending suppressed messages transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/precision.log.suppressed
+# Info: [9552]: Activated implementation top_view_struct in project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.psp.
+# Info: [9532]: Deleted directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.
+# Info: [9559]: Deleted implementation top_view_struct from project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.psp.
+# Info: [9531]: Created directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.
+# Info: [9557]: Created implementation top_view_struct in project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.psp.
+# Info: [9578]: The Results Directory has been set to: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/
+# Info: [9569]: Logging project transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/precision.log
+# Info: [9569]: Logging suppressed messages transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/precision.log.suppressed
+# Info: [9552]: Activated implementation top_view_struct in project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.psp.
+# Info: [20026]: MultiProc: Precision will use a maximum of 20 logical processors.
+# Info: [15302]: Setting up the design to use synthesis library "cycloneive.syn"
+# Info: [585]: The global max fanout is currently set to 1000 for Intel FPGA - Cyclone IV E.
+# Info: [15328]: Setting Part to: "EP4CE115F29C7".
+# Info: [15329]: Setting Process to: "7".
+# Info: [3052]: Decompressing file : /sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive.syn in /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/synlib.
+# Info: [3022]: Reading file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/synlib/cycloneive.syn.
+# Info: [645]: Loading library initialization file /sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/userware/yeager_rename.tcl
+# Info: [40000]: vhdlorder, Release 2021a.12
+# Info: [40000]: Files sorted successfully.
+# Info: [40000]: hdl-analyze, Release RTLC-Precision 2021a.12
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_lnsim_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_lpm_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_mf_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_primitives_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_atoms.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_components.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/one_pulse_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_ADC_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/PLL65M.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/volume_controller_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/settings_decoder_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/keyboard_decoder_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/reset_inv_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/ms_pulser_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2c_struct.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/Gruppnr_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/led_0_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixelcounter_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/blank_syncr_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/hsyncr_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/linecounter_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vsyncr_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_clk_gen_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_gen_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/audio_clock_div_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/TEST_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/bclk_div_behav.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd" ...
+# Info: [668]: Current working directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.
+# Info: [40000]: RTLC-Driver, Release RTLC-Precision 2021a.12
+# Info: [40000]: Last compiled on Jul  2 2021 08:23:33
+# Info: [44512]: Initializing...
+# Info: [44504]: Partitioning design ....
+# Info: [40000]: RTLCompiler, Release RTLC-Precision 2021a.12
+# Info: [40000]: Last compiled on Jul  2 2021 08:49:53
+# Info: [44512]: Initializing...
+# Info: [44522]: Root Module flappy_lib.top_view(struct): Pre-processing...
+# Info: [44506]: Module flappy_lib.Gruppnr(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2C(struct): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2C_stream(behav): Pre-processing...
+# Info: [45143]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 49: Enumerated type states with 5 elements encoded as onehot.
+# Info: [45144]: Encodings for states values.
+# Info: [40000]: value                              	                        states[4-0]
+# Info: [40000]: lm                                 	                         00001
+# Info: [40000]: re                                 	                         00010
+# Info: [40000]: hm                                 	                         00100
+# Info: [40000]: fe                                 	                         01000
+# Info: [40000]: done                               	                         10000
+# Info: [45144]: Extracted FSM in module flappy_lib.I2C_stream(behav), with state variable = state[4:0], async set/reset state(s) = 00100 , number of states = 5.
+# Info: [45144]: Re-encoding 5 state FSM as "onehot".
+# Info: [45144]: FSM: State encoding table.
+# Info: [40000]: FSM:	Index	     State Name	                            Literal	                      Encoding
+# Info: [40000]: FSM:	    0	             lm	                              00001	                         00001
+# Info: [40000]: FSM:	    1	             re	                              00010	                         00010
+# Info: [40000]: FSM:	    2	             hm	                              00100	                         00100
+# Info: [40000]: FSM:	    3	             fe	                              01000	                         01000
+# Info: [40000]: FSM:	    4	           done	                              10000	                         10000
+# Info: [44506]: Module flappy_lib.ms_pulser(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2S(struct): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2S_ADC(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.I2S_DAC(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.one_pulse(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.PLL65M(SYN): Pre-processing...
+# Info: [44506]: Module flappy_lib.TEST(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.VGA(struct): Pre-processing...
+# Info: [44506]: Module flappy_lib.blank_syncr(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.hsyncr(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.linecounter(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.pixel_resolver(behav): Pre-processing...
+# Warning: [45540]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 278: Index value might be out of prefix index constraints
+# Warning: [45540]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 278: Index value might be out of prefix index constraints
+# Warning: [45540]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 278: Index value might be out of prefix index constraints
+# Warning: [45540]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 278: Index value might be out of prefix index constraints
+# Warning: [45540]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 278: Index value might be out of prefix index constraints
+# Warning: [45540]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 278: Index value might be out of prefix index constraints
+# Warning: [45540]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 278: Index value might be out of prefix index constraints
+# Warning: [45540]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 278: Index value might be out of prefix index constraints
+# Info: [44506]: Module flappy_lib.pixelcounter(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.vga_clk_gen(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.vga_gen(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.vsyncr(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.audio_clock_div(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.bclk_div(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.keyboard_decoder(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.reset_inv(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.reset_led(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.settings_decoder(behav): Pre-processing...
+# Info: [44506]: Module flappy_lib.volume_controller(behav): Pre-processing...
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 34: signal WM8731_register has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd", line 19: Input port bclk_pulse has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/PLL65M.vhd", line 56: signal sub_wire0[4:1] has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/blank_syncr_behav.vhd", line 17: Input port reset_n has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/linecounter_behav.vhd", line 17: Input port clk65M has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_clk_gen_behav.vhd", line 17: Input port reset_n has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_gen_behav.vhd", line 21: Input port vga_blank_n has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vsyncr_behav.vhd", line 17: Input port clk65M has never been used.
+# Warning: [45729]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/bclk_div_behav.vhd", line 28: signal test has never been used.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 29: Output port led2 has never been assigned a value.
+# Warning: [45731]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 30: Output port led3 has never been assigned a value.
+# Info: [44508]: Module flappy_lib.Gruppnr(behav): Compiling...
+# Info: [44508]: Module flappy_lib.I2C_stream(behav): Compiling...
+# Warning: [45784]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 109: Module flappy_lib.I2C_stream(behav), Net(s) reset_n: Although this signal is not part of the sensitivity list of this block, it is being read. This may lead to simulation mismatch.
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 83: Macro Selcounter "selcounter_5_5_5_0_1_flatten" inferred for node "tx_index".
+# Info: [44508]: Module flappy_lib.ms_pulser(behav): Compiling...
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/ms_pulser_behav.vhd", line 42: Macro Selcounter "selcounter_16_16_16_0_1_flatten" inferred for node "counter".
+# Info: [44508]: Module flappy_lib.I2C(struct): Compiling...
+# Info: [44508]: Module flappy_lib.I2S_ADC(behav): Compiling...
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_ADC_behav.vhd", line 45: Macro Selcounter "selcounter_5_5_5_0_1_flatten" inferred for node "counter".
+# Info: [44508]: Module flappy_lib.I2S_DAC(behav): Compiling...
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd", line 90: Macro Selcounter "selcounter_5_5_5_0_1_flatten" inferred for node "counter".
+# Info: [44508]: Module flappy_lib.one_pulse(behav): Compiling...
+# Info: [44508]: Module flappy_lib.I2S(struct): Compiling...
+# Info: [44508]: Module flappy_lib.PLL65M(SYN): Compiling...
+# Info: [44508]: Module flappy_lib.TEST(behav): Compiling...
+# Info: [44508]: Module flappy_lib.blank_syncr(behav): Compiling...
+# Info: [44508]: Module flappy_lib.hsyncr(behav): Compiling...
+# Info: [44508]: Module flappy_lib.linecounter(behav): Compiling...
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/linecounter_behav.vhd", line 37: Macro Modgen_Counter "counter_up_sclear_aclear_clock_0_12" inferred for node "vcnt".
+# Info: [44508]: Module flappy_lib.pixel_resolver(behav): Compiling...
+# Info: [44508]: Module flappy_lib.pixelcounter(behav): Compiling...
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixelcounter_behav.vhd", line 37: Macro Modgen_Counter "counter_up_sclear_aclear_clock_0_12" inferred for node "COUNTER".
+# Info: [44508]: Module flappy_lib.vga_clk_gen(behav): Compiling...
+# Info: [44508]: Module flappy_lib.vga_gen(behav): Compiling...
+# Info: [44508]: Module flappy_lib.vsyncr(behav): Compiling...
+# Info: [44508]: Module flappy_lib.VGA(struct): Compiling...
+# Info: [44508]: Module flappy_lib.audio_clock_div(behav): Compiling...
+# Warning: [45784]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/audio_clock_div_behav.vhd", line 28: Module flappy_lib.audio_clock_div(behav), Net(s) locked: Although this signal is not part of the sensitivity list of this block, it is being read. This may lead to simulation mismatch.
+# Info: [44508]: Module flappy_lib.bclk_div(behav): Compiling...
+# Info: [44508]: Module flappy_lib.keyboard_decoder(behav): Compiling...
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/keyboard_decoder_behav.vhd", line 81: Macro Modgen_Counter "counter_up_sclear_aclear_clock_cnt_en_0_4" inferred for node "counter".
+# Info: [44508]: Module flappy_lib.reset_inv(behav): Compiling...
+# Info: [44508]: Module flappy_lib.reset_led(behav): Compiling...
+# Info: [44508]: Module flappy_lib.settings_decoder(behav): Compiling...
+# Warning: [45784]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/settings_decoder_behav.vhd", line 42: Module flappy_lib.settings_decoder(behav), Net(s) reset: Although this signal is not part of the sensitivity list of this block, it is being read. This may lead to simulation mismatch.
+# Info: [44508]: Module flappy_lib.volume_controller(behav): Compiling...
+# Warning: [45702]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/volume_controller_behav.vhd", line 48: Initial value for balance_level[3:0] is ignored for synthesis. To allow initial value for synthesis, please set the attribute "allow_init_val" in HDL or enable the global support for initial value synthesis through "compile_initial_values" switch.
+# Warning: [45702]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/volume_controller_behav.vhd", line 49: Initial value for volume_level[3:0] is ignored for synthesis. To allow initial value for synthesis, please set the attribute "allow_init_val" in HDL or enable the global support for initial value synthesis through "compile_initial_values" switch.
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/volume_controller_behav.vhd", line 114: Macro Add_Sub "M_RTLSIM_ADD_3_4" inferred for node "volume_level".
+# Info: [44838]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/volume_controller_behav.vhd", line 122: Macro Add_Sub "M_RTLSIM_ADD_3_4" inferred for node "balance_level".
+# Info: [44523]: Root Module flappy_lib.top_view(struct): Compiling...
+# Warning: [45581]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd", line 95: No Set/Reset assignment to signal DACDAT. Please check if this was not intended.
+# Warning: [45581]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/one_pulse_behav.vhd", line 30: No Set/Reset assignment to signal bclk_pulse. Please check if this was not intended.
+# Warning: [45581]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/one_pulse_behav.vhd", line 30: No Set/Reset assignment to signal bclk_pulse_fall. Please check if this was not intended.
+# Info: [45193]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/hsyncr_behav.vhd", line 16: Net hcnt[2:0] is unused after optimization
+# Info: [45252]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 294: Inferred rom instance 'rtlcI17' of type 'rom_1_9_512_83'.
+# Info: [45252]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 294: Inferred rom instance 'rtlcI18' of type 'rom_1_9_512_84'.
+# Info: [45252]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 294: Inferred rom instance 'rtlcI19' of type 'rom_1_9_512_85'.
+# Info: [45252]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 294: Inferred rom instance 'rtlcI20' of type 'rom_1_9_512_86'.
+# Info: [45252]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 277: Inferred rom instance 'rtlcI21' of type 'rom_5_6_64_87'.
+# Info: [45252]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 277: Inferred rom instance 'rtlcI22' of type 'rom_5_6_64_88'.
+# Info: [45252]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 277: Inferred rom instance 'rtlcI23' of type 'rom_5_7_128_89'.
+# Info: [45252]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 277: Inferred rom instance 'rtlcI24' of type 'rom_5_7_128_90'.
+# Info: [45205]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vsyncr_behav.vhd", line 30: Module flappy_lib.vsyncr(behav), Net(s) vga_vsync_n: Latch inferred.
+# Info: [45205]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vsyncr_behav.vhd", line 30: Module flappy_lib.vsyncr(behav), Net(s) vblank: Latch inferred.
+# Warning: [45581]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/keyboard_decoder_behav.vhd", line 95: No Set/Reset assignment to signal scancode[7:0]. Please check if this was not intended.
+# Warning: [45581]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/keyboard_decoder_behav.vhd", line 66: No Set/Reset assignment to signal scancode_enable. Please check if this was not intended.
+# Warning: [45581]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/keyboard_decoder_behav.vhd", line 66: No Set/Reset assignment to signal shift_data[9:8]. Please check if this was not intended.
+# Info: [44842]: Compilation successfully completed.
+# Info: [44841]: Counter Inferencing === Detected : 10, Inferred (Modgen/Selcounter/AddSub) : 9 (3 / 4 / 2), AcrossDH (Merged/Not-Merged) : (0 / 0), Not-Inferred (Acrossdh/Attempted) : (0 / 0), Local Vars : 1 ===
+# Info: [44856]: Total lines of RTL compiled: 2070.
+# Info: [44835]: Total CPU time for compilation: 0.0 secs.
+# Info: [44513]: Overall running time for compilation: 3.0 secs.
+# Warning: [4560]: Found black-box: flappy_lib.altpll_RTLC_LONGENTBBox0; "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/PLL65M.vhd", line 66:.
+# Info: [668]: Current working directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.
+# Info: [15334]: Doing rtl optimizations.
+# Info: [9029]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd", line 83: : Inferred selective counter Instance 'instance:U_3.U_1.ix152' of type 'cell:selcounter_5_5_5_0_1_dn'
+# Info: [9029]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_ADC_behav.vhd", line 45: : Inferred selective counter Instance 'instance:U_0.U_1.ix226' of type 'cell:selcounter_5_5_5_0_0_dn'
+# Info: [9029]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.vhd", line 90: : Inferred selective counter Instance 'instance:U_0.U_2.ix28' of type 'cell:selcounter_5_5_5_0_0_dn'
+# Info: [9027]: Merging Rom instances instance:U_6.U_5.modgen_rom_ix722 and instance:U_6.U_5.modgen_rom_ix723.
+# Info: [9027]: Merging Rom instances instance:U_6.U_5.modgen_rom_ix724 and instance:U_6.U_5.modgen_rom_ix725.
+# Info: [1078]: Constraints: Precision will generate the constraint: create_clock [get_ports {fpga_clk}] -name {fpga_clk} -period 20 -waveform {0 10} on port:fpga_clk. Reason: setup_design -frequency. Please override the constraint if needed.
+# Info: [1078]: Constraints: Precision will generate the constraint: create_generated_clock -name {U_1/altpll_component/clk(0)} -source [get_ports {fpga_clk}] -multiply_by 13 -divide_by 10 -duty_cycle 50 [get_pins {U_1|altpll_component|clk(0)}] on portinst:U_1.altpll_component.clk(0). Reason: Clock is generated from DLL/PLL/MMCM cell. Please override the constraint if needed.
+# Info: [1078]: Constraints: Precision will generate the constraint: create_generated_clock -name {U_6/U_2/reg_vga_hsync_n/out} -source [get_pins {U_1|altpll_component|clk(0)}] -divide_by 2 -duty_cycle 65 [get_pins {U_6|U_2|reg_vga_hsync_n|out}] on portinst:U_6.U_2.reg_vga_hsync_n.out. Reason: Clock is generated from a flip flop. Please override the constraint if needed.
+# Info: [1079]: Constraints: Precision will generate the constraint: create_clock [get_pins {U_6|U_4|ix5|out}] -name {U_6/U_4/ix5/out} -period 20 -waveform {0 10} on portinst:U_6.U_4.ix5.out. Reason: Generated clock information cannot be computed. Hence, global frequency setting is used. Please override the constraint if needed.
+# Info: [1079]: Constraints: Precision will generate the constraint: create_clock [get_pins {U_6|U_4|ix3|out}] -name {U_6/U_4/ix3/out} -period 20 -waveform {0 10} on portinst:U_6.U_4.ix3.out. Reason: Generated clock information cannot be computed. Hence, global frequency setting is used. Please override the constraint if needed.
+# Info: [1081]: Constraints: Precision will generate the following clock domain information against the clocks. Since the clock domain information is not provided by the user for the below clocks, all clocks are assumed to be synchronous clocks. This will result in all paths between the clock domains to be analyzed for timing. If this behaviour is not intended for any clock domain or path, please override using -domain option or false path constraint. Among these clocks, clock with the smallest period will be chosen as the default domain and the rest of the clock periods specified using multiply-by or divide-by factor.
+# Info: Constraints: Precision Generated Clock Domains:
+# Info: 	Domain Name: fpga_clk_PS		Clock Name: fpga_clk Clock Name: U_6/U_4/ix5/out Clock Name: U_6/U_4/ix3/out
+# Info: [671]: Finished compiling design.
+# Info: [668]: Current working directory: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.
+# Info: [4558]: instance:U_0.U_1 Instance is flattened in hierarchical block view:.flappy_lib.I2S.struct.
+# Info: [4558]: instance:U_0.U_2 Instance is flattened in hierarchical block view:.flappy_lib.I2S.struct.
+# Info: [4558]: instance:U_6.U_7 Instance is flattened in hierarchical block view:.flappy_lib.VGA.struct_unfold_1370.
+# Info: [4558]: instance:U_6.U_3 Instance is flattened in hierarchical block view:.flappy_lib.VGA.struct_unfold_1370.
+# Info: [4558]: instance:U_6.U_0 Instance is flattened in hierarchical block view:.flappy_lib.VGA.struct_unfold_1370.
+# Info: [4558]: instance:U_6.U_2 Instance is flattened in hierarchical block view:.flappy_lib.VGA.struct_unfold_1370.
+# Info: [4558]: instance:U_6.U_4 Instance is flattened in hierarchical block view:.flappy_lib.VGA.struct_unfold_1370.
+# Info: [4558]: instance:U_6.U_5 Instance is flattened in hierarchical block view:.flappy_lib.VGA.struct_unfold_1370.
+# Info: [4558]: instance:U_3.U_1 Instance is flattened in hierarchical block view:.flappy_lib.I2C_notri.struct.
+# Info: [4558]: instance:U_3.U_0 Instance is flattened in hierarchical block view:.flappy_lib.I2C_notri.struct.
+# Info: [4558]: instance:U_1 Instance is flattened in hierarchical block view:.flappy_lib.top_view.struct.
+# Info: [4558]: instance:U_13 Instance is flattened in hierarchical block view:.flappy_lib.top_view.struct.
+# Info: [4558]: instance:U_12 Instance is flattened in hierarchical block view:.flappy_lib.top_view.struct.
+# Info: [4558]: instance:U_9 Instance is flattened in hierarchical block view:.flappy_lib.top_view.struct.
+# Info: [4558]: instance:U_0 Instance is flattened in hierarchical block view:.flappy_lib.top_view.struct.
+# Info: [4558]: instance:U_3 Instance is flattened in hierarchical block view:.flappy_lib.top_view.struct.
+# Info: [4558]: instance:U_10 Instance is flattened in hierarchical block view:.flappy_lib.top_view.struct.
+# Info: [4558]: instance:U_6 Instance is flattened in hierarchical block view:.flappy_lib.top_view.struct.
+# Info: [9032]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 346: : Inferred shift register Instance 'instance:top_view_sr_0' of type 'cell:shiftregister_U_13_reg_shift_data(7)_clk_clken_reset_set_0_1_1_1_0_3_0'
+# Info: [9033]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 346: : Inferred shift register with taps Instance 'instance:top_view_sr_tap_0' of type 'cell:shiftregister_with_taps_1_3_1'
+# Info: [20013]: Precision will use 16 processor(s).
+# Info: [9033]:  : Inferred shift register with taps Instance 'instance:top_view_sr_tap_0.shiftregister_with_taps_1_3_1_sr_tap_0' of type 'cell:shiftregister_with_taps_1_3_1_0'
+# Info: [11008]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 376: Using 3 levels of output pipelining instead of 0 may improve the performance of multiplier instance:U_10_left_gain_multu7_0
+# Info: [11008]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 376: Using 2 levels of output pipelining instead of 0 may improve the performance of multiplier instance:U_10_right_gain_mults7_0
+# Info: [11008]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 376: Using 2 levels of output pipelining instead of 0 may improve the performance of multiplier instance:U_10_rtlc1n0_mults28_1i1
+# Info: [11008]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 376: Using 2 levels of output pipelining instead of 0 may improve the performance of multiplier instance:U_10_rtlc1n0_mults28_1i2
+# Info: [9032]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 346: : Inferred shift register Instance 'instance:top_view_sr_0' of type 'cell:shiftregister_top_view_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_U_13_reg_shift_data(7)_clk_clken_reset_set_0_1_1_1_0_3_0'
+# Info: [9033]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd", line 346: : Inferred shift register with taps Instance 'instance:top_view_sr_tap_0' of type 'cell:shiftregister_with_taps_1_3_1_1'
+# Info: [15002]: Optimizing design view:.flappy_lib.top_view.struct
+# Warning: [1621]: Port led2 is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [1621]: Port led3 is connected to a disabled tristate, possibly unconnected Port in design.
+# Warning: [15209]: Transformations were required because of constraints in target Technology cycloneive.
+# Warning: [15210]: Design may show simulation differences because of transformations.
+# Info: [8010]: Gated clock transformations: Begin...
+# Info: [8010]: Gated clock transformations: End...
+# Info: [1078]: Constraints: Precision will generate the constraint: create_generated_clock -name {U_1/altpll_component/clk(0)} -source [get_ports {fpga_clk}] -multiply_by 13 -divide_by 10 -duty_cycle 50 [get_pins {U_1_altpll_component|clk(0)}] on portinst:U_1_altpll_component.clk(0). Reason: Clock is generated from DLL/PLL/MMCM cell. Please override the constraint if needed.
+# Info: [1079]: Constraints: Precision will generate the constraint: create_clock [get_pins {ix40034z49270|combout}] -name {ix40034z49270/combout} -period 20 -waveform {0 10} on portinst:ix40034z49270.combout. Reason: Generated clock information cannot be computed. Hence, global frequency setting is used. Please override the constraint if needed.
+# Info: [1079]: Constraints: Precision will generate the constraint: create_clock [get_pins {ix55123z49272|combout}] -name {ix55123z49272/combout} -period 20 -waveform {0 10} on portinst:ix55123z49272.combout. Reason: Generated clock information cannot be computed. Hence, global frequency setting is used. Please override the constraint if needed.
+# Info: [1078]: Constraints: Precision will generate the constraint: create_generated_clock -name {U_6/U_2/reg_vga_hsync_n/out} -source [get_pins {U_1_altpll_component|clk(0)}] -divide_by 2 -duty_cycle 65 [get_pins {U_6_U_2_reg_vga_hsync_n|q}] on portinst:U_6_U_2_reg_vga_hsync_n.q. Reason: Clock is generated from a flip flop. Please override the constraint if needed.
+# Info: [1081]: Constraints: Precision will generate the following clock domain information against the clocks. Since the clock domain information is not provided by the user for the below clocks, all clocks are assumed to be synchronous clocks. This will result in all paths between the clock domains to be analyzed for timing. If this behaviour is not intended for any clock domain or path, please override using -domain option or false path constraint. Among these clocks, clock with the smallest period will be chosen as the default domain and the rest of the clock periods specified using multiply-by or divide-by factor.
+# Info: Constraints: Precision Generated Clock Domains:
+# Info: 	Domain Name: fpga_clk_PS		Clock Name: fpga_clk Clock Name: U_6/U_4/ix5/out Clock Name: U_6/U_4/ix3/out Clock Name: ix40034z49270/combout Clock Name: ix55123z49272/combout
+# Error: [3009]: Unable to open file: /sw/mentor/precision_2021.1/Mgc_home/bin/338b5.2.xdb.
+# Info: [3027]: Writing file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.edf.
+# Info: Info, Writing xrf file '/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.xrf'
+# Info: [3027]: Writing file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.xrf.
+# Error: [3009]: Unable to open file: /sw/mentor/precision_2021.1/Mgc_home/bin/338b5.3.xdb.
+# Info: [3027]: Writing file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm.
+# Info: [3027]: Writing file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.xrf.
+# Info: -- Writing file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.tcl
+# Info: exq_pr_compile_project gen_vcf top_view 1
+# Info: [12045]: Starting timing reports generation...
+# Info: [12046]: Timing reports generation done.
+# Info: [12048]: POST-SYNTHESIS TIMING REPORTS ARE ESTIMATES AND SHOULD NOT BE RELIED ON TO MAKE QoR DECISIONS. For accurate timing information, please run place-and-route (P&R) and review P&R generated timing reports.
+# Info: [671]: Finished synthesizing design.
+# Info: [11019]: Total CPU time for synthesis: 6.1 s secs.
+# Info: [11020]: Overall running time for synthesis: 6.7 s secs.
+# Info: -- Writing file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.tcl
+# Info: exq_pr_compile_project cl top_view 1
+# Info: -- starting QUARTUS Prime ...
+# Info: Running /sw/altera/quartus_2023.1/quartus/bin/quartus_sh -t /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.tcl
+# Info: -chdir /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct /sw/altera/quartus_2023.1/quartus/bin/quartus_sh -t /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.tcl
+# Info: PNR COMMAND: /sw/altera/quartus_2023.1/quartus/bin/quartus_sh -t /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.tcl
+# Info: [722]: Info: *******************************************************************
+# Info: [722]: Info: Running Quartus Prime Shell
+# Info: [722]:     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+# Info: [722]:     Info: Copyright (C) 2023  Intel Corporation. All rights reserved.
+# Info: [722]:     Info: Your use of Intel Corporation's design tools, logic functions 
+# Info: [722]:     Info: and other software and tools, and any partner logic 
+# Info: [722]:     Info: functions, and any output files from any of the foregoing 
+# Info: [722]:     Info: (including device programming or simulation files), and any 
+# Info: [722]:     Info: associated documentation or information are expressly subject 
+# Info: [722]:     Info: to the terms and conditions of the Intel Program License 
+# Info: [722]:     Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+# Info: [722]:     Info: the Intel FPGA IP License Agreement, or other applicable license
+# Info: [722]:     Info: agreement, including, without limitation, that your use is for
+# Info: [722]:     Info: the sole purpose of programming logic devices manufactured by
+# Info: [722]:     Info: Intel and sold by Intel or its authorized distributors.  Please
+# Info: [722]:     Info: refer to the applicable agreement for further details, at
+# Info: [722]:     Info: https://fpgasoftware.intel.com/eula.
+# Info: [722]:     Info: Processing started: Tue Dec  1 16:47:49 2026
+# Info: [722]: Info: Command: quartus_sh -t /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.tcl
+# Info: [722]: Info: *******************************************************************
+# Info: [722]: Info: Running Quartus Prime Analysis & Synthesis
+# Info: [722]:     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+# Info: [722]:     Info: Processing started: Tue Dec  1 16:47:50 2026
+# Info: [722]: Info: Command: quartus_map --read_settings_files=on --write_settings_files=off top_view -c top_view
+# Info: [722]: Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+# Info: [722]: Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+# Info: [722]: Info (12021): Found 12 design units, including 12 entities, in source file top_view.vqm
+# Info: [722]:     Info (12023): Found entity 1: top_view File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 8
+# Info: [722]:     Info (12023): Found entity 2: add_22_2 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 6701
+# Info: [722]:     Info (12023): Found entity 3: add_22_1 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 6813
+# Info: [722]:     Info (12023): Found entity 4: add_22_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 6941
+# Info: [722]:     Info (12023): Found entity 5: add_21_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 7052
+# Info: [722]:     Info (12023): Found entity 6: add_20_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 7172
+# Info: [722]:     Info (12023): Found entity 7: add_17_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 7291
+# Info: [722]:     Info (12023): Found entity 8: inc_22_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 7394
+# Info: [722]:     Info (12023): Found entity 9: inc_27_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 7501
+# Info: [722]:     Info (12023): Found entity 10: mult_8_1 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 7640
+# Info: [722]:     Info (12023): Found entity 11: dec_16_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 7764
+# Info: [722]:     Info (12023): Found entity 12: dec_21_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 7846
+# Info: [722]: Info (12127): Elaborating entity "top_view" for the top level hierarchy
+# Info: [722]: Info (12128): Elaborating entity "altpll" for hierarchy "U_1_altpll_component" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 657
+# Info: [722]: Info (12130): Elaborated megafunction instantiation "U_1_altpll_component" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 657
+# Info: [722]: Info (12133): Instantiated megafunction "U_1_altpll_component" with the following parameter: File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 657
+# Info: [722]:     Info (12134): Parameter "width_clock" = "5"
+# Info: [722]:     Info (12134): Parameter "self_reset_on_loss_lock" = "OFF"
+# Info: [722]:     Info (12134): Parameter "port_extclk3" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_extclk2" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_extclk1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_extclk0" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena5" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena4" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena3" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena2" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkena0" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk5" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk4" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk3" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk2" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clk0" = "PORT_USED"
+# Info: [722]:     Info (12134): Parameter "port_scanwrite" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scanread" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scandone" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scandataout" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scandata" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scanclkena" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scanclk" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_scanaclr" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_pllena" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_phaseupdown" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_phasestep" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_phasedone" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_phasecounterselect" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_pfdena" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_locked" = "PORT_USED"
+# Info: [722]:     Info (12134): Parameter "port_inclk1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_inclk0" = "PORT_USED"
+# Info: [722]:     Info (12134): Parameter "port_fbin" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_configupdate" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkswitch" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkloss" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkbad1" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_clkbad0" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "port_areset" = "PORT_USED"
+# Info: [722]:     Info (12134): Parameter "port_activeclock" = "PORT_UNUSED"
+# Info: [722]:     Info (12134): Parameter "pll_type" = "AUTO"
+# Info: [722]:     Info (12134): Parameter "operation_mode" = "NORMAL"
+# Info: [722]:     Info (12134): Parameter "lpm_type" = "altpll"
+# Info: [722]:     Info (12134): Parameter "lpm_hint" = "CBX_MODULE_PREFIX=PLL65M"
+# Info: [722]:     Info (12134): Parameter "intended_device_family" = "Cyclone IV E"
+# Info: [722]:     Info (12134): Parameter "inclk0_input_frequency" = "20000"
+# Info: [722]:     Info (12134): Parameter "compensate_clock" = "CLK0"
+# Info: [722]:     Info (12134): Parameter "clk0_phase_shift" = "0"
+# Info: [722]:     Info (12134): Parameter "clk0_multiply_by" = "13"
+# Info: [722]:     Info (12134): Parameter "clk0_duty_cycle" = "50"
+# Info: [722]:     Info (12134): Parameter "clk0_divide_by" = "10"
+# Info: [722]:     Info (12134): Parameter "bandwidth_type" = "AUTO"
+# Info: [722]: Info (12021): Found 1 design units, including 1 entities, in source file db/PLL65M_altpll.v
+# Info: [722]:     Info (12023): Found entity 1: PLL65M_altpll File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/db/PLL65M_altpll.v Line: 31
+# Info: [722]: Info (12128): Elaborating entity "PLL65M_altpll" for hierarchy "U_1_altpll_component|auto_generated" File: /sw/altera/quartus_2023.1/quartus/libraries/megafunctions/altpll.tdf Line: 898
+# Info: [722]: Info (12128): Elaborating entity "dec_21_0" for hierarchy "U_9_rtlc2_106_dec_101" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 719
+# Info: [722]: Info (12128): Elaborating entity "dec_16_0" for hierarchy "U_3_U_0_modgen_dec_4" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 725
+# Info: [722]: Info (12128): Elaborating entity "mult_8_1" for hierarchy "U_10_left_gain_multu7_0" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 733
+# Info: [722]: Info (12128): Elaborating entity "inc_27_0" for hierarchy "U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 769
+# Info: [722]: Info (12128): Elaborating entity "inc_22_0" for hierarchy "U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 803
+# Info: [722]: Info (12128): Elaborating entity "add_17_0" for hierarchy "U_10_rtlc1n0_divs_1i3_rtlcm_0_q_add18_15" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 849
+# Info: [722]: Info (12128): Elaborating entity "add_20_0" for hierarchy "U_10_rtlc1n0_divs_1i3_rtlcm_0_q_add21_16" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 908
+# Info: [722]: Info (12128): Elaborating entity "add_21_0" for hierarchy "U_10_rtlc1n0_divs_1i3_rtlcm_0_q_add22_17" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 967
+# Info: [722]: Info (12128): Elaborating entity "add_22_0" for hierarchy "U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 1021
+# Info: [722]: Info (12128): Elaborating entity "add_22_1" for hierarchy "U_10_rtlc1n0_divs_1i3_rtlcm_0_q_add26_18" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 1088
+# Info: [722]: Info (12128): Elaborating entity "add_22_2" for hierarchy "U_10_rtlc1n0_divs_1i3_rtlcm_0_q_add25_4" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 1140
+# Info: [722]: Warning (12030): Port "clk" on the entity instantiation of "U_1_altpll_component" is connected to a signal of width 1. The formal width of the signal in the module is 5.  The extra bits will be left dangling without any fan-out logic. File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 657
+# Info: [722]: Info (286030): Timing-Driven Synthesis is running
+# Info: [722]: Info (16010): Generating hard_block partition "auto_generated_inst"
+# Info: [722]:     Info (16011): Adding 1 node(s), including 0 DDIO, 1 PLL, 0 transceiver and 0 LCELL
+# Info: [722]: Info (21057): Implemented 1354 device resources after synthesis - the final resource count might be different
+# Info: [722]:     Info (21058): Implemented 8 input pins
+# Info: [722]:     Info (21059): Implemented 49 output pins
+# Info: [722]:     Info (21060): Implemented 2 bidirectional pins
+# Info: [722]:     Info (21061): Implemented 1287 logic cells
+# Info: [722]:     Info (21065): Implemented 1 PLLs
+# Info: [722]:     Info (21062): Implemented 7 DSP elements
+# Info: [722]: Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 2 warnings
+# Info: [722]:     Info: Peak virtual memory: 563 megabytes
+# Info: [722]:     Info: Processing ended: Tue Dec  1 16:47:55 2026
+# Info: [722]:     Info: Elapsed time: 00:00:05
+# Info: [722]:     Info: Total CPU time (on all processors): 00:00:12
+# Info: [722]: Info: *******************************************************************
+# Info: [722]: Info: Running Quartus Prime Fitter
+# Info: [722]:     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+# Info: [722]:     Info: Processing started: Tue Dec  1 16:47:56 2026
+# Info: [722]: Info: Command: quartus_fit --read_settings_files=on --write_settings_files=off top_view -c top_view
+# Info: [722]: Info: qfit2_default_script.tcl version: #1
+# Info: [722]: Info: Project  = top_view
+# Info: [722]: Info: Revision = top_view
+# Info: [722]: Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+# Info: [722]: Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+# Info: [722]: Info (119006): Selected device EP4CE115F29C7 for design "top_view"
+# Info: [722]: Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+# Info: [722]: Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+# Info: [722]: Info (15535): Implemented PLL "U_1_altpll_component|auto_generated|pll1" as Cyclone IV E PLL type File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/db/PLL65M_altpll.v Line: 51
+# Info: [722]:     Info (15099): Implementing clock multiplication of 13, clock division of 10, and phase shift of 0 degrees (0 ps) for U_1_altpll_component|auto_generated|wire_pll1_clk[0] port File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/db/PLL65M_altpll.v Line: 51
+# Info: [722]: Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+# Info: [722]: Info (176444): Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+# Info: [722]:     Info (176445): Device EP4CE40F29C7 is compatible
+# Info: [722]:     Info (176445): Device EP4CE40F29I7 is compatible
+# Info: [722]:     Info (176445): Device EP4CE30F29C7 is compatible
+# Info: [722]:     Info (176445): Device EP4CE30F29I7 is compatible
+# Info: [722]:     Info (176445): Device EP4CE55F29C7 is compatible
+# Info: [722]:     Info (176445): Device EP4CE55F29I7 is compatible
+# Info: [722]:     Info (176445): Device EP4CE75F29C7 is compatible
+# Info: [722]:     Info (176445): Device EP4CE75F29I7 is compatible
+# Info: [722]:     Info (176445): Device EP4CE115F29I7 is compatible
+# Info: [722]: Info (169124): Fitter converted 5 user pins into dedicated programming pins
+# Info: [722]:     Info (169125): Pin ~ALTERA_ASDO_DATA1~ is reserved at location F4
+# Info: [722]:     Info (169125): Pin ~ALTERA_FLASH_nCE_nCSO~ is reserved at location E2
+# Info: [722]:     Info (169125): Pin ~ALTERA_DCLK~ is reserved at location P3
+# Info: [722]:     Info (169125): Pin ~ALTERA_DATA0~ is reserved at location N7
+# Info: [722]:     Info (169125): Pin ~ALTERA_nCEO~ is reserved at location P28
+# Info: [722]: Warning (15714): Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+# Info: [722]: Warning (335093): The Timing Analyzer is analyzing 2 combinational loops as latches. For more details, run the Check Timing command in the Timing Analyzer or view the "User-Specified and Inferred Latches" table in the Analysis & Synthesis report.
+# Info: [722]: Info (332104): Reading SDC File: 'top_view_pnr_constraints.sdc'
+# Info: [722]: Warning (332174): Ignored filter at top_view_pnr_constraints.sdc(23): U_1_altpll_component|clk(0) could not be matched with a pin File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view_pnr_constraints.sdc Line: 23
+# Info: [722]: Warning (332049): Ignored create_generated_clock at top_view_pnr_constraints.sdc(23): Argument -source is an empty collection File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view_pnr_constraints.sdc Line: 23
+# Info: [722]:     Info (332050): create_generated_clock -name {U_6/U_2/reg_vga_hsync_n/out} -source [get_pins {U_1_altpll_component|clk(0)}] -divide_by 2 -duty_cycle 65 [get_pins {U_6_U_2_reg_vga_hsync_n|q}] File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view_pnr_constraints.sdc Line: 23
+# Info: [722]: Warning (332060): Node: U_6_U_2_reg_vga_hsync_n was determined to be a clock but was found without an associated clock assignment.
+# Info: [722]:     Info (13166): Register reg_q_1_ is being clocked by U_6_U_2_reg_vga_hsync_n
+# Info: [722]: Warning (332056): PLL cross checking found inconsistent PLL clock settings:
+# Info: [722]:     Warning (332056): Node: U_1_altpll_component|auto_generated|pll1|clk[0] was found missing 1 generated clock that corresponds to a base clock with a period of: 20.000
+# Info: [722]: Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+# Info: [722]:     Critical Warning (332169): From fpga_clk (Rise) to fpga_clk (Rise) (setup and hold)
+# Info: [722]:     Critical Warning (332169): From ix40034z49270/combout (Fall) to fpga_clk (Rise) (setup and hold)
+# Info: [722]: Info (332129): Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+# Info: [722]: Info (332111): Found 3 clocks
+# Info: [722]:     Info (332111):   Period   Clock Name
+# Info: [722]:     Info (332111): ======== ============
+# Info: [722]:     Info (332111):   20.000     fpga_clk
+# Info: [722]:     Info (332111):   20.000 ix40034z49270/combout
+# Info: [722]:     Info (332111):   20.000 ix55123z49272/combout
+# Info: [722]: Info (176353): Automatically promoted node U_1_altpll_component|auto_generated|wire_pll1_clk[0] (placed in counter C0 of PLL_1) File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/db/PLL65M_altpll.v Line: 93
+# Info: [722]:     Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G3
+# Info: [722]: Info (176353): Automatically promoted node U_1_altpll_component|auto_generated|locked  File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/db/PLL65M_altpll.v Line: 40
+# Info: [722]:     Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+# Info: [722]:     Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+# Info: [722]:         Info (176357): Destination node led0_obuf File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 1377
+# Info: [722]:         Info (176357): Destination node ix42272z49269 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 5604
+# Info: [722]:         Info (176357): Destination node ix55123z49269 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 5942
+# Info: [722]:         Info (176357): Destination node ix55123z49272 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 5946
+# Info: [722]:         Info (176357): Destination node ix63422z49270 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 4615
+# Info: [722]:         Info (176357): Destination node ix50511z49269 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 5616
+# Info: [722]:         Info (176357): Destination node ix40034z49269 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 5269
+# Info: [722]:         Info (176357): Destination node ix40034z49270 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 5250
+# Info: [722]:         Info (176357): Destination node ix1817z49269 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 5612
+# Info: [722]:         Info (176357): Destination node ix49824z49269 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.vqm Line: 4420
+# Info: [722]:         Info (176358): Non-global destination nodes limited to 10 nodes
+# Info: [722]: Info (176233): Starting register packing
+# Info: [722]: Info (176235): Finished register packing
+# Info: [722]:     Extra Info (176219): No registers were packed into other blocks
+# Info: [722]: Warning (15064): PLL "U_1_altpll_component|auto_generated|pll1" output port clk[0] feeds output pin "vga_clk_obuf" via non-dedicated routing -- jitter performance depends on switching rate of other design elements. Use PLL dedicated clock outputs to ensure jitter performance File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/db/PLL65M_altpll.v Line: 51
+# Info: [722]: Info (171121): Fitter preparation operations ending: elapsed time is 00:00:01
+# Info: [722]: Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
+# Info: [722]: Info (170189): Fitter placement preparation operations beginning
+# Info: [722]: Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:00
+# Info: [722]: Info (170191): Fitter placement operations beginning
+# Info: [722]: Info (170137): Fitter placement was successful
+# Info: [722]: Info (170192): Fitter placement operations ending: elapsed time is 00:00:03
+# Info: [722]: Info (170193): Fitter routing operations beginning
+# Info: [722]: Info (170195): Router estimated average interconnect usage is 0% of the available device resources
+# Info: [722]:     Info (170196): Router estimated peak interconnect usage is 5% of the available device resources in the region that extends from location X11_Y37 to location X22_Y48
+# Info: [722]: Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+# Info: [722]:     Info (170201): Optimizations that may affect the design's routability were skipped
+# Info: [722]: Info (170194): Fitter routing operations ending: elapsed time is 00:00:01
+# Info: [722]: Info (11888): Total time spent on timing analysis during the Fitter is 0.29 seconds.
+# Info: [722]: Info (334003): Started post-fitting delay annotation
+# Info: [722]: Info (334004): Delay annotation completed successfully
+# Info: [722]: Info (334003): Started post-fitting delay annotation
+# Info: [722]: Info (334004): Delay annotation completed successfully
+# Info: [722]: Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:00
+# Info: [722]: Info (144001): Generated suppressed messages file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.fit.smsg
+# Info: [722]: Info: Quartus Prime Fitter was successful. 0 errors, 12 warnings
+# Info: [722]:     Info: Peak virtual memory: 1863 megabytes
+# Info: [722]:     Info: Processing ended: Tue Dec  1 16:48:05 2026
+# Info: [722]:     Info: Elapsed time: 00:00:09
+# Info: [722]:     Info: Total CPU time (on all processors): 00:00:21
+# Info: [722]: Info: *******************************************************************
+# Info: [722]: Info: Running Quartus Prime Timing Analyzer
+# Info: [722]:     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+# Info: [722]:     Info: Processing started: Tue Dec  1 16:48:06 2026
+# Info: [722]: Info: Command: quartus_sta top_view -c top_view --do_report_timing
+# Info: [722]: Info: qsta_default_script.tcl version: #1
+# Info: [722]: Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+# Info: [722]: Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+# Info: [722]: Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+# Info: [722]: Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+# Info: [722]: Warning (335093): The Timing Analyzer is analyzing 2 combinational loops as latches. For more details, run the Check Timing command in the Timing Analyzer or view the "User-Specified and Inferred Latches" table in the Analysis & Synthesis report.
+# Info: [722]: Info (332104): Reading SDC File: 'top_view_pnr_constraints.sdc'
+# Info: [722]: Warning (332174): Ignored filter at top_view_pnr_constraints.sdc(23): U_1_altpll_component|clk(0) could not be matched with a pin File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view_pnr_constraints.sdc Line: 23
+# Info: [722]: Warning (332049): Ignored create_generated_clock at top_view_pnr_constraints.sdc(23): Argument -source is an empty collection File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view_pnr_constraints.sdc Line: 23
+# Info: [722]:     Info (332050): create_generated_clock -name {U_6/U_2/reg_vga_hsync_n/out} -source [get_pins {U_1_altpll_component|clk(0)}] -divide_by 2 -duty_cycle 65 [get_pins {U_6_U_2_reg_vga_hsync_n|q}] File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view_pnr_constraints.sdc Line: 23
+# Info: [722]: Warning (332060): Node: U_6_U_2_reg_vga_hsync_n was determined to be a clock but was found without an associated clock assignment.
+# Info: [722]:     Info (13166): Register reg_q_0_ is being clocked by U_6_U_2_reg_vga_hsync_n
+# Info: [722]: Warning (332056): PLL cross checking found inconsistent PLL clock settings:
+# Info: [722]:     Warning (332056): Node: U_1_altpll_component|auto_generated|pll1|clk[0] was found missing 1 generated clock that corresponds to a base clock with a period of: 20.000
+# Info: [722]: Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+# Info: [722]:     Critical Warning (332169): From fpga_clk (Rise) to fpga_clk (Rise) (setup and hold)
+# Info: [722]:     Critical Warning (332169): From ix40034z49270/combout (Fall) to fpga_clk (Rise) (setup and hold)
+# Info: [722]: Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+# Info: [722]: Info: Analyzing Slow 1200mV 85C Model
+# Info: [722]: Critical Warning (332148): Timing requirements not met
+# Info: [722]:     Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+# Info: [722]: Info (332146): Worst-case setup slack is -13.447
+# Info: [722]:     Info (332119):     Slack       End Point TNS Clock 
+# Info: [722]:     Info (332119): ========= =================== =====================
+# Info: [722]:     Info (332119):   -13.447            -513.755 fpga_clk 
+# Info: [722]: Info (332146): Worst-case hold slack is 0.403
+# Info: [722]:     Info (332119):     Slack       End Point TNS Clock 
+# Info: [722]:     Info (332119): ========= =================== =====================
+# Info: [722]:     Info (332119):     0.403               0.000 fpga_clk 
+# Info: [722]: Info (332140): No Recovery paths to report
+# Info: [722]: Info (332140): No Removal paths to report
+# Info: [722]: Info (332146): Worst-case minimum pulse width slack is 9.510
+# Info: [722]:     Info (332119):     Slack       End Point TNS Clock 
+# Info: [722]:     Info (332119): ========= =================== =====================
+# Info: [722]:     Info (332119):     9.510               0.000 fpga_clk 
+# Info: [722]:     Info (332119):     9.976               0.000 ix40034z49270/combout 
+# Info: [722]:     Info (332119):     9.977               0.000 ix55123z49272/combout 
+# Info: [722]: Info (332114): Report Metastability: Found 2 synchronizer chains.
+# Info: [722]:     Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+# Info: [722]:     Info (332114): Number of Synchronizer Chains Found: 2
+# Info: [722]:     Info (332114): Shortest Synchronizer Chain: 2 Registers
+# Info: [722]:     Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+# Info: [722]:     Info (332114): Worst Case Available Settling Time: 35.895 ns
+# Info: [722]: Info (332115): Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -13.447
+# Info: [722]:     Info (332115): -to_clock [get_clocks {fpga_clk}]
+# Info: [722]:     Info (332115): -setup
+# Info: [722]:     Info (332115): -stdout
+# Info: [722]: Info (332115): Path #1: Setup slack is -13.447 (VIOLATED)
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]:     Info (332115): From Node    : U_10_reg_balance_level_1_
+# Info: [722]:     Info (332115): To Node      : U_0_U_2_reg_reg_right_4_
+# Info: [722]:     Info (332115): Launch Clock : fpga_clk
+# Info: [722]:     Info (332115): Latch Clock  : fpga_clk
+# Info: [722]:     Info (332115): Data Arrival Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):      0.000      0.000           launch edge time
+# Info: [722]:     Info (332115):      0.339      0.339  R        clock network delay
+# Info: [722]:     Info (332115):      0.571      0.232     uTco  U_10_reg_balance_level_1_
+# Info: [722]:     Info (332115):      0.571      0.000 FF  CELL  U_10_reg_balance_level_1_|q
+# Info: [722]:     Info (332115):      1.157      0.586 FF    IC  ix30851z49269|dataa
+# Info: [722]:     Info (332115):      1.481      0.324 FF  CELL  ix30851z49269|combout
+# Info: [722]:     Info (332115):      2.127      0.646 FF    IC  cycloneive_mac_mult_0|dataa[4]
+# Info: [722]:     Info (332115):      5.320      3.193 FR  CELL  cycloneive_mac_mult_0|dataout[17]
+# Info: [722]:     Info (332115):      5.320      0.000 RR    IC  cycloneive_mac_out_1|dataa[1]
+# Info: [722]:     Info (332115):      5.443      0.123 RR  CELL  cycloneive_mac_out_1|dataout[1]
+# Info: [722]:     Info (332115):      6.363      0.920 RR    IC  cycloneive_mac_mult_6|datab[1]
+# Info: [722]:     Info (332115):      9.839      3.476 RR  CELL  cycloneive_mac_mult_6|dataout[35]
+# Info: [722]:     Info (332115):      9.839      0.000 RR    IC  cycloneive_mac_out_7|dataa[4]
+# Info: [722]:     Info (332115):      9.973      0.134 RF  CELL  cycloneive_mac_out_7|dataout[4]
+# Info: [722]:     Info (332115):     10.878      0.905 FF    IC  ix9695z49291|datac
+# Info: [722]:     Info (332115):     11.139      0.261 FR  CELL  ix9695z49291|combout
+# Info: [722]:     Info (332115):     11.842      0.703 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix81_fadd|dataa
+# Info: [722]:     Info (332115):     12.308      0.466 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix81_fadd|cout
+# Info: [722]:     Info (332115):     12.308      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix85_fadd|cin
+# Info: [722]:     Info (332115):     12.374      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix85_fadd|cout
+# Info: [722]:     Info (332115):     12.374      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix89_fadd|cin
+# Info: [722]:     Info (332115):     12.440      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix89_fadd|cout
+# Info: [722]:     Info (332115):     12.440      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix93_fadd|cin
+# Info: [722]:     Info (332115):     12.506      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix93_fadd|cout
+# Info: [722]:     Info (332115):     12.506      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix97_fadd|cin
+# Info: [722]:     Info (332115):     12.572      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix97_fadd|cout
+# Info: [722]:     Info (332115):     12.572      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix101_fadd|cin
+# Info: [722]:     Info (332115):     12.638      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix101_fadd|cout
+# Info: [722]:     Info (332115):     12.638      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix105_fadd|cin
+# Info: [722]:     Info (332115):     12.704      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix105_fadd|cout
+# Info: [722]:     Info (332115):     12.704      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix109_fadd|cin
+# Info: [722]:     Info (332115):     12.770      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix109_fadd|cout
+# Info: [722]:     Info (332115):     12.770      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix113_fadd|cin
+# Info: [722]:     Info (332115):     12.836      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix113_fadd|cout
+# Info: [722]:     Info (332115):     12.836      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix117_fadd|cin
+# Info: [722]:     Info (332115):     12.902      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix117_fadd|cout
+# Info: [722]:     Info (332115):     12.902      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix121_fadd|cin
+# Info: [722]:     Info (332115):     12.968      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix121_fadd|cout
+# Info: [722]:     Info (332115):     12.968      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix125_fadd|cin
+# Info: [722]:     Info (332115):     13.034      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix125_fadd|cout
+# Info: [722]:     Info (332115):     13.034      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix129_fadd|cin
+# Info: [722]:     Info (332115):     13.100      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix129_fadd|cout
+# Info: [722]:     Info (332115):     13.100      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix133_fadd|cin
+# Info: [722]:     Info (332115):     13.166      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix133_fadd|cout
+# Info: [722]:     Info (332115):     13.166      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix137_fadd|cin
+# Info: [722]:     Info (332115):     13.232      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix137_fadd|cout
+# Info: [722]:     Info (332115):     13.232      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix141_fadd|cin
+# Info: [722]:     Info (332115):     13.768      0.536 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix141_fadd|combout
+# Info: [722]:     Info (332115):     14.490      0.722 RR    IC  ix322z49269|datac
+# Info: [722]:     Info (332115):     14.777      0.287 RR  CELL  ix322z49269|combout
+# Info: [722]:     Info (332115):     15.241      0.464 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd|dataa
+# Info: [722]:     Info (332115):     15.707      0.466 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd|cout
+# Info: [722]:     Info (332115):     15.707      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd|cin
+# Info: [722]:     Info (332115):     15.773      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd|cout
+# Info: [722]:     Info (332115):     15.773      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd|cin
+# Info: [722]:     Info (332115):     15.839      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd|cout
+# Info: [722]:     Info (332115):     15.839      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd|cin
+# Info: [722]:     Info (332115):     16.351      0.512 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd|combout
+# Info: [722]:     Info (332115):     16.620      0.269 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix41_fadd|datab
+# Info: [722]:     Info (332115):     17.129      0.509 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix41_fadd|cout
+# Info: [722]:     Info (332115):     17.129      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd|cin
+# Info: [722]:     Info (332115):     17.195      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd|cout
+# Info: [722]:     Info (332115):     17.195      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf|cin
+# Info: [722]:     Info (332115):     17.629      0.434 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf|combout
+# Info: [722]:     Info (332115):     17.906      0.277 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd|dataa
+# Info: [722]:     Info (332115):     18.259      0.353 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd|combout
+# Info: [722]:     Info (332115):     18.667      0.408 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd|datab
+# Info: [722]:     Info (332115):     19.176      0.509 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd|cout
+# Info: [722]:     Info (332115):     19.176      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf|cin
+# Info: [722]:     Info (332115):     19.688      0.512 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf|combout
+# Info: [722]:     Info (332115):     20.137      0.449 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd|datab
+# Info: [722]:     Info (332115):     20.526      0.389 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd|combout
+# Info: [722]:     Info (332115):     20.962      0.436 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd|datab
+# Info: [722]:     Info (332115):     21.434      0.472 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd|cout
+# Info: [722]:     Info (332115):     21.434      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf|cin
+# Info: [722]:     Info (332115):     21.970      0.536 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf|combout
+# Info: [722]:     Info (332115):     22.646      0.676 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd|datab
+# Info: [722]:     Info (332115):     23.089      0.443 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd|combout
+# Info: [722]:     Info (332115):     23.538      0.449 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd|datab
+# Info: [722]:     Info (332115):     23.979      0.441 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd|combout
+# Info: [722]:     Info (332115):     24.883      0.904 RR    IC  ix44140z49306|dataa
+# Info: [722]:     Info (332115):     25.300      0.417 RR  CELL  ix44140z49306|combout
+# Info: [722]:     Info (332115):     25.535      0.235 RR    IC  ix44140z49303|dataa
+# Info: [722]:     Info (332115):     25.935      0.400 RR  CELL  ix44140z49303|combout
+# Info: [722]:     Info (332115):     26.341      0.406 RR    IC  ix44140z49294|dataa
+# Info: [722]:     Info (332115):     26.738      0.397 RR  CELL  ix44140z49294|combout
+# Info: [722]:     Info (332115):     26.939      0.201 RR    IC  ix44140z49293|datac
+# Info: [722]:     Info (332115):     27.224      0.285 RR  CELL  ix44140z49293|combout
+# Info: [722]:     Info (332115):     27.456      0.232 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix60_fadd|datab
+# Info: [722]:     Info (332115):     27.928      0.472 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix60_fadd|cout
+# Info: [722]:     Info (332115):     27.928      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix64_fadd|cin
+# Info: [722]:     Info (332115):     27.994      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix64_fadd|cout
+# Info: [722]:     Info (332115):     27.994      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix68_fadd|cin
+# Info: [722]:     Info (332115):     28.060      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix68_fadd|cout
+# Info: [722]:     Info (332115):     28.060      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix72_fadd|cin
+# Info: [722]:     Info (332115):     28.126      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix72_fadd|cout
+# Info: [722]:     Info (332115):     28.126      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix76_fadd|cin
+# Info: [722]:     Info (332115):     28.192      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix76_fadd|cout
+# Info: [722]:     Info (332115):     28.192      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix80_fadd|cin
+# Info: [722]:     Info (332115):     28.258      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix80_fadd|cout
+# Info: [722]:     Info (332115):     28.258      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix84_fadd|cin
+# Info: [722]:     Info (332115):     28.324      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix84_fadd|cout
+# Info: [722]:     Info (332115):     28.324      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix88_fadd|cin
+# Info: [722]:     Info (332115):     28.390      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix88_fadd|cout
+# Info: [722]:     Info (332115):     28.390      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix92_fadd|cin
+# Info: [722]:     Info (332115):     28.456      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix92_fadd|cout
+# Info: [722]:     Info (332115):     28.456      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix96_fadd|cin
+# Info: [722]:     Info (332115):     28.992      0.536 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix96_fadd|combout
+# Info: [722]:     Info (332115):     29.585      0.593 RR    IC  ix3378z49282|datac
+# Info: [722]:     Info (332115):     29.855      0.270 RF  CELL  ix3378z49282|combout
+# Info: [722]:     Info (332115):     30.512      0.657 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix49_fadd|dataa
+# Info: [722]:     Info (332115):     31.010      0.498 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix49_fadd|cout
+# Info: [722]:     Info (332115):     31.010      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix53_fadd|cin
+# Info: [722]:     Info (332115):     31.076      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix53_fadd|cout
+# Info: [722]:     Info (332115):     31.076      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix57_fadd|cin
+# Info: [722]:     Info (332115):     31.142      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix57_fadd|cout
+# Info: [722]:     Info (332115):     31.142      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix61_fadd|cin
+# Info: [722]:     Info (332115):     31.208      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix61_fadd|cout
+# Info: [722]:     Info (332115):     31.208      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix65_fadd|cin
+# Info: [722]:     Info (332115):     31.274      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix65_fadd|cout
+# Info: [722]:     Info (332115):     31.274      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix69_fadd|cin
+# Info: [722]:     Info (332115):     31.340      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix69_fadd|cout
+# Info: [722]:     Info (332115):     31.340      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix73_fadd|cin
+# Info: [722]:     Info (332115):     31.406      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix73_fadd|cout
+# Info: [722]:     Info (332115):     31.406      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix77_fadd|cin
+# Info: [722]:     Info (332115):     31.472      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix77_fadd|cout
+# Info: [722]:     Info (332115):     31.472      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix81_fadd|cin
+# Info: [722]:     Info (332115):     31.538      0.066 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix81_fadd|cout
+# Info: [722]:     Info (332115):     31.538      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix85_fadd|cin
+# Info: [722]:     Info (332115):     31.604      0.066 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix85_fadd|cout
+# Info: [722]:     Info (332115):     31.604      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix89_fadd|cin
+# Info: [722]:     Info (332115):     32.038      0.434 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix89_fadd|combout
+# Info: [722]:     Info (332115):     32.910      0.872 FF    IC  ix64089z49269|dataa
+# Info: [722]:     Info (332115):     33.314      0.404 FF  CELL  ix64089z49269|combout
+# Info: [722]:     Info (332115):     33.733      0.419 FF    IC  U_0_U_2_reg_reg_right_4_|asdata
+# Info: [722]:     Info (332115):     34.134      0.401 FF  CELL  U_0_U_2_reg_reg_right_4_
+# Info: [722]:     Info (332115): Data Required Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):     20.000     20.000           latch edge time
+# Info: [722]:     Info (332115):     20.264      0.264  R        clock network delay
+# Info: [722]:     Info (332115):     20.669      0.405           clock pessimism removed
+# Info: [722]:     Info (332115):     20.687      0.018     uTsu  U_0_U_2_reg_reg_right_4_
+# Info: [722]:     Info (332115): Data Arrival Time  :    34.134
+# Info: [722]:     Info (332115): Data Required Time :    20.687
+# Info: [722]:     Info (332115): Slack              :   -13.447 (VIOLATED)
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]: Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.403
+# Info: [722]:     Info (332115): -to_clock [get_clocks {fpga_clk}]
+# Info: [722]:     Info (332115): -hold
+# Info: [722]:     Info (332115): -stdout
+# Info: [722]: Info (332115): Path #1: Hold slack is 0.403 
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]:     Info (332115): From Node    : U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115): To Node      : U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115): Launch Clock : fpga_clk
+# Info: [722]:     Info (332115): Latch Clock  : fpga_clk
+# Info: [722]:     Info (332115): Data Arrival Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):      0.000      0.000           launch edge time
+# Info: [722]:     Info (332115):     -0.156     -0.156  R        clock network delay
+# Info: [722]:     Info (332115):      0.076      0.232     uTco  U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115):      0.076      0.000 FF  CELL  U_3_U_1_reg_tx_index_4_|q
+# Info: [722]:     Info (332115):      0.076      0.000 FF    IC  ix30067z49269|datac
+# Info: [722]:     Info (332115):      0.437      0.361 FF  CELL  ix30067z49269|combout
+# Info: [722]:     Info (332115):      0.437      0.000 FF    IC  U_3_U_1_reg_tx_index_4_|d
+# Info: [722]:     Info (332115):      0.513      0.076 FF  CELL  U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115): Data Required Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):      0.000      0.000           latch edge time
+# Info: [722]:     Info (332115):      0.329      0.329  R        clock network delay
+# Info: [722]:     Info (332115):     -0.076     -0.405           clock pessimism removed
+# Info: [722]:     Info (332115):      0.110      0.186      uTh  U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115): Data Arrival Time  :     0.513
+# Info: [722]:     Info (332115): Data Required Time :     0.110
+# Info: [722]:     Info (332115): Slack              :     0.403 
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]: Info: Analyzing Slow 1200mV 0C Model
+# Info: [722]: Info (334003): Started post-fitting delay annotation
+# Info: [722]: Info (334004): Delay annotation completed successfully
+# Info: [722]: Warning (332060): Node: U_6_U_2_reg_vga_hsync_n was determined to be a clock but was found without an associated clock assignment.
+# Info: [722]:     Info (13166): Register reg_q_0_ is being clocked by U_6_U_2_reg_vga_hsync_n
+# Info: [722]: Warning (332056): PLL cross checking found inconsistent PLL clock settings:
+# Info: [722]:     Warning (332056): Node: U_1_altpll_component|auto_generated|pll1|clk[0] was found missing 1 generated clock that corresponds to a base clock with a period of: 20.000
+# Info: [722]: Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+# Info: [722]:     Critical Warning (332169): From fpga_clk (Rise) to fpga_clk (Rise) (setup and hold)
+# Info: [722]:     Critical Warning (332169): From ix40034z49270/combout (Fall) to fpga_clk (Rise) (setup and hold)
+# Info: [722]: Critical Warning (332148): Timing requirements not met
+# Info: [722]:     Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+# Info: [722]: Info (332146): Worst-case setup slack is -10.407
+# Info: [722]:     Info (332119):     Slack       End Point TNS Clock 
+# Info: [722]:     Info (332119): ========= =================== =====================
+# Info: [722]:     Info (332119):   -10.407            -393.259 fpga_clk 
+# Info: [722]: Info (332146): Worst-case hold slack is 0.355
+# Info: [722]:     Info (332119):     Slack       End Point TNS Clock 
+# Info: [722]:     Info (332119): ========= =================== =====================
+# Info: [722]:     Info (332119):     0.355               0.000 fpga_clk 
+# Info: [722]: Info (332140): No Recovery paths to report
+# Info: [722]: Info (332140): No Removal paths to report
+# Info: [722]: Info (332146): Worst-case minimum pulse width slack is 9.523
+# Info: [722]:     Info (332119):     Slack       End Point TNS Clock 
+# Info: [722]:     Info (332119): ========= =================== =====================
+# Info: [722]:     Info (332119):     9.523               0.000 fpga_clk 
+# Info: [722]:     Info (332119):     9.980               0.000 ix40034z49270/combout 
+# Info: [722]:     Info (332119):     9.981               0.000 ix55123z49272/combout 
+# Info: [722]: Info (332114): Report Metastability: Found 2 synchronizer chains.
+# Info: [722]:     Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+# Info: [722]:     Info (332114): Number of Synchronizer Chains Found: 2
+# Info: [722]:     Info (332114): Shortest Synchronizer Chain: 2 Registers
+# Info: [722]:     Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+# Info: [722]:     Info (332114): Worst Case Available Settling Time: 36.238 ns
+# Info: [722]: Info (332115): Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -10.407
+# Info: [722]:     Info (332115): -to_clock [get_clocks {fpga_clk}]
+# Info: [722]:     Info (332115): -setup
+# Info: [722]:     Info (332115): -stdout
+# Info: [722]: Info (332115): Path #1: Setup slack is -10.407 (VIOLATED)
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]:     Info (332115): From Node    : U_10_reg_balance_level_1_
+# Info: [722]:     Info (332115): To Node      : U_0_U_2_reg_reg_right_4_
+# Info: [722]:     Info (332115): Launch Clock : fpga_clk
+# Info: [722]:     Info (332115): Latch Clock  : fpga_clk
+# Info: [722]:     Info (332115): Data Arrival Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):      0.000      0.000           launch edge time
+# Info: [722]:     Info (332115):      0.404      0.404  R        clock network delay
+# Info: [722]:     Info (332115):      0.617      0.213     uTco  U_10_reg_balance_level_1_
+# Info: [722]:     Info (332115):      0.617      0.000 RR  CELL  U_10_reg_balance_level_1_|q
+# Info: [722]:     Info (332115):      1.101      0.484 RR    IC  ix30851z49269|dataa
+# Info: [722]:     Info (332115):      1.429      0.328 RR  CELL  ix30851z49269|combout
+# Info: [722]:     Info (332115):      2.053      0.624 RR    IC  cycloneive_mac_mult_0|dataa[4]
+# Info: [722]:     Info (332115):      4.944      2.891 RR  CELL  cycloneive_mac_mult_0|dataout[17]
+# Info: [722]:     Info (332115):      4.944      0.000 RR    IC  cycloneive_mac_out_1|dataa[1]
+# Info: [722]:     Info (332115):      5.055      0.111 RR  CELL  cycloneive_mac_out_1|dataout[1]
+# Info: [722]:     Info (332115):      5.923      0.868 RR    IC  cycloneive_mac_mult_6|datab[1]
+# Info: [722]:     Info (332115):      9.033      3.110 RR  CELL  cycloneive_mac_mult_6|dataout[35]
+# Info: [722]:     Info (332115):      9.033      0.000 RR    IC  cycloneive_mac_out_7|dataa[4]
+# Info: [722]:     Info (332115):      9.150      0.117 RF  CELL  cycloneive_mac_out_7|dataout[4]
+# Info: [722]:     Info (332115):      9.956      0.806 FF    IC  ix9695z49291|datac
+# Info: [722]:     Info (332115):     10.194      0.238 FR  CELL  ix9695z49291|combout
+# Info: [722]:     Info (332115):     10.864      0.670 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix81_fadd|dataa
+# Info: [722]:     Info (332115):     11.276      0.412 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix81_fadd|cout
+# Info: [722]:     Info (332115):     11.276      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix85_fadd|cin
+# Info: [722]:     Info (332115):     11.334      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix85_fadd|cout
+# Info: [722]:     Info (332115):     11.334      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix89_fadd|cin
+# Info: [722]:     Info (332115):     11.392      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix89_fadd|cout
+# Info: [722]:     Info (332115):     11.392      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix93_fadd|cin
+# Info: [722]:     Info (332115):     11.450      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix93_fadd|cout
+# Info: [722]:     Info (332115):     11.450      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix97_fadd|cin
+# Info: [722]:     Info (332115):     11.508      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix97_fadd|cout
+# Info: [722]:     Info (332115):     11.508      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix101_fadd|cin
+# Info: [722]:     Info (332115):     11.566      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix101_fadd|cout
+# Info: [722]:     Info (332115):     11.566      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix105_fadd|cin
+# Info: [722]:     Info (332115):     11.624      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix105_fadd|cout
+# Info: [722]:     Info (332115):     11.624      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix109_fadd|cin
+# Info: [722]:     Info (332115):     11.682      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix109_fadd|cout
+# Info: [722]:     Info (332115):     11.682      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix113_fadd|cin
+# Info: [722]:     Info (332115):     11.740      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix113_fadd|cout
+# Info: [722]:     Info (332115):     11.740      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix117_fadd|cin
+# Info: [722]:     Info (332115):     11.798      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix117_fadd|cout
+# Info: [722]:     Info (332115):     11.798      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix121_fadd|cin
+# Info: [722]:     Info (332115):     11.856      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix121_fadd|cout
+# Info: [722]:     Info (332115):     11.856      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix125_fadd|cin
+# Info: [722]:     Info (332115):     11.914      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix125_fadd|cout
+# Info: [722]:     Info (332115):     11.914      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix129_fadd|cin
+# Info: [722]:     Info (332115):     11.972      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix129_fadd|cout
+# Info: [722]:     Info (332115):     11.972      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix133_fadd|cin
+# Info: [722]:     Info (332115):     12.030      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix133_fadd|cout
+# Info: [722]:     Info (332115):     12.030      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix137_fadd|cin
+# Info: [722]:     Info (332115):     12.088      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix137_fadd|cout
+# Info: [722]:     Info (332115):     12.088      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix141_fadd|cin
+# Info: [722]:     Info (332115):     12.571      0.483 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix141_fadd|combout
+# Info: [722]:     Info (332115):     13.249      0.678 RR    IC  ix322z49269|datac
+# Info: [722]:     Info (332115):     13.514      0.265 RR  CELL  ix322z49269|combout
+# Info: [722]:     Info (332115):     13.951      0.437 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd|dataa
+# Info: [722]:     Info (332115):     14.363      0.412 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd|cout
+# Info: [722]:     Info (332115):     14.363      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd|cin
+# Info: [722]:     Info (332115):     14.421      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd|cout
+# Info: [722]:     Info (332115):     14.421      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd|cin
+# Info: [722]:     Info (332115):     14.479      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd|cout
+# Info: [722]:     Info (332115):     14.479      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd|cin
+# Info: [722]:     Info (332115):     14.962      0.483 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd|combout
+# Info: [722]:     Info (332115):     15.179      0.217 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix41_fadd|datab
+# Info: [722]:     Info (332115):     15.513      0.334 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix41_fadd|cout
+# Info: [722]:     Info (332115):     15.513      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd|cin
+# Info: [722]:     Info (332115):     15.571      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd|cout
+# Info: [722]:     Info (332115):     15.571      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf|cin
+# Info: [722]:     Info (332115):     16.054      0.483 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf|combout
+# Info: [722]:     Info (332115):     16.273      0.219 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd|dataa
+# Info: [722]:     Info (332115):     16.667      0.394 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd|combout
+# Info: [722]:     Info (332115):     17.033      0.366 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd|datab
+# Info: [722]:     Info (332115):     17.478      0.445 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd|cout
+# Info: [722]:     Info (332115):     17.478      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf|cin
+# Info: [722]:     Info (332115):     17.936      0.458 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf|combout
+# Info: [722]:     Info (332115):     18.335      0.399 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd|datab
+# Info: [722]:     Info (332115):     18.678      0.343 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd|combout
+# Info: [722]:     Info (332115):     19.092      0.414 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd|datab
+# Info: [722]:     Info (332115):     19.510      0.418 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd|cout
+# Info: [722]:     Info (332115):     19.510      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf|cin
+# Info: [722]:     Info (332115):     19.993      0.483 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf|combout
+# Info: [722]:     Info (332115):     20.634      0.641 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd|datab
+# Info: [722]:     Info (332115):     21.033      0.399 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd|combout
+# Info: [722]:     Info (332115):     21.432      0.399 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd|datab
+# Info: [722]:     Info (332115):     21.823      0.391 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd|combout
+# Info: [722]:     Info (332115):     22.671      0.848 RR    IC  ix44140z49306|dataa
+# Info: [722]:     Info (332115):     23.051      0.380 RR  CELL  ix44140z49306|combout
+# Info: [722]:     Info (332115):     23.270      0.219 RR    IC  ix44140z49303|dataa
+# Info: [722]:     Info (332115):     23.637      0.367 RR  CELL  ix44140z49303|combout
+# Info: [722]:     Info (332115):     24.024      0.387 RR    IC  ix44140z49294|dataa
+# Info: [722]:     Info (332115):     24.382      0.358 RR  CELL  ix44140z49294|combout
+# Info: [722]:     Info (332115):     24.566      0.184 RR    IC  ix44140z49293|datac
+# Info: [722]:     Info (332115):     24.829      0.263 RR  CELL  ix44140z49293|combout
+# Info: [722]:     Info (332115):     25.045      0.216 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix60_fadd|datab
+# Info: [722]:     Info (332115):     25.463      0.418 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix60_fadd|cout
+# Info: [722]:     Info (332115):     25.463      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix64_fadd|cin
+# Info: [722]:     Info (332115):     25.521      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix64_fadd|cout
+# Info: [722]:     Info (332115):     25.521      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix68_fadd|cin
+# Info: [722]:     Info (332115):     25.579      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix68_fadd|cout
+# Info: [722]:     Info (332115):     25.579      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix72_fadd|cin
+# Info: [722]:     Info (332115):     25.637      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix72_fadd|cout
+# Info: [722]:     Info (332115):     25.637      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix76_fadd|cin
+# Info: [722]:     Info (332115):     25.695      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix76_fadd|cout
+# Info: [722]:     Info (332115):     25.695      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix80_fadd|cin
+# Info: [722]:     Info (332115):     25.753      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix80_fadd|cout
+# Info: [722]:     Info (332115):     25.753      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix84_fadd|cin
+# Info: [722]:     Info (332115):     25.811      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix84_fadd|cout
+# Info: [722]:     Info (332115):     25.811      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix88_fadd|cin
+# Info: [722]:     Info (332115):     25.869      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix88_fadd|cout
+# Info: [722]:     Info (332115):     25.869      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix92_fadd|cin
+# Info: [722]:     Info (332115):     25.927      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix92_fadd|cout
+# Info: [722]:     Info (332115):     25.927      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix96_fadd|cin
+# Info: [722]:     Info (332115):     26.410      0.483 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix96_fadd|combout
+# Info: [722]:     Info (332115):     26.971      0.561 RR    IC  ix3378z49282|datac
+# Info: [722]:     Info (332115):     27.236      0.265 RR  CELL  ix3378z49282|combout
+# Info: [722]:     Info (332115):     27.880      0.644 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix49_fadd|dataa
+# Info: [722]:     Info (332115):     28.208      0.328 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix49_fadd|cout
+# Info: [722]:     Info (332115):     28.208      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix53_fadd|cin
+# Info: [722]:     Info (332115):     28.266      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix53_fadd|cout
+# Info: [722]:     Info (332115):     28.266      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix57_fadd|cin
+# Info: [722]:     Info (332115):     28.324      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix57_fadd|cout
+# Info: [722]:     Info (332115):     28.324      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix61_fadd|cin
+# Info: [722]:     Info (332115):     28.382      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix61_fadd|cout
+# Info: [722]:     Info (332115):     28.382      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix65_fadd|cin
+# Info: [722]:     Info (332115):     28.440      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix65_fadd|cout
+# Info: [722]:     Info (332115):     28.440      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix69_fadd|cin
+# Info: [722]:     Info (332115):     28.498      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix69_fadd|cout
+# Info: [722]:     Info (332115):     28.498      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix73_fadd|cin
+# Info: [722]:     Info (332115):     28.556      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix73_fadd|cout
+# Info: [722]:     Info (332115):     28.556      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix77_fadd|cin
+# Info: [722]:     Info (332115):     28.614      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix77_fadd|cout
+# Info: [722]:     Info (332115):     28.614      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix81_fadd|cin
+# Info: [722]:     Info (332115):     28.672      0.058 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix81_fadd|cout
+# Info: [722]:     Info (332115):     28.672      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix85_fadd|cin
+# Info: [722]:     Info (332115):     28.730      0.058 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix85_fadd|cout
+# Info: [722]:     Info (332115):     28.730      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix89_fadd|cin
+# Info: [722]:     Info (332115):     29.213      0.483 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix89_fadd|combout
+# Info: [722]:     Info (332115):     29.991      0.778 RR    IC  ix64089z49269|dataa
+# Info: [722]:     Info (332115):     30.371      0.380 RR  CELL  ix64089z49269|combout
+# Info: [722]:     Info (332115):     30.763      0.392 RR    IC  U_0_U_2_reg_reg_right_4_|asdata
+# Info: [722]:     Info (332115):     31.133      0.370 RR  CELL  U_0_U_2_reg_reg_right_4_
+# Info: [722]:     Info (332115): Data Required Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):     20.000     20.000           latch edge time
+# Info: [722]:     Info (332115):     20.349      0.349  R        clock network delay
+# Info: [722]:     Info (332115):     20.707      0.358           clock pessimism removed
+# Info: [722]:     Info (332115):     20.726      0.019     uTsu  U_0_U_2_reg_reg_right_4_
+# Info: [722]:     Info (332115): Data Arrival Time  :    31.133
+# Info: [722]:     Info (332115): Data Required Time :    20.726
+# Info: [722]:     Info (332115): Slack              :   -10.407 (VIOLATED)
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]: Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.355
+# Info: [722]:     Info (332115): -to_clock [get_clocks {fpga_clk}]
+# Info: [722]:     Info (332115): -hold
+# Info: [722]:     Info (332115): -stdout
+# Info: [722]: Info (332115): Path #1: Hold slack is 0.355 
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]:     Info (332115): From Node    : U_3_U_1_reg_i2c_clk_bool
+# Info: [722]:     Info (332115): To Node      : U_3_U_1_reg_i2c_clk_bool
+# Info: [722]:     Info (332115): Launch Clock : fpga_clk
+# Info: [722]:     Info (332115): Latch Clock  : fpga_clk
+# Info: [722]:     Info (332115): Data Arrival Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):      0.000      0.000           launch edge time
+# Info: [722]:     Info (332115):     -0.034     -0.034  R        clock network delay
+# Info: [722]:     Info (332115):      0.179      0.213     uTco  U_3_U_1_reg_i2c_clk_bool
+# Info: [722]:     Info (332115):      0.179      0.000 FF  CELL  U_3_U_1_reg_i2c_clk_bool|q
+# Info: [722]:     Info (332115):      0.179      0.000 FF    IC  ix55745z49269|datac
+# Info: [722]:     Info (332115):      0.498      0.319 FF  CELL  ix55745z49269|combout
+# Info: [722]:     Info (332115):      0.498      0.000 FF    IC  U_3_U_1_reg_i2c_clk_bool|d
+# Info: [722]:     Info (332115):      0.563      0.065 FF  CELL  U_3_U_1_reg_i2c_clk_bool
+# Info: [722]:     Info (332115): Data Required Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):      0.000      0.000           latch edge time
+# Info: [722]:     Info (332115):      0.395      0.395  R        clock network delay
+# Info: [722]:     Info (332115):      0.037     -0.358           clock pessimism removed
+# Info: [722]:     Info (332115):      0.208      0.171      uTh  U_3_U_1_reg_i2c_clk_bool
+# Info: [722]:     Info (332115): Data Arrival Time  :     0.563
+# Info: [722]:     Info (332115): Data Required Time :     0.208
+# Info: [722]:     Info (332115): Slack              :     0.355 
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]: Info: Analyzing Fast 1200mV 0C Model
+# Info: [722]: Warning (332060): Node: U_6_U_2_reg_vga_hsync_n was determined to be a clock but was found without an associated clock assignment.
+# Info: [722]:     Info (13166): Register reg_q_0_ is being clocked by U_6_U_2_reg_vga_hsync_n
+# Info: [722]: Warning (332056): PLL cross checking found inconsistent PLL clock settings:
+# Info: [722]:     Warning (332056): Node: U_1_altpll_component|auto_generated|pll1|clk[0] was found missing 1 generated clock that corresponds to a base clock with a period of: 20.000
+# Info: [722]: Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+# Info: [722]:     Critical Warning (332169): From fpga_clk (Rise) to fpga_clk (Rise) (setup and hold)
+# Info: [722]:     Critical Warning (332169): From ix40034z49270/combout (Fall) to fpga_clk (Rise) (setup and hold)
+# Info: [722]: Info (332146): Worst-case setup slack is 3.665
+# Info: [722]:     Info (332119):     Slack       End Point TNS Clock 
+# Info: [722]:     Info (332119): ========= =================== =====================
+# Info: [722]:     Info (332119):     3.665               0.000 fpga_clk 
+# Info: [722]: Info (332146): Worst-case hold slack is 0.182
+# Info: [722]:     Info (332119):     Slack       End Point TNS Clock 
+# Info: [722]:     Info (332119): ========= =================== =====================
+# Info: [722]:     Info (332119):     0.182               0.000 fpga_clk 
+# Info: [722]: Info (332140): No Recovery paths to report
+# Info: [722]: Info (332140): No Removal paths to report
+# Info: [722]: Info (332146): Worst-case minimum pulse width slack is 9.365
+# Info: [722]:     Info (332119):     Slack       End Point TNS Clock 
+# Info: [722]:     Info (332119): ========= =================== =====================
+# Info: [722]:     Info (332119):     9.365               0.000 fpga_clk 
+# Info: [722]:     Info (332119):     9.982               0.000 ix40034z49270/combout 
+# Info: [722]:     Info (332119):     9.982               0.000 ix55123z49272/combout 
+# Info: [722]: Info (332114): Report Metastability: Found 2 synchronizer chains.
+# Info: [722]:     Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+# Info: [722]:     Info (332114): Number of Synchronizer Chains Found: 2
+# Info: [722]:     Info (332114): Shortest Synchronizer Chain: 2 Registers
+# Info: [722]:     Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+# Info: [722]:     Info (332114): Worst Case Available Settling Time: 38.044 ns
+# Info: [722]: Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 3.665
+# Info: [722]:     Info (332115): -to_clock [get_clocks {fpga_clk}]
+# Info: [722]:     Info (332115): -setup
+# Info: [722]:     Info (332115): -stdout
+# Info: [722]: Info (332115): Path #1: Setup slack is 3.665 
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]:     Info (332115): From Node    : U_10_reg_balance_level_1_
+# Info: [722]:     Info (332115): To Node      : U_0_U_2_reg_reg_right_4_
+# Info: [722]:     Info (332115): Launch Clock : fpga_clk
+# Info: [722]:     Info (332115): Latch Clock  : fpga_clk
+# Info: [722]:     Info (332115): Data Arrival Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):      0.000      0.000           launch edge time
+# Info: [722]:     Info (332115):      0.118      0.118  R        clock network delay
+# Info: [722]:     Info (332115):      0.223      0.105     uTco  U_10_reg_balance_level_1_
+# Info: [722]:     Info (332115):      0.223      0.000 FF  CELL  U_10_reg_balance_level_1_|q
+# Info: [722]:     Info (332115):      0.519      0.296 FF    IC  ix30851z49269|dataa
+# Info: [722]:     Info (332115):      0.676      0.157 FF  CELL  ix30851z49269|combout
+# Info: [722]:     Info (332115):      1.011      0.335 FF    IC  cycloneive_mac_mult_0|dataa[4]
+# Info: [722]:     Info (332115):      2.560      1.549 FR  CELL  cycloneive_mac_mult_0|dataout[17]
+# Info: [722]:     Info (332115):      2.560      0.000 RR    IC  cycloneive_mac_out_1|dataa[1]
+# Info: [722]:     Info (332115):      2.624      0.064 RF  CELL  cycloneive_mac_out_1|dataout[1]
+# Info: [722]:     Info (332115):      3.116      0.492 FF    IC  cycloneive_mac_mult_6|datab[1]
+# Info: [722]:     Info (332115):      4.792      1.676 FR  CELL  cycloneive_mac_mult_6|dataout[35]
+# Info: [722]:     Info (332115):      4.792      0.000 RR    IC  cycloneive_mac_out_7|dataa[4]
+# Info: [722]:     Info (332115):      4.856      0.064 RF  CELL  cycloneive_mac_out_7|dataout[4]
+# Info: [722]:     Info (332115):      5.352      0.496 FF    IC  ix9695z49291|datac
+# Info: [722]:     Info (332115):      5.472      0.120 FR  CELL  ix9695z49291|combout
+# Info: [722]:     Info (332115):      5.784      0.312 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix81_fadd|dataa
+# Info: [722]:     Info (332115):      6.010      0.226 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix81_fadd|cout
+# Info: [722]:     Info (332115):      6.010      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix85_fadd|cin
+# Info: [722]:     Info (332115):      6.044      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix85_fadd|cout
+# Info: [722]:     Info (332115):      6.044      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix89_fadd|cin
+# Info: [722]:     Info (332115):      6.078      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix89_fadd|cout
+# Info: [722]:     Info (332115):      6.078      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix93_fadd|cin
+# Info: [722]:     Info (332115):      6.112      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix93_fadd|cout
+# Info: [722]:     Info (332115):      6.112      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix97_fadd|cin
+# Info: [722]:     Info (332115):      6.146      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix97_fadd|cout
+# Info: [722]:     Info (332115):      6.146      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix101_fadd|cin
+# Info: [722]:     Info (332115):      6.180      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix101_fadd|cout
+# Info: [722]:     Info (332115):      6.180      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix105_fadd|cin
+# Info: [722]:     Info (332115):      6.214      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix105_fadd|cout
+# Info: [722]:     Info (332115):      6.214      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix109_fadd|cin
+# Info: [722]:     Info (332115):      6.248      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix109_fadd|cout
+# Info: [722]:     Info (332115):      6.248      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix113_fadd|cin
+# Info: [722]:     Info (332115):      6.282      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix113_fadd|cout
+# Info: [722]:     Info (332115):      6.282      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix117_fadd|cin
+# Info: [722]:     Info (332115):      6.316      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix117_fadd|cout
+# Info: [722]:     Info (332115):      6.316      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix121_fadd|cin
+# Info: [722]:     Info (332115):      6.350      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix121_fadd|cout
+# Info: [722]:     Info (332115):      6.350      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix125_fadd|cin
+# Info: [722]:     Info (332115):      6.384      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix125_fadd|cout
+# Info: [722]:     Info (332115):      6.384      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix129_fadd|cin
+# Info: [722]:     Info (332115):      6.418      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix129_fadd|cout
+# Info: [722]:     Info (332115):      6.418      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix133_fadd|cin
+# Info: [722]:     Info (332115):      6.452      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix133_fadd|cout
+# Info: [722]:     Info (332115):      6.452      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix137_fadd|cin
+# Info: [722]:     Info (332115):      6.486      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix137_fadd|cout
+# Info: [722]:     Info (332115):      6.486      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix141_fadd|cin
+# Info: [722]:     Info (332115):      6.720      0.234 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1|ix141_fadd|combout
+# Info: [722]:     Info (332115):      7.106      0.386 FF    IC  ix322z49269|datac
+# Info: [722]:     Info (332115):      7.239      0.133 FF  CELL  ix322z49269|combout
+# Info: [722]:     Info (332115):      7.482      0.243 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd|dataa
+# Info: [722]:     Info (332115):      7.653      0.171 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd|cout
+# Info: [722]:     Info (332115):      7.653      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd|cin
+# Info: [722]:     Info (332115):      7.687      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd|cout
+# Info: [722]:     Info (332115):      7.687      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd|cin
+# Info: [722]:     Info (332115):      7.721      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd|cout
+# Info: [722]:     Info (332115):      7.721      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd|cin
+# Info: [722]:     Info (332115):      7.755      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd|cout
+# Info: [722]:     Info (332115):      7.755      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix34_fadd|cin
+# Info: [722]:     Info (332115):      7.997      0.242 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix34_fadd|combout
+# Info: [722]:     Info (332115):      8.099      0.102 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd|datab
+# Info: [722]:     Info (332115):      8.326      0.227 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd|cout
+# Info: [722]:     Info (332115):      8.326      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf|cin
+# Info: [722]:     Info (332115):      8.568      0.242 RR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf|combout
+# Info: [722]:     Info (332115):      8.671      0.103 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd|dataa
+# Info: [722]:     Info (332115):      8.878      0.207 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd|combout
+# Info: [722]:     Info (332115):      9.085      0.207 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd|datab
+# Info: [722]:     Info (332115):      9.342      0.257 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd|cout
+# Info: [722]:     Info (332115):      9.342      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf|cin
+# Info: [722]:     Info (332115):      9.576      0.234 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf|combout
+# Info: [722]:     Info (332115):      9.803      0.227 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd|datab
+# Info: [722]:     Info (332115):     10.010      0.207 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd|combout
+# Info: [722]:     Info (332115):     10.230      0.220 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd|datab
+# Info: [722]:     Info (332115):     10.405      0.175 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd|cout
+# Info: [722]:     Info (332115):     10.405      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf|cin
+# Info: [722]:     Info (332115):     10.609      0.204 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf|combout
+# Info: [722]:     Info (332115):     10.956      0.347 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd|datab
+# Info: [722]:     Info (332115):     11.175      0.219 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd|combout
+# Info: [722]:     Info (332115):     11.363      0.188 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd|datab
+# Info: [722]:     Info (332115):     11.572      0.209 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd|combout
+# Info: [722]:     Info (332115):     12.087      0.515 FF    IC  ix44140z49306|dataa
+# Info: [722]:     Info (332115):     12.280      0.193 FF  CELL  ix44140z49306|combout
+# Info: [722]:     Info (332115):     12.414      0.134 FF    IC  ix44140z49303|dataa
+# Info: [722]:     Info (332115):     12.593      0.179 FF  CELL  ix44140z49303|combout
+# Info: [722]:     Info (332115):     12.805      0.212 FF    IC  ix44140z49294|dataa
+# Info: [722]:     Info (332115):     13.009      0.204 FF  CELL  ix44140z49294|combout
+# Info: [722]:     Info (332115):     13.118      0.109 FF    IC  ix44140z49293|datac
+# Info: [722]:     Info (332115):     13.251      0.133 FF  CELL  ix44140z49293|combout
+# Info: [722]:     Info (332115):     13.381      0.130 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix60_fadd|datab
+# Info: [722]:     Info (332115):     13.556      0.175 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix60_fadd|cout
+# Info: [722]:     Info (332115):     13.556      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix64_fadd|cin
+# Info: [722]:     Info (332115):     13.590      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix64_fadd|cout
+# Info: [722]:     Info (332115):     13.590      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix68_fadd|cin
+# Info: [722]:     Info (332115):     13.624      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix68_fadd|cout
+# Info: [722]:     Info (332115):     13.624      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix72_fadd|cin
+# Info: [722]:     Info (332115):     13.658      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix72_fadd|cout
+# Info: [722]:     Info (332115):     13.658      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix76_fadd|cin
+# Info: [722]:     Info (332115):     13.692      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix76_fadd|cout
+# Info: [722]:     Info (332115):     13.692      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix80_fadd|cin
+# Info: [722]:     Info (332115):     13.726      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix80_fadd|cout
+# Info: [722]:     Info (332115):     13.726      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix84_fadd|cin
+# Info: [722]:     Info (332115):     13.760      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix84_fadd|cout
+# Info: [722]:     Info (332115):     13.760      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix88_fadd|cin
+# Info: [722]:     Info (332115):     13.794      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix88_fadd|cout
+# Info: [722]:     Info (332115):     13.794      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix92_fadd|cin
+# Info: [722]:     Info (332115):     13.828      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix92_fadd|cout
+# Info: [722]:     Info (332115):     13.828      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix96_fadd|cin
+# Info: [722]:     Info (332115):     14.032      0.204 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2|ix96_fadd|combout
+# Info: [722]:     Info (332115):     14.329      0.297 FF    IC  ix3378z49282|datac
+# Info: [722]:     Info (332115):     14.462      0.133 FF  CELL  ix3378z49282|combout
+# Info: [722]:     Info (332115):     14.803      0.341 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix49_fadd|dataa
+# Info: [722]:     Info (332115):     15.053      0.250 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix49_fadd|cout
+# Info: [722]:     Info (332115):     15.053      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix53_fadd|cin
+# Info: [722]:     Info (332115):     15.087      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix53_fadd|cout
+# Info: [722]:     Info (332115):     15.087      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix57_fadd|cin
+# Info: [722]:     Info (332115):     15.121      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix57_fadd|cout
+# Info: [722]:     Info (332115):     15.121      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix61_fadd|cin
+# Info: [722]:     Info (332115):     15.155      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix61_fadd|cout
+# Info: [722]:     Info (332115):     15.155      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix65_fadd|cin
+# Info: [722]:     Info (332115):     15.189      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix65_fadd|cout
+# Info: [722]:     Info (332115):     15.189      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix69_fadd|cin
+# Info: [722]:     Info (332115):     15.223      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix69_fadd|cout
+# Info: [722]:     Info (332115):     15.223      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix73_fadd|cin
+# Info: [722]:     Info (332115):     15.257      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix73_fadd|cout
+# Info: [722]:     Info (332115):     15.257      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix77_fadd|cin
+# Info: [722]:     Info (332115):     15.291      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix77_fadd|cout
+# Info: [722]:     Info (332115):     15.291      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix81_fadd|cin
+# Info: [722]:     Info (332115):     15.325      0.034 FR  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix81_fadd|cout
+# Info: [722]:     Info (332115):     15.325      0.000 RR    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix85_fadd|cin
+# Info: [722]:     Info (332115):     15.359      0.034 RF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix85_fadd|cout
+# Info: [722]:     Info (332115):     15.359      0.000 FF    IC  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix89_fadd|cin
+# Info: [722]:     Info (332115):     15.563      0.204 FF  CELL  U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0|ix89_fadd|combout
+# Info: [722]:     Info (332115):     16.029      0.466 FF    IC  ix64089z49269|dataa
+# Info: [722]:     Info (332115):     16.222      0.193 FF  CELL  ix64089z49269|combout
+# Info: [722]:     Info (332115):     16.434      0.212 FF    IC  U_0_U_2_reg_reg_right_4_|asdata
+# Info: [722]:     Info (332115):     16.609      0.175 FF  CELL  U_0_U_2_reg_reg_right_4_
+# Info: [722]:     Info (332115): Data Required Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):     20.000     20.000           latch edge time
+# Info: [722]:     Info (332115):     20.051      0.051  R        clock network delay
+# Info: [722]:     Info (332115):     20.267      0.216           clock pessimism removed
+# Info: [722]:     Info (332115):     20.274      0.007     uTsu  U_0_U_2_reg_reg_right_4_
+# Info: [722]:     Info (332115): Data Arrival Time  :    16.609
+# Info: [722]:     Info (332115): Data Required Time :    20.274
+# Info: [722]:     Info (332115): Slack              :     3.665 
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]: Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.182
+# Info: [722]:     Info (332115): -to_clock [get_clocks {fpga_clk}]
+# Info: [722]:     Info (332115): -hold
+# Info: [722]:     Info (332115): -stdout
+# Info: [722]: Info (332115): Path #1: Hold slack is 0.182 
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]:     Info (332115): From Node    : U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115): To Node      : U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115): Launch Clock : fpga_clk
+# Info: [722]:     Info (332115): Latch Clock  : fpga_clk
+# Info: [722]:     Info (332115): Data Arrival Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):      0.000      0.000           launch edge time
+# Info: [722]:     Info (332115):     -0.148     -0.148  R        clock network delay
+# Info: [722]:     Info (332115):     -0.043      0.105     uTco  U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115):     -0.043      0.000 RR  CELL  U_3_U_1_reg_tx_index_4_|q
+# Info: [722]:     Info (332115):     -0.043      0.000 RR    IC  ix30067z49269|datac
+# Info: [722]:     Info (332115):      0.128      0.171 RR  CELL  ix30067z49269|combout
+# Info: [722]:     Info (332115):      0.128      0.000 RR    IC  U_3_U_1_reg_tx_index_4_|d
+# Info: [722]:     Info (332115):      0.159      0.031 RR  CELL  U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115): Data Required Path:
+# Info: [722]:     Info (332115): Total (ns)  Incr (ns)     Type  Element
+# Info: [722]:     Info (332115): ==========  ========= ==  ====  ===================================
+# Info: [722]:     Info (332115):      0.000      0.000           latch edge time
+# Info: [722]:     Info (332115):      0.109      0.109  R        clock network delay
+# Info: [722]:     Info (332115):     -0.107     -0.216           clock pessimism removed
+# Info: [722]:     Info (332115):     -0.023      0.084      uTh  U_3_U_1_reg_tx_index_4_
+# Info: [722]:     Info (332115): Data Arrival Time  :     0.159
+# Info: [722]:     Info (332115): Data Required Time :    -0.023
+# Info: [722]:     Info (332115): Slack              :     0.182 
+# Info: [722]:     Info (332115): ===================================================================
+# Info: [722]: Info (332102): Design is not fully constrained for setup requirements
+# Info: [722]: Info (332102): Design is not fully constrained for hold requirements
+# Info: [722]: Info: Quartus Prime Timing Analyzer was successful. 0 errors, 24 warnings
+# Info: [722]:     Info: Peak virtual memory: 701 megabytes
+# Info: [722]:     Info: Processing ended: Tue Dec  1 16:48:07 2026
+# Info: [722]:     Info: Elapsed time: 00:00:01
+# Info: [722]:     Info: Total CPU time (on all processors): 00:00:01
+# Info: [722]: Info: *******************************************************************
+# Info: [722]: Info: Running Quartus Prime Assembler
+# Info: [722]:     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+# Info: [722]:     Info: Processing started: Tue Dec  1 16:48:08 2026
+# Info: [722]: Info: Command: quartus_asm --read_settings_files=on --write_settings_files=off top_view -c top_view
+# Info: [722]: Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+# Info: [722]: Info (115031): Writing out detailed assembly data for power analysis
+# Info: [722]: Info (115030): Assembler is generating device programming files
+# Info: [722]: Info: Quartus Prime Assembler was successful. 0 errors, 1 warning
+# Info: [722]:     Info: Peak virtual memory: 409 megabytes
+# Info: [722]:     Info: Processing ended: Tue Dec  1 16:48:10 2026
+# Info: [722]:     Info: Elapsed time: 00:00:02
+# Info: [722]:     Info: Total CPU time (on all processors): 00:00:01
+# Info: [722]: Info: *******************************************************************
+# Info: [722]: Info: Running Quartus Prime EDA Netlist Writer
+# Info: [722]:     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+# Info: [722]:     Info: Processing started: Tue Dec  1 16:48:10 2026
+# Info: [722]: Info: Command: quartus_eda --read_settings_files=on --write_settings_files=off top_view -c top_view
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (204019): Generated file top_view.vho in folder "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/simulation/questa/" for EDA simulation tool
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info: Quartus Prime EDA Netlist Writer was successful. 0 errors, 1 warning
+# Info: [722]:     Info: Peak virtual memory: 660 megabytes
+# Info: [722]:     Info: Processing ended: Tue Dec  1 16:48:11 2026
+# Info: [722]:     Info: Elapsed time: 00:00:01
+# Info: [722]:     Info: Total CPU time (on all processors): 00:00:00
+# Info: [722]: Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
+# Info: [722]: Info (23030): Evaluation of Tcl script /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/top_view.tcl was successful
+# Info: [722]: Info: Quartus Prime Shell was successful. 0 errors, 40 warnings
+# Info: [722]:     Info: Peak virtual memory: 527 megabytes
+# Info: [722]:     Info: Processing ended: Tue Dec  1 16:48:11 2026
+# Info: [722]:     Info: Elapsed time: 00:00:22
+# Info: [722]:     Info: Total CPU time (on all processors): 00:00:38
+# Info: HDL Designer Synthesis run finished
+source /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/hds/precision.tcl
+                                                                                                                                                                                                                                       TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/hds/precision.tcl
+# COMMAND: exit -force
+# Warning: [9526]: Discarded unsaved work in implementation top_view_struct.
+# Error: Unable to close file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct/precision.log. reason: Stale file handle.
+# Info: [9530]: Closed project: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/top_view_struct/top_view_struct.psp.
+close_project -discard
+exit -force

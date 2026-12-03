@@ -1,0 +1,71 @@
+|VGA
+average_volume_left[0] => average_volume_left_ibuf_0_.DATA
+average_volume_left[1] => average_volume_left_ibuf_1_.DATA
+average_volume_left[2] => average_volume_left_ibuf_2_.DATA
+average_volume_left[3] => average_volume_left_ibuf_3_.DATA
+average_volume_left[4] => average_volume_left_ibuf_4_.DATA
+average_volume_left[5] => average_volume_left_ibuf_5_.DATA
+average_volume_left[6] => average_volume_left_ibuf_6_.DATA
+average_volume_left[7] => average_volume_left_ibuf_7_.DATA
+average_volume_left[8] => average_volume_left_ibuf_8_.DATA
+average_volume_left[9] => average_volume_left_ibuf_9_.DATA
+average_volume_right[0] => average_volume_right_ibuf_0_.DATA
+average_volume_right[1] => average_volume_right_ibuf_1_.DATA
+average_volume_right[2] => average_volume_right_ibuf_2_.DATA
+average_volume_right[3] => average_volume_right_ibuf_3_.DATA
+average_volume_right[4] => average_volume_right_ibuf_4_.DATA
+average_volume_right[5] => average_volume_right_ibuf_5_.DATA
+average_volume_right[6] => average_volume_right_ibuf_6_.DATA
+average_volume_right[7] => average_volume_right_ibuf_7_.DATA
+average_volume_right[8] => average_volume_right_ibuf_8_.DATA
+average_volume_right[9] => average_volume_right_ibuf_9_.DATA
+clk65M => clk65M_ibuf.DATA
+reset_n => reset_n_ibuf.DATA
+vga_b[0] <= vga_b_obuf_0_.OUT
+vga_b[1] <= vga_b_obuf_1_.OUT
+vga_b[2] <= vga_b_obuf_2_.OUT
+vga_b[3] <= vga_b_obuf_3_.OUT
+vga_b[4] <= vga_b_obuf_4_.OUT
+vga_b[5] <= vga_b_obuf_5_.OUT
+vga_b[6] <= vga_b_obuf_6_.OUT
+vga_b[7] <= vga_b_obuf_7_.OUT
+vga_blank_n <= vga_blank_n_obuf.OUT
+vga_clk <= vga_clk_obuf.OUT
+vga_g[0] <= vga_g_obuf_0_.OUT
+vga_g[1] <= vga_g_obuf_1_.OUT
+vga_g[2] <= vga_g_obuf_2_.OUT
+vga_g[3] <= vga_g_obuf_3_.OUT
+vga_g[4] <= vga_g_obuf_4_.OUT
+vga_g[5] <= vga_g_obuf_5_.OUT
+vga_g[6] <= vga_g_obuf_6_.OUT
+vga_g[7] <= vga_g_obuf_7_.OUT
+vga_hsync_n <= vga_hsync_n_obuf.OUT
+vga_r[0] <= vga_r_obuf_0_.OUT
+vga_r[1] <= vga_r_obuf_1_.OUT
+vga_r[2] <= vga_r_obuf_2_.OUT
+vga_r[3] <= vga_r_obuf_3_.OUT
+vga_r[4] <= vga_r_obuf_4_.OUT
+vga_r[5] <= vga_r_obuf_5_.OUT
+vga_r[6] <= vga_r_obuf_6_.OUT
+vga_r[7] <= vga_r_obuf_7_.OUT
+vga_sync <= vga_sync_obuf.OUT
+vga_vsync_n <= vga_vsync_n_obuf.OUT
+
+
+|VGA|inc_6_0:U_5_rtlc2_1678_inc_23
+cin => ~NO_FANOUT~
+a[0] => ix24_fadd.DATAA
+a[1] => ix28_fadd.DATAA
+a[2] => ix32_fadd.DATAA
+a[3] => ix36_fadd.DATAA
+a[4] => ix40_fadd.DATAA
+a[5] => ix42_fadd.DATAA
+d[0] <= ix24_fadd.COMBOUT
+d[1] <= ix28_fadd.COMBOUT
+d[2] <= ix32_fadd.COMBOUT
+d[3] <= ix36_fadd.COMBOUT
+d[4] <= ix40_fadd.COMBOUT
+d[5] <= ix42_fadd.COMBOUT
+cout <= <GND>
+
+

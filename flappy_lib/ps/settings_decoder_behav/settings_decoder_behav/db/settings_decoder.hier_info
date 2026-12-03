@@ -1,0 +1,36 @@
+|settings_decoder
+scancode[0] => scancode_ibuf_0_.DATA
+scancode[1] => scancode_ibuf_1_.DATA
+scancode[2] => scancode_ibuf_2_.DATA
+scancode[3] => scancode_ibuf_3_.DATA
+scancode[4] => scancode_ibuf_4_.DATA
+scancode[5] => scancode_ibuf_5_.DATA
+scancode[6] => scancode_ibuf_6_.DATA
+scancode[7] => scancode_ibuf_7_.DATA
+scancode_enable => scancode_enable_ibuf.DATA
+filter_enable_setting <= filter_enable_setting_obuf.OUT
+frequency_setting[0] <= frequency_setting_obuf_0_.OUT
+frequency_setting[1] <= frequency_setting_obuf_1_.OUT
+frequency_setting[2] <= frequency_setting_obuf_2_.OUT
+frequency_setting[3] <= frequency_setting_obuf_3_.OUT
+frequency_setting[4] <= frequency_setting_obuf_4_.OUT
+frequency_setting[5] <= frequency_setting_obuf_5_.OUT
+frequency_setting[6] <= frequency_setting_obuf_6_.OUT
+frequency_setting[7] <= frequency_setting_obuf_7_.OUT
+frequency_setting[8] <= frequency_setting_obuf_8_.OUT
+frequency_setting[9] <= frequency_setting_obuf_9_.OUT
+frequency_setting[10] <= frequency_setting_obuf_10_.OUT
+frequency_setting[11] <= frequency_setting_obuf_11_.OUT
+frequency_setting[12] <= frequency_setting_obuf_12_.OUT
+frequency_setting[13] <= frequency_setting_obuf_13_.OUT
+frequency_setting[14] <= frequency_setting_obuf_14_.OUT
+frequency_setting[15] <= frequency_setting_obuf_15_.OUT
+peak_average_enable_setting <= peak_average_enable_setting_obuf.OUT
+volume_setting[0] <= volume_setting_obuf_0_.OUT
+volume_setting[1] <= volume_setting_obuf_1_.OUT
+volume_setting[2] <= volume_setting_obuf_2_.OUT
+volume_setting[3] <= volume_setting_obuf_3_.OUT
+fpga_clk => fpga_clk_ibuf.DATA
+reset => reset_ibuf.DATA
+
+

@@ -1,0 +1,35 @@
+#
+#
+# Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+# 
+# Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+#            Portions copyright 1991-2008 Compuware Corporation
+#                      UNPUBLISHED, LICENSED SOFTWARE.
+#           CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+#         PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+# 
+# Running on Linux sorho210@muxen1-115.ad.liu.se #1 SMP Sun Nov 29 19:55:47 EST 2026 4.18.0-553.191.1.el8_10.x86_64 x86_64
+# 
+#                                  NOTICE
+#
+# This source code belongs to Mentor Graphics Corporation.  It is considered
+# trade secret and is not to be divulged or used by parties who have not
+# received written authorization from the owner.
+#
+#
+# Date : Tue Dec  1 14:07:50 2026
+# Designer : sorho210
+#
+#<IMPLFILE format='0'>
+error "Error: This file can only be used with Precision version 2003c or later." "load_project failed" E_NEW_PROJECT
+#</IMPLFILE>
+#<OBJ name='impl' version='0'>
+#  <PROP key='productmode' type='ESVT_STRING' value='RTL' />
+#  <OBJ name='results' version='0' />
+#  <OBJ name='rules' version='0'>
+#    <PROP key='push' type='ESVT_BOOL' value='false' />
+#    <PROP key='pushinput' type='ESVT_BOOL' value='false' />
+#    <PROP key='pushstate' type='ESVT_BOOL' value='false' />
+#    <PROP key='pushsettings' type='ESVT_BOOL' value='false' />
+#  </OBJ>
+#</OBJ>

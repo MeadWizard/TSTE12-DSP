@@ -1,0 +1,2 @@
+DEFAULT_FILE atom @i2@s_test/struct.bd
+DEFAULT_ARCHITECTURE atom struct

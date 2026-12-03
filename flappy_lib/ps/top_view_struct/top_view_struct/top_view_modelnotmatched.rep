@@ -1,0 +1,3 @@
+Delay model for flappy_lib altpll_RTLC_LONGENTBBox0 not specified.
+No timing arcs found for model 'altpll_RTLC_LONGENTBBox0' in technology 'flappy_lib'.
+    Creating black box model.

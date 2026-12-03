@@ -1,0 +1,17 @@
+[Precision]
+flappy_lib = $HDS_PROJECT_DIR/flappy_lib/ps
+[QuartusSimDir]
+flappy_lib = $HDS_PROJECT_DIR/QuartusIPSimLibs
+[QuestaSim]
+flappy_lib = $HDS_PROJECT_DIR/flappy_lib/questasim
+[hdl]
+flappy_lib = $HDS_PROJECT_DIR/flappy_lib/hdl
+[hds]
+flappy_lib = $HDS_PROJECT_DIR/flappy_lib/hds
+[hds_settings]
+default_library = flappy_lib
+version = 3
+[library_type]
+flappy_lib = regular
+[shared]
+others = $HDS_TEAM_HOME/shared.hdp

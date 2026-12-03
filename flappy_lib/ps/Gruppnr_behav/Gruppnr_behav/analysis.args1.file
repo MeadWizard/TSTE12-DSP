@@ -1,0 +1,10 @@
+8:-out_dir
+89:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/Gruppnr_behav/Gruppnr_behav//rtlc.out
+10:-pipe_flow
+4:-vhf
+100:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/Gruppnr_behav/Gruppnr_behav//hdlAnalyze_vhdlfile
+25:-comment_transoff_regions
+13:-lib_map_file
+89:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/Gruppnr_behav/Gruppnr_behav//.jaguarc
+126:+incdir+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/Gruppnr_behav
+17:+define+synthesis

@@ -1,0 +1,10 @@
+8:-out_dir
+103:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav/pixel_resolver_behav//rtlc.out
+10:-pipe_flow
+4:-vhf
+114:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav/pixel_resolver_behav//hdlAnalyze_vhdlfile
+25:-comment_transoff_regions
+13:-lib_map_file
+103:/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav/pixel_resolver_behav//.jaguarc
+133:+incdir+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl+/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav
+17:+define+synthesis

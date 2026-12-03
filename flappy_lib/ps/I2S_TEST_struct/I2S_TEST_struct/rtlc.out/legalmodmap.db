@@ -1,0 +1,16 @@
+I2C I2C
+I2C_stream I2C_stream
+Gruppnr Gruppnr
+I2S I2S
+ms_pulser ms_pulser
+I2S_ADC I2S_ADC
+altpll_RTLC_LONGENTBBox0 altpll_RTLC_LONGENTBBox0
+bclk_div1 bclk_div1
+reset_led1 reset_led1
+I2S_DAC I2S_DAC
+audio_clock_div1 audio_clock_div1
+reset_inv1 reset_inv1
+I2S_TEST I2S_TEST
+one_pulse one_pulse
+PLL65M PLL65M
+#LEGALIZEDMOD_COUNTER 0

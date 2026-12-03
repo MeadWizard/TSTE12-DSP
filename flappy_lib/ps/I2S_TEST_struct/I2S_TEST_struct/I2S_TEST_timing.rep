@@ -1,0 +1,158 @@
+//  Precision RTL Synthesis 64-bit 2021.1.0.4 (Production Release) Tue Jul 20 01:22:31 PDT 2021
+//  
+//  Copyright (c) Mentor Graphics Corporation, 1996-2021, All Rights Reserved.
+//             Portions copyright 1991-2008 Compuware Corporation
+//                       UNPUBLISHED, LICENSED SOFTWARE.
+//            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+//  
+//  Running on Linux simel521@muxen1-113.ad.liu.se #1 SMP Wed Nov 25 00:01:59 EST 2026 4.18.0-553.190.1.el8_10.x86_64 x86_64
+//  
+//  Start time Fri Nov 27 09:00:50 2026
+
+-- Device: Intel FPGA - Cyclone IV E : EP4CE115F29C7 : 7
+-- CTE report summary..
+-- POST-SYNTHESIS TIMING REPORTS ARE ESTIMATES AND SHOULD NOT BE RELIED ON TO MAKE QoR DECISIONS. For accurate timing information, please run place-and-route (P&R) and review P&R generated timing reports.
+
+================================================================================================
+                   Clock Frequency Report
+
+	Domain                  Clock Name                            Min Period (Freq)             Required Period (Freq)
+	------                  ----------                            -----------------             ----------------------
+	fpga_clk_PS             U_1/altpll_component/clk(0)           4.655 (214.823 MHz)           15.385 (65.000 MHz)
+	fpga_clk_PS             fpga_clk                              6.051 (165.262 MHz)           20.000 (50.000 MHz)
+
+
+================================================================================================
+Setup Timing Analysis of U_1/altpll_component/clk(0)
+
+Setup Slack Path Summary
+
+               Data                                                                                                                    Data        
+       Setup   Path                                                                                                                    End   Logic 
+Index  Slack   Delay         Source Clock                  Dest. Clock                Data Start Pin              Data End Pin         Edge  Levels
+-----  ------  -----  ---------------------------  ---------------------------  --------------------------  -------------------------  ----  ------
+  1    10.725  4.551  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_3_U_0_reg_counter(0)/clk  U_3_U_0_reg_counter(15)/d  Fall      17
+  2    10.941  4.335  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_3_U_0_reg_counter(1)/clk  U_3_U_0_reg_counter(15)/d  Fall      16
+  3    11.157  4.119  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_3_U_0_reg_counter(2)/clk  U_3_U_0_reg_counter(15)/d  Fall      15
+  4    11.333  3.943  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_3_U_0_reg_counter(3)/clk  U_3_U_0_reg_counter(15)/d  Fall      15
+  5    11.589  3.687  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_3_U_0_reg_counter(4)/clk  U_3_U_0_reg_counter(15)/d  Fall      13
+  6    11.765  3.511  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_3_U_0_reg_counter(5)/clk  U_3_U_0_reg_counter(15)/d  Fall      13
+  7    11.981  3.295  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_3_U_0_reg_counter(6)/clk  U_3_U_0_reg_counter(15)/d  Fall      12
+  8    12.068  3.208  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_0_U_2_reg_counter(1)/clk  U_0_U_2_reg_output_bit/d   Rise       6
+  9    12.130  3.146  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_0_U_2_reg_counter(0)/clk  U_0_U_2_reg_output_bit/d   Rise       6
+ 10    12.197  3.079  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_3_U_0_reg_counter(7)/clk  U_3_U_0_reg_counter(15)/d  Fall      11
+
+                  CTE Path Report
+
+
+Critical path #1, (path slack = 10.725):, Logic Levels = 17
+
+SOURCE CLOCK: name: U_1/altpll_component/clk(0) period: 15.384615
+     Times are relative to the 1st rising edge
+  DEST CLOCK: name: U_1/altpll_component/clk(0) period: 15.384615
+     Times are relative to the 2nd rising edge
+
+NAME                                       GATE                      DELAY    ARRIVAL DIR  FANOUT LEVEL
+U_3_U_0_reg_counter(0)/clk              dffeas                                0.000   up
+U_3_U_0_reg_counter(0)/q                dffeas                      0.232     0.232   up
+U_3_U_0_counter(0)                      (net)                       0.053                   2     0  
+U_3_U_0_modgen_dec_4/ix44_fadd/dataa    cycloneive_lcell_comb                 0.285   up
+U_3_U_0_modgen_dec_4/ix44_fadd/cout     cycloneive_lcell_comb       0.586     0.871   up
+U_3_U_0_modgen_dec_4/nx16859z2          (net)                       0.040                   1     1  
+U_3_U_0_modgen_dec_4/ix48_fadd/cin      cycloneive_lcell_comb                 0.911   up
+U_3_U_0_modgen_dec_4/ix48_fadd/cout     cycloneive_lcell_comb       0.176     1.087   up
+U_3_U_0_modgen_dec_4/nx32346z2          (net)                       0.040                   1     2  
+U_3_U_0_modgen_dec_4/ix52_fadd/cin      cycloneive_lcell_comb                 1.127   up
+U_3_U_0_modgen_dec_4/ix52_fadd/cout     cycloneive_lcell_comb       0.176     1.303   up
+U_3_U_0_modgen_dec_4/nx63494z2          (net)                       0.040                   1     3  
+U_3_U_0_modgen_dec_4/ix56_fadd/cin      cycloneive_lcell_comb                 1.343   up
+U_3_U_0_modgen_dec_4/ix56_fadd/cout     cycloneive_lcell_comb       0.176     1.519   up
+U_3_U_0_modgen_dec_4/nx18373z2          (net)                       0.040                   1     4  
+U_3_U_0_modgen_dec_4/ix60_fadd/cin      cycloneive_lcell_comb                 1.559   up
+U_3_U_0_modgen_dec_4/ix60_fadd/cout     cycloneive_lcell_comb       0.176     1.735   up
+U_3_U_0_modgen_dec_4/nx52761z2          (net)                       0.040                   1     5  
+U_3_U_0_modgen_dec_4/ix64_fadd/cin      cycloneive_lcell_comb                 1.775   up
+U_3_U_0_modgen_dec_4/ix64_fadd/cout     cycloneive_lcell_comb       0.176     1.951   up
+U_3_U_0_modgen_dec_4/nx43923z2          (net)                       0.040                   1     6  
+U_3_U_0_modgen_dec_4/ix68_fadd/cin      cycloneive_lcell_comb                 1.991   up
+U_3_U_0_modgen_dec_4/ix68_fadd/cout     cycloneive_lcell_comb       0.176     2.167   up
+U_3_U_0_modgen_dec_4/nx37944z2          (net)                       0.040                   1     7  
+U_3_U_0_modgen_dec_4/ix72_fadd/cin      cycloneive_lcell_comb                 2.207   up
+U_3_U_0_modgen_dec_4/ix72_fadd/cout     cycloneive_lcell_comb       0.176     2.383   up
+U_3_U_0_modgen_dec_4/nx6796z2           (net)                       0.040                   1     8  
+U_3_U_0_modgen_dec_4/ix76_fadd/cin      cycloneive_lcell_comb                 2.423   up
+U_3_U_0_modgen_dec_4/ix76_fadd/cout     cycloneive_lcell_comb       0.176     2.599   up
+U_3_U_0_modgen_dec_4/nx42409z2          (net)                       0.040                   1     9  
+U_3_U_0_modgen_dec_4/ix80_fadd/cin      cycloneive_lcell_comb                 2.639   up
+U_3_U_0_modgen_dec_4/ix80_fadd/cout     cycloneive_lcell_comb       0.176     2.815   up
+U_3_U_0_modgen_dec_4/nx8021z2           (net)                       0.040                   1    10  
+U_3_U_0_modgen_dec_4/ix84_fadd/cin      cycloneive_lcell_comb                 2.855   up
+U_3_U_0_modgen_dec_4/ix84_fadd/cout     cycloneive_lcell_comb       0.176     3.031   up
+U_3_U_0_modgen_dec_4/nx26367z2          (net)                       0.040                   1    11  
+U_3_U_0_modgen_dec_4/ix88_fadd/cin      cycloneive_lcell_comb                 3.071   up
+U_3_U_0_modgen_dec_4/ix88_fadd/cout     cycloneive_lcell_comb       0.176     3.247   up
+U_3_U_0_modgen_dec_4/nx22838z2          (net)                       0.040                   1    12  
+U_3_U_0_modgen_dec_4/ix92_fadd/cin      cycloneive_lcell_comb                 3.287   up
+U_3_U_0_modgen_dec_4/ix92_fadd/cout     cycloneive_lcell_comb       0.176     3.463   up
+U_3_U_0_modgen_dec_4/nx53986z2          (net)                       0.040                   1    13  
+U_3_U_0_modgen_dec_4/ix96_fadd/cin      cycloneive_lcell_comb                 3.503   up
+U_3_U_0_modgen_dec_4/ix96_fadd/cout     cycloneive_lcell_comb       0.176     3.679   up
+U_3_U_0_modgen_dec_4/nx12592z2          (net)                       0.040                   1    14  
+U_3_U_0_modgen_dec_4/ix100_fadd/cin     cycloneive_lcell_comb                 3.719   up
+U_3_U_0_modgen_dec_4/ix100_fadd/cout    cycloneive_lcell_comb       0.176     3.895   up
+U_3_U_0_modgen_dec_4/nx62554z3          (net)                       0.040                   1    15  
+U_3_U_0_modgen_dec_4/ix102_fadd/cin     cycloneive_lcell_comb                 3.935   up
+U_3_U_0_modgen_dec_4/ix102_fadd/combout cycloneive_lcell_comb       0.536     4.471   up
+U_3_U_0_modgen_dec_4/nx2247z1           (net)                       0.040                   1    16  
+ix16337z1315/IN1                        NOT                                   4.511   up
+ix16337z1315/Y                          NOT                         0.000     4.511   dn
+nx16337z1                               (net)                       0.040                   1    17  
+U_3_U_0_reg_counter(15)/d               dffeas                                4.551   dn
+
+		Initial edge separation:     15.380
+		Source clock delay:      -    0.563
+		Dest clock delay:        +    0.563
+		                        -----------
+		Edge separation:             15.380
+		Setup constraint:        -    0.104
+		                        -----------
+		Data required time:          15.276
+		Data arrival time:       -    4.551   ( 83.89% cell delay, 16.11% net delay )
+		                        -----------
+		Slack:                       10.725
+
+
+
+================================================================================================
+Setup Timing Analysis of fpga_clk
+
+Setup Slack Path Summary
+
+              Data                  Data   Data  Data        
+       Setup  Path   Source  Dest.  Start  End   End   Logic 
+Index  Slack  Delay  Clock   Clock   Pin   Pin   Edge  Levels
+-----  -----  -----  ------  -----  -----  ----  ----  ------
+
+There are no additional constrained paths to report.
+
+There are no additional constrained paths to report.
+
+                  CTE Path Report
+Info: No paths returned.
+
+
+================================================================================================
+                   Input Delay Report
+
+	Input                  Clock Name                            Slack (ns)
+	-----                  ----------                            ----------
+	No input delay constraints.
+
+
+================================================================================================
+                   Output Delay Report
+
+	Output                 Clock Name                            Slack (ns)
+	------                 ----------                            ----------
+	No output delay constraints.

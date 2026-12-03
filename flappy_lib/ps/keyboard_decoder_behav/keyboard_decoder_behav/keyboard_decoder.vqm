@@ -1,0 +1,134 @@
+//
+// Verilog description for cell keyboard_decoder, 
+// Tue Dec  1 13:46:09 2026
+//
+// Precision RTL Synthesis, 64-bit 2021.1.0.4//
+
+
+module keyboard_decoder ( fpga_clk, kb_clk, kb_data, reset, scancode, 
+                          scancode_enable ) ;
+
+    input fpga_clk ;
+    input kb_clk ;
+    input kb_data ;
+    input reset ;
+    output [7:0]scancode ;
+    output scancode_enable ;
+
+    wire [7:0]scancode_dup_0;
+    wire scancode_enable_dup_0, KB_Clk_Q1, KB_Clk_Q2, KB_Clk_Sync, KB_Data_Sync;
+    wire [3:0]counter;
+    wire nx64962z1, nx423z1, fpga_clk_int, kb_clk_int, kb_data_int, reset_int, 
+         GND, not_KB_Clk_Q1, nx27743z1, nx63965z1, nx20602z2, nx20602z1, 
+         nx19605z1, nx18608z1, nx17611z1, nx20602z3, nx15855z1;
+    wire [269:0] xmplr_dummy ;
+
+
+
+
+    assign GND = 1'b0 ;
+    assign not_KB_Clk_Q1 = ~KB_Clk_Q1 ;
+    assign nx20602z1 = ~counter[0] ;
+    assign nx20602z3 = ~reset_int ;
+    cycloneive_io_ibuf fpga_clk_ibuf (.o (fpga_clk_int), .i (fpga_clk)) ;
+    cycloneive_io_ibuf kb_clk_ibuf (.o (kb_clk_int), .i (kb_clk)) ;
+    cycloneive_io_ibuf kb_data_ibuf (.o (kb_data_int), .i (kb_data)) ;
+    cycloneive_io_ibuf reset_ibuf (.o (reset_int), .i (reset)) ;
+    cycloneive_io_obuf scancode_obuf_7_ (.o (scancode[7]), .i (scancode_dup_0[7]
+                       )) ;
+    cycloneive_io_obuf scancode_obuf_6_ (.o (scancode[6]), .i (scancode_dup_0[6]
+                       )) ;
+    cycloneive_io_obuf scancode_obuf_5_ (.o (scancode[5]), .i (scancode_dup_0[5]
+                       )) ;
+    cycloneive_io_obuf scancode_obuf_4_ (.o (scancode[4]), .i (scancode_dup_0[4]
+                       )) ;
+    cycloneive_io_obuf scancode_obuf_3_ (.o (scancode[3]), .i (scancode_dup_0[3]
+                       )) ;
+    cycloneive_io_obuf scancode_obuf_2_ (.o (scancode[2]), .i (scancode_dup_0[2]
+                       )) ;
+    cycloneive_io_obuf scancode_obuf_1_ (.o (scancode[1]), .i (scancode_dup_0[1]
+                       )) ;
+    cycloneive_io_obuf scancode_obuf_0_ (.o (scancode[0]), .i (scancode_dup_0[0]
+                       )) ;
+    cycloneive_io_obuf scancode_enable_obuf (.o (scancode_enable), .i (
+                       scancode_enable_dup_0)) ;
+    assign nx15855z1 = 1'b1 ;
+    dffeas reg_scancode_enable (.q (scancode_enable_dup_0), .d (nx27743z1), .clk (
+           fpga_clk_int), .ena (nx20602z3), .clrn (nx15855z1), .prn (nx15855z1)
+           , .asdata (GND)) ;
+    cycloneive_lcell_comb ix27743z49269 (.combout (nx27743z1), .dataa (
+                          counter[0]), .datab (counter[1]), .datac (counter[2])
+                          , .datad (counter[3])) ;
+                          defparam ix27743z49269.lut_mask = 16'h0800;
+    cycloneive_lcell_comb ix63965z49269 (.combout (nx63965z1), .datab (reset_int
+                          ), .datac (KB_Clk_Q2), .datad (KB_Clk_Q1)) ;
+                          defparam ix63965z49269.lut_mask = 16'h0003;
+    cycloneive_lcell_comb ix20602z49270 (.combout (nx20602z2), .datab (nx27743z1
+                          ), .datac (KB_Clk_Q2), .datad (KB_Clk_Q1)) ;
+                          defparam ix20602z49270.lut_mask = 16'hcccf;
+    cycloneive_lcell_comb ix19605z49269 (.combout (nx19605z1), .datac (
+                          counter[0]), .datad (counter[1])) ;
+                          defparam ix19605z49269.lut_mask = 16'h0ff0;
+    cycloneive_lcell_comb ix18608z49269 (.combout (nx18608z1), .dataa (
+                          counter[0]), .datab (counter[1]), .datac (counter[2])
+                          , .datad (counter[3])) ;
+                          defparam ix18608z49269.lut_mask = 16'h7078;
+    cycloneive_lcell_comb ix17611z49269 (.combout (nx17611z1), .dataa (
+                          counter[0]), .datab (counter[1]), .datac (counter[2])
+                          , .datad (counter[3])) ;
+                          defparam ix17611z49269.lut_mask = 16'h7780;
+    dffeas reg_KB_Data_Sync (.q (KB_Data_Sync), .d (kb_data_int), .clk (
+           fpga_clk_int), .clrn (nx15855z1), .prn (nx15855z1)) ;
+    dffeas reg_KB_Clk_Sync (.q (KB_Clk_Sync), .d (kb_clk_int), .clk (
+           fpga_clk_int), .clrn (nx15855z1), .prn (nx15855z1)) ;
+    dffeas reg_KB_Clk_Q2 (.q (KB_Clk_Q2), .d (not_KB_Clk_Q1), .clk (fpga_clk_int
+           ), .clrn (nx15855z1), .prn (nx15855z1)) ;
+    dffeas reg_KB_Clk_Q1 (.q (KB_Clk_Q1), .d (KB_Clk_Sync), .clk (fpga_clk_int)
+           , .clrn (nx15855z1), .prn (nx15855z1)) ;
+    dffeas reg_shift_data_6_ (.q (scancode_dup_0[6]), .d (scancode_dup_0[7]), .clk (
+           fpga_clk_int), .ena (nx63965z1), .clrn (nx15855z1), .prn (nx15855z1)
+           ) ;
+    dffeas reg_shift_data_5_ (.q (scancode_dup_0[5]), .d (scancode_dup_0[6]), .clk (
+           fpga_clk_int), .ena (nx63965z1), .clrn (nx15855z1), .prn (nx15855z1)
+           ) ;
+    dffeas reg_shift_data_4_ (.q (scancode_dup_0[4]), .d (scancode_dup_0[5]), .clk (
+           fpga_clk_int), .ena (nx63965z1), .clrn (nx15855z1), .prn (nx15855z1)
+           ) ;
+    dffeas reg_shift_data_3_ (.q (scancode_dup_0[3]), .d (scancode_dup_0[4]), .clk (
+           fpga_clk_int), .ena (nx63965z1), .clrn (nx15855z1), .prn (nx15855z1)
+           ) ;
+    dffeas reg_shift_data_2_ (.q (scancode_dup_0[2]), .d (scancode_dup_0[3]), .clk (
+           fpga_clk_int), .ena (nx63965z1), .clrn (nx15855z1), .prn (nx15855z1)
+           ) ;
+    dffeas reg_shift_data_1_ (.q (scancode_dup_0[1]), .d (scancode_dup_0[2]), .clk (
+           fpga_clk_int), .ena (nx63965z1), .clrn (nx15855z1), .prn (nx15855z1)
+           ) ;
+    dffeas reg_shift_data_0_ (.q (scancode_dup_0[0]), .d (scancode_dup_0[1]), .clk (
+           fpga_clk_int), .ena (nx63965z1), .clrn (nx15855z1), .prn (nx15855z1)
+           ) ;
+    dffeas modgen_counter_counter_reg_q_3_ (.q (counter[3]), .d (nx17611z1), .clk (
+           fpga_clk_int), .ena (nx20602z2), .clrn (nx20602z3), .prn (nx15855z1)
+           ) ;
+    dffeas modgen_counter_counter_reg_q_2_ (.q (counter[2]), .d (nx18608z1), .clk (
+           fpga_clk_int), .ena (nx20602z2), .clrn (nx20602z3), .prn (nx15855z1)
+           ) ;
+    dffeas modgen_counter_counter_reg_q_1_ (.q (counter[1]), .d (nx19605z1), .clk (
+           fpga_clk_int), .ena (nx20602z2), .clrn (nx20602z3), .prn (nx15855z1)
+           ) ;
+    dffeas modgen_counter_counter_reg_q_0_ (.q (counter[0]), .d (nx20602z1), .clk (
+           fpga_clk_int), .ena (nx20602z2), .clrn (nx20602z3), .prn (nx15855z1)
+           ) ;
+    dffeas 
+           keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_9_
+            (.q (nx64962z1), .d (KB_Data_Sync), .clk (fpga_clk_int), .ena (
+           nx63965z1), .clrn (nx15855z1), .prn (nx15855z1)) ;
+    dffeas 
+           keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_8_
+            (.q (nx423z1), .d (nx64962z1), .clk (fpga_clk_int), .ena (nx63965z1)
+           , .clrn (nx15855z1), .prn (nx15855z1)) ;
+    dffeas 
+           keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_7_
+            (.q (scancode_dup_0[7]), .d (nx423z1), .clk (fpga_clk_int), .ena (
+           nx63965z1), .clrn (nx15855z1), .prn (nx15855z1)) ;
+endmodule
+

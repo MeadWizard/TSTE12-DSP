@@ -1,0 +1,168 @@
+(edif TEST 
+ (edifVersion 2 0 0)
+ (edifLevel 0)
+ (keywordMap (keywordLevel 0))
+ (status 
+  (written 
+   (timestamp 2026 11 26 11 05 08)
+   (program "Precision RTL Synthesis" (version "64-bit 2021.1.0.4"))
+   (author "Mentor Graphics Corporation")))
+ (external cycloneive 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell VCC (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port Y (direction OUTPUT)))))
+  (cell GND (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port Y (direction OUTPUT)))))
+  (cell cycloneive_io_obuf (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port i (direction INPUT))
+     (port oe (direction INPUT))
+     (port (array (rename seriesterminationcontrol "seriesterminationcontrol(15:0)") 16 )(direction INPUT))
+     (port devoe (direction INPUT))
+     (port o (direction OUTPUT))
+     (port obar (direction OUTPUT))))))
+ (library flappy_lib 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell TEST (cellType GENERIC)
+   (view behav  (viewType NETLIST)
+    (interface 
+     (port (array (rename average_volume_left "average_volume_left(9:0)") 10 )(direction OUTPUT))
+     (port (array (rename average_volume_right "average_volume_right(9:0)") 10 )(direction OUTPUT)))
+    (property DESIGN_IS_RTL (string "NO"))
+    (contents 
+     (instance average_volume_left_1_ (viewRef NETLIST  (cellRef VCC (libraryRef cycloneive ))))
+     (instance average_volume_left_2_ (viewRef NETLIST  (cellRef GND (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_9_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_8_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_7_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_left_obuf_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_9_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_8_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_7_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance average_volume_right_obuf_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (net average_volume_left_9_ 
+      (joined 
+       (portRef (member average_volume_left 0))
+       (portRef o (instanceRef average_volume_left_obuf_9_ ))))
+     (net average_volume_left_8_ 
+      (joined 
+       (portRef (member average_volume_left 1))
+       (portRef o (instanceRef average_volume_left_obuf_8_ ))))
+     (net average_volume_left_7_ 
+      (joined 
+       (portRef (member average_volume_left 2))
+       (portRef o (instanceRef average_volume_left_obuf_7_ ))))
+     (net average_volume_left_6_ 
+      (joined 
+       (portRef (member average_volume_left 3))
+       (portRef o (instanceRef average_volume_left_obuf_6_ ))))
+     (net average_volume_left_5_ 
+      (joined 
+       (portRef (member average_volume_left 4))
+       (portRef o (instanceRef average_volume_left_obuf_5_ ))))
+     (net average_volume_left_4_ 
+      (joined 
+       (portRef (member average_volume_left 5))
+       (portRef o (instanceRef average_volume_left_obuf_4_ ))))
+     (net average_volume_left_3_ 
+      (joined 
+       (portRef (member average_volume_left 6))
+       (portRef o (instanceRef average_volume_left_obuf_3_ ))))
+     (net average_volume_left_2_ 
+      (joined 
+       (portRef (member average_volume_left 7))
+       (portRef o (instanceRef average_volume_left_obuf_2_ ))))
+     (net average_volume_left_1_ 
+      (joined 
+       (portRef (member average_volume_left 8))
+       (portRef o (instanceRef average_volume_left_obuf_1_ ))))
+     (net average_volume_left_0_ 
+      (joined 
+       (portRef (member average_volume_left 9))
+       (portRef o (instanceRef average_volume_left_obuf_0_ ))))
+     (net average_volume_right_9_ 
+      (joined 
+       (portRef (member average_volume_right 0))
+       (portRef o (instanceRef average_volume_right_obuf_9_ ))))
+     (net average_volume_right_8_ 
+      (joined 
+       (portRef (member average_volume_right 1))
+       (portRef o (instanceRef average_volume_right_obuf_8_ ))))
+     (net average_volume_right_7_ 
+      (joined 
+       (portRef (member average_volume_right 2))
+       (portRef o (instanceRef average_volume_right_obuf_7_ ))))
+     (net average_volume_right_6_ 
+      (joined 
+       (portRef (member average_volume_right 3))
+       (portRef o (instanceRef average_volume_right_obuf_6_ ))))
+     (net average_volume_right_5_ 
+      (joined 
+       (portRef (member average_volume_right 4))
+       (portRef o (instanceRef average_volume_right_obuf_5_ ))))
+     (net average_volume_right_4_ 
+      (joined 
+       (portRef (member average_volume_right 5))
+       (portRef o (instanceRef average_volume_right_obuf_4_ ))))
+     (net average_volume_right_3_ 
+      (joined 
+       (portRef (member average_volume_right 6))
+       (portRef o (instanceRef average_volume_right_obuf_3_ ))))
+     (net average_volume_right_2_ 
+      (joined 
+       (portRef (member average_volume_right 7))
+       (portRef o (instanceRef average_volume_right_obuf_2_ ))))
+     (net average_volume_right_1_ 
+      (joined 
+       (portRef (member average_volume_right 8))
+       (portRef o (instanceRef average_volume_right_obuf_1_ ))))
+     (net average_volume_right_0_ 
+      (joined 
+       (portRef (member average_volume_right 9))
+       (portRef o (instanceRef average_volume_right_obuf_0_ ))))
+     (net average_volume_left_dup_0_1_ 
+      (joined 
+       (portRef Y (instanceRef average_volume_left_1_ ))
+       (portRef i (instanceRef average_volume_left_obuf_8_ ))
+       (portRef i (instanceRef average_volume_left_obuf_7_ ))
+       (portRef i (instanceRef average_volume_left_obuf_4_ ))
+       (portRef i (instanceRef average_volume_left_obuf_3_ ))
+       (portRef i (instanceRef average_volume_left_obuf_1_ ))
+       (portRef i (instanceRef average_volume_right_obuf_8_ ))
+       (portRef i (instanceRef average_volume_right_obuf_5_ ))
+       (portRef i (instanceRef average_volume_right_obuf_3_ ))
+       (portRef i (instanceRef average_volume_right_obuf_2_ ))))
+     (net average_volume_left_dup_0_2_ 
+      (joined 
+       (portRef Y (instanceRef average_volume_left_2_ ))
+       (portRef i (instanceRef average_volume_left_obuf_9_ ))
+       (portRef i (instanceRef average_volume_left_obuf_6_ ))
+       (portRef i (instanceRef average_volume_left_obuf_5_ ))
+       (portRef i (instanceRef average_volume_left_obuf_2_ ))
+       (portRef i (instanceRef average_volume_left_obuf_0_ ))
+       (portRef i (instanceRef average_volume_right_obuf_9_ ))
+       (portRef i (instanceRef average_volume_right_obuf_7_ ))
+       (portRef i (instanceRef average_volume_right_obuf_6_ ))
+       (portRef i (instanceRef average_volume_right_obuf_4_ ))
+       (portRef i (instanceRef average_volume_right_obuf_1_ ))
+       (portRef i (instanceRef average_volume_right_obuf_0_ ))))))))
+ (design TEST (cellRef TEST (libraryRef flappy_lib ))))

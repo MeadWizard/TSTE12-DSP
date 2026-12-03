@@ -1,0 +1,470 @@
+(edif keyboard_decoder 
+ (edifVersion 2 0 0)
+ (edifLevel 0)
+ (keywordMap (keywordLevel 0))
+ (status 
+  (written 
+   (timestamp 2026 12 01 12 46 09)
+   (program "Precision RTL Synthesis" (version "64-bit 2021.1.0.4"))
+   (author "Mentor Graphics Corporation")))
+ (external cycloneive 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell GND (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port Y (direction OUTPUT)))))
+  (cell NOT (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port IN1 (direction INPUT))
+     (port Y (direction OUTPUT)))))
+  (cell cycloneive_io_ibuf (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port i (direction INPUT))
+     (port ibar (direction INPUT))
+     (port o (direction OUTPUT)))))
+  (cell cycloneive_io_obuf (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port i (direction INPUT))
+     (port oe (direction INPUT))
+     (port (array (rename seriesterminationcontrol "seriesterminationcontrol(15:0)") 16 )(direction INPUT))
+     (port devoe (direction INPUT))
+     (port o (direction OUTPUT))
+     (port obar (direction OUTPUT)))))
+  (cell VCC (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port Y (direction OUTPUT)))))
+  (cell dffeas (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port d (direction INPUT))
+     (port clk (direction INPUT))
+     (port ena (direction INPUT))
+     (port clrn (direction INPUT))
+     (port prn (direction INPUT))
+     (port aload (direction INPUT))
+     (port asdata (direction INPUT))
+     (port sclr (direction INPUT))
+     (port sload (direction INPUT))
+     (port q (direction OUTPUT)))))
+  (cell cycloneive_lcell_comb (cellType GENERIC)
+   (view NETLIST  (viewType NETLIST)
+    (interface 
+     (port dataa (direction INPUT))
+     (port datab (direction INPUT))
+     (port datac (direction INPUT))
+     (port datad (direction INPUT))
+     (port cin (direction INPUT))
+     (port combout (direction OUTPUT))
+     (port cout (direction OUTPUT))))))
+ (library flappy_lib 
+  (edifLevel 0)
+  (technology (numberDefinition ))
+  (cell keyboard_decoder (cellType GENERIC)
+   (view behav  (viewType NETLIST)
+    (interface 
+     (port fpga_clk (direction INPUT)
+      (property INFF (string "FALSE")))
+     (port kb_clk (direction INPUT))
+     (port kb_data (direction INPUT))
+     (port reset (direction INPUT))
+     (port (array (rename scancode "scancode(7:0)") 8 )(direction OUTPUT))
+     (port scancode_enable (direction OUTPUT)))
+    (property DESIGN_IS_RTL (string "NO"))
+    (contents 
+     (instance GND (viewRef NETLIST  (cellRef GND (libraryRef cycloneive ))))
+     (instance ix833z1315 (viewRef NETLIST  (cellRef NOT (libraryRef cycloneive )))
+      (property area_report (string "0")))
+     (instance ix20602z1315 (viewRef NETLIST  (cellRef NOT (libraryRef cycloneive )))
+      (property area_report (string "0")))
+     (instance ix20602z1317 (viewRef NETLIST  (cellRef NOT (libraryRef cycloneive )))
+      (property area_report (string "0")))
+     (instance fpga_clk_ibuf (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance kb_clk_ibuf (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance kb_data_ibuf (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance reset_ibuf (viewRef NETLIST  (cellRef cycloneive_io_ibuf (libraryRef cycloneive ))))
+     (instance scancode_obuf_7_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance scancode_obuf_6_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance scancode_obuf_5_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance scancode_obuf_4_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance scancode_obuf_3_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance scancode_obuf_2_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance scancode_obuf_1_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance scancode_obuf_0_ (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance scancode_enable_obuf (viewRef NETLIST  (cellRef cycloneive_io_obuf (libraryRef cycloneive ))))
+     (instance ps_vcc (viewRef NETLIST  (cellRef VCC (libraryRef cycloneive ))))
+     (instance reg_scancode_enable (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property synch_mode (string "off"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa")))
+     (instance ix27743z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0800")))
+     (instance ix63965z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0003")))
+     (instance ix20602z49270 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "cccf")))
+     (instance ix19605z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "0ff0")))
+     (instance ix18608z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "7078")))
+     (instance ix17611z49269 (viewRef NETLIST  (cellRef cycloneive_lcell_comb (libraryRef cycloneive )))
+      (property lut_mask (string "7780")))
+     (instance reg_KB_Data_Sync (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_KB_Clk_Sync (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_KB_Clk_Q2 (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_KB_Clk_Q1 (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_shift_data_6_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_shift_data_5_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_shift_data_4_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_shift_data_3_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_shift_data_2_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_shift_data_1_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance reg_shift_data_0_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance modgen_counter_counter_reg_q_3_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property no_enable_dff (string "TRUE"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance modgen_counter_counter_reg_q_2_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property no_enable_dff (string "TRUE"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance modgen_counter_counter_reg_q_1_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property no_enable_dff (string "TRUE"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance modgen_counter_counter_reg_q_0_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property no_enable_dff (string "TRUE"))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_9_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_8_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (instance keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_7_ (viewRef NETLIST  (cellRef dffeas (libraryRef cycloneive )))
+      (property operation_mode (string "normal"))
+      (property lut_mask (string "aaaa"))
+      (property synch_mode (string "off")))
+     (net fpga_clk 
+      (joined 
+       (portRef fpga_clk )
+       (portRef i (instanceRef fpga_clk_ibuf ))))
+     (net kb_clk 
+      (joined 
+       (portRef kb_clk )
+       (portRef i (instanceRef kb_clk_ibuf ))))
+     (net kb_data 
+      (joined 
+       (portRef kb_data )
+       (portRef i (instanceRef kb_data_ibuf ))))
+     (net reset 
+      (joined 
+       (portRef reset )
+       (portRef i (instanceRef reset_ibuf ))))
+     (net scancode_dup_0_7_ 
+      (joined 
+       (portRef q (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_7_ ))
+       (portRef i (instanceRef scancode_obuf_7_ ))
+       (portRef d (instanceRef reg_shift_data_6_ ))))
+     (net scancode_dup_0_6_ 
+      (joined 
+       (portRef q (instanceRef reg_shift_data_6_ ))
+       (portRef i (instanceRef scancode_obuf_6_ ))
+       (portRef d (instanceRef reg_shift_data_5_ ))))
+     (net scancode_dup_0_5_ 
+      (joined 
+       (portRef q (instanceRef reg_shift_data_5_ ))
+       (portRef i (instanceRef scancode_obuf_5_ ))
+       (portRef d (instanceRef reg_shift_data_4_ ))))
+     (net scancode_dup_0_4_ 
+      (joined 
+       (portRef q (instanceRef reg_shift_data_4_ ))
+       (portRef i (instanceRef scancode_obuf_4_ ))
+       (portRef d (instanceRef reg_shift_data_3_ ))))
+     (net scancode_dup_0_3_ 
+      (joined 
+       (portRef q (instanceRef reg_shift_data_3_ ))
+       (portRef i (instanceRef scancode_obuf_3_ ))
+       (portRef d (instanceRef reg_shift_data_2_ ))))
+     (net scancode_dup_0_2_ 
+      (joined 
+       (portRef q (instanceRef reg_shift_data_2_ ))
+       (portRef i (instanceRef scancode_obuf_2_ ))
+       (portRef d (instanceRef reg_shift_data_1_ ))))
+     (net scancode_dup_0_1_ 
+      (joined 
+       (portRef q (instanceRef reg_shift_data_1_ ))
+       (portRef i (instanceRef scancode_obuf_1_ ))
+       (portRef d (instanceRef reg_shift_data_0_ ))))
+     (net scancode_dup_0_0_ 
+      (joined 
+       (portRef q (instanceRef reg_shift_data_0_ ))
+       (portRef i (instanceRef scancode_obuf_0_ ))))
+     (net scancode_enable_dup_0 
+      (joined 
+       (portRef q (instanceRef reg_scancode_enable ))
+       (portRef i (instanceRef scancode_enable_obuf ))))
+     (net KB_Clk_Q1 
+      (joined 
+       (portRef q (instanceRef reg_KB_Clk_Q1 ))
+       (portRef IN1 (instanceRef ix833z1315 ))
+       (portRef datad (instanceRef ix63965z49269 ))
+       (portRef datad (instanceRef ix20602z49270 ))))
+     (net KB_Clk_Q2 
+      (joined 
+       (portRef q (instanceRef reg_KB_Clk_Q2 ))
+       (portRef datac (instanceRef ix63965z49269 ))
+       (portRef datac (instanceRef ix20602z49270 ))))
+     (net KB_Clk_Sync 
+      (joined 
+       (portRef q (instanceRef reg_KB_Clk_Sync ))
+       (portRef d (instanceRef reg_KB_Clk_Q1 ))))
+     (net KB_Data_Sync 
+      (joined 
+       (portRef q (instanceRef reg_KB_Data_Sync ))
+       (portRef d (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_9_ ))))
+     (net counter_3_ 
+      (joined 
+       (portRef q (instanceRef modgen_counter_counter_reg_q_3_ ))
+       (portRef datad (instanceRef ix27743z49269 ))
+       (portRef datad (instanceRef ix18608z49269 ))
+       (portRef datad (instanceRef ix17611z49269 ))))
+     (net counter_2_ 
+      (joined 
+       (portRef q (instanceRef modgen_counter_counter_reg_q_2_ ))
+       (portRef datac (instanceRef ix27743z49269 ))
+       (portRef datac (instanceRef ix18608z49269 ))
+       (portRef datac (instanceRef ix17611z49269 ))))
+     (net counter_1_ 
+      (joined 
+       (portRef q (instanceRef modgen_counter_counter_reg_q_1_ ))
+       (portRef datab (instanceRef ix27743z49269 ))
+       (portRef datad (instanceRef ix19605z49269 ))
+       (portRef datab (instanceRef ix18608z49269 ))
+       (portRef datab (instanceRef ix17611z49269 ))))
+     (net counter_0_ 
+      (joined 
+       (portRef q (instanceRef modgen_counter_counter_reg_q_0_ ))
+       (portRef IN1 (instanceRef ix20602z1315 ))
+       (portRef dataa (instanceRef ix27743z49269 ))
+       (portRef datac (instanceRef ix19605z49269 ))
+       (portRef dataa (instanceRef ix18608z49269 ))
+       (portRef dataa (instanceRef ix17611z49269 ))))
+     (net nx64962z1 
+      (joined 
+       (portRef q (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_9_ ))
+       (portRef d (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_8_ ))))
+     (net nx423z1 
+      (joined 
+       (portRef q (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_8_ ))
+       (portRef d (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_7_ ))))
+     (net fpga_clk_int 
+      (joined 
+       (portRef o (instanceRef fpga_clk_ibuf ))
+       (portRef clk (instanceRef reg_scancode_enable ))
+       (portRef clk (instanceRef reg_KB_Data_Sync ))
+       (portRef clk (instanceRef reg_KB_Clk_Sync ))
+       (portRef clk (instanceRef reg_KB_Clk_Q2 ))
+       (portRef clk (instanceRef reg_KB_Clk_Q1 ))
+       (portRef clk (instanceRef reg_shift_data_6_ ))
+       (portRef clk (instanceRef reg_shift_data_5_ ))
+       (portRef clk (instanceRef reg_shift_data_4_ ))
+       (portRef clk (instanceRef reg_shift_data_3_ ))
+       (portRef clk (instanceRef reg_shift_data_2_ ))
+       (portRef clk (instanceRef reg_shift_data_1_ ))
+       (portRef clk (instanceRef reg_shift_data_0_ ))
+       (portRef clk (instanceRef modgen_counter_counter_reg_q_3_ ))
+       (portRef clk (instanceRef modgen_counter_counter_reg_q_2_ ))
+       (portRef clk (instanceRef modgen_counter_counter_reg_q_1_ ))
+       (portRef clk (instanceRef modgen_counter_counter_reg_q_0_ ))
+       (portRef clk (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_9_ ))
+       (portRef clk (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_8_ ))
+       (portRef clk (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_7_ ))))
+     (net kb_clk_int 
+      (joined 
+       (portRef o (instanceRef kb_clk_ibuf ))
+       (portRef d (instanceRef reg_KB_Clk_Sync ))))
+     (net kb_data_int 
+      (joined 
+       (portRef o (instanceRef kb_data_ibuf ))
+       (portRef d (instanceRef reg_KB_Data_Sync ))))
+     (net reset_int 
+      (joined 
+       (portRef o (instanceRef reset_ibuf ))
+       (portRef datab (instanceRef ix63965z49269 ))
+       (portRef IN1 (instanceRef ix20602z1317 ))))
+     (net scancode_7_ 
+      (joined 
+       (portRef (member scancode 0))
+       (portRef o (instanceRef scancode_obuf_7_ ))))
+     (net scancode_6_ 
+      (joined 
+       (portRef (member scancode 1))
+       (portRef o (instanceRef scancode_obuf_6_ ))))
+     (net scancode_5_ 
+      (joined 
+       (portRef (member scancode 2))
+       (portRef o (instanceRef scancode_obuf_5_ ))))
+     (net scancode_4_ 
+      (joined 
+       (portRef (member scancode 3))
+       (portRef o (instanceRef scancode_obuf_4_ ))))
+     (net scancode_3_ 
+      (joined 
+       (portRef (member scancode 4))
+       (portRef o (instanceRef scancode_obuf_3_ ))))
+     (net scancode_2_ 
+      (joined 
+       (portRef (member scancode 5))
+       (portRef o (instanceRef scancode_obuf_2_ ))))
+     (net scancode_1_ 
+      (joined 
+       (portRef (member scancode 6))
+       (portRef o (instanceRef scancode_obuf_1_ ))))
+     (net scancode_0_ 
+      (joined 
+       (portRef (member scancode 7))
+       (portRef o (instanceRef scancode_obuf_0_ ))))
+     (net scancode_enable 
+      (joined 
+       (portRef scancode_enable )
+       (portRef o (instanceRef scancode_enable_obuf ))))
+     (net GND 
+      (joined 
+       (portRef Y (instanceRef GND ))
+       (portRef asdata (instanceRef reg_scancode_enable ))))
+     (net not_KB_Clk_Q1 
+      (joined 
+       (portRef Y (instanceRef ix833z1315 ))
+       (portRef d (instanceRef reg_KB_Clk_Q2 ))))
+     (net nx27743z1 
+      (joined 
+       (portRef combout (instanceRef ix27743z49269 ))
+       (portRef d (instanceRef reg_scancode_enable ))
+       (portRef datab (instanceRef ix20602z49270 ))))
+     (net nx63965z1 
+      (joined 
+       (portRef combout (instanceRef ix63965z49269 ))
+       (portRef ena (instanceRef reg_shift_data_6_ ))
+       (portRef ena (instanceRef reg_shift_data_5_ ))
+       (portRef ena (instanceRef reg_shift_data_4_ ))
+       (portRef ena (instanceRef reg_shift_data_3_ ))
+       (portRef ena (instanceRef reg_shift_data_2_ ))
+       (portRef ena (instanceRef reg_shift_data_1_ ))
+       (portRef ena (instanceRef reg_shift_data_0_ ))
+       (portRef ena (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_9_ ))
+       (portRef ena (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_8_ ))
+       (portRef ena (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_7_ ))))
+     (net nx20602z2 
+      (joined 
+       (portRef combout (instanceRef ix20602z49270 ))
+       (portRef ena (instanceRef modgen_counter_counter_reg_q_3_ ))
+       (portRef ena (instanceRef modgen_counter_counter_reg_q_2_ ))
+       (portRef ena (instanceRef modgen_counter_counter_reg_q_1_ ))
+       (portRef ena (instanceRef modgen_counter_counter_reg_q_0_ ))))
+     (net nx20602z1 
+      (joined 
+       (portRef Y (instanceRef ix20602z1315 ))
+       (portRef d (instanceRef modgen_counter_counter_reg_q_0_ ))))
+     (net nx19605z1 
+      (joined 
+       (portRef combout (instanceRef ix19605z49269 ))
+       (portRef d (instanceRef modgen_counter_counter_reg_q_1_ ))))
+     (net nx18608z1 
+      (joined 
+       (portRef combout (instanceRef ix18608z49269 ))
+       (portRef d (instanceRef modgen_counter_counter_reg_q_2_ ))))
+     (net nx17611z1 
+      (joined 
+       (portRef combout (instanceRef ix17611z49269 ))
+       (portRef d (instanceRef modgen_counter_counter_reg_q_3_ ))))
+     (net nx20602z3 
+      (joined 
+       (portRef Y (instanceRef ix20602z1317 ))
+       (portRef ena (instanceRef reg_scancode_enable ))
+       (portRef clrn (instanceRef modgen_counter_counter_reg_q_3_ ))
+       (portRef clrn (instanceRef modgen_counter_counter_reg_q_2_ ))
+       (portRef clrn (instanceRef modgen_counter_counter_reg_q_1_ ))
+       (portRef clrn (instanceRef modgen_counter_counter_reg_q_0_ ))))
+     (net nx15855z1 
+      (joined 
+       (portRef Y (instanceRef ps_vcc ))
+       (portRef clrn (instanceRef reg_scancode_enable ))
+       (portRef prn (instanceRef reg_scancode_enable ))
+       (portRef clrn (instanceRef reg_KB_Data_Sync ))
+       (portRef prn (instanceRef reg_KB_Data_Sync ))
+       (portRef clrn (instanceRef reg_KB_Clk_Sync ))
+       (portRef prn (instanceRef reg_KB_Clk_Sync ))
+       (portRef clrn (instanceRef reg_KB_Clk_Q2 ))
+       (portRef prn (instanceRef reg_KB_Clk_Q2 ))
+       (portRef clrn (instanceRef reg_KB_Clk_Q1 ))
+       (portRef prn (instanceRef reg_KB_Clk_Q1 ))
+       (portRef clrn (instanceRef reg_shift_data_6_ ))
+       (portRef prn (instanceRef reg_shift_data_6_ ))
+       (portRef clrn (instanceRef reg_shift_data_5_ ))
+       (portRef prn (instanceRef reg_shift_data_5_ ))
+       (portRef clrn (instanceRef reg_shift_data_4_ ))
+       (portRef prn (instanceRef reg_shift_data_4_ ))
+       (portRef clrn (instanceRef reg_shift_data_3_ ))
+       (portRef prn (instanceRef reg_shift_data_3_ ))
+       (portRef clrn (instanceRef reg_shift_data_2_ ))
+       (portRef prn (instanceRef reg_shift_data_2_ ))
+       (portRef clrn (instanceRef reg_shift_data_1_ ))
+       (portRef prn (instanceRef reg_shift_data_1_ ))
+       (portRef clrn (instanceRef reg_shift_data_0_ ))
+       (portRef prn (instanceRef reg_shift_data_0_ ))
+       (portRef prn (instanceRef modgen_counter_counter_reg_q_3_ ))
+       (portRef prn (instanceRef modgen_counter_counter_reg_q_2_ ))
+       (portRef prn (instanceRef modgen_counter_counter_reg_q_1_ ))
+       (portRef prn (instanceRef modgen_counter_counter_reg_q_0_ ))
+       (portRef clrn (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_9_ ))
+       (portRef prn (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_9_ ))
+       (portRef clrn (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_8_ ))
+       (portRef prn (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_8_ ))
+       (portRef clrn (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_7_ ))
+       (portRef prn (instanceRef keyboard_decoder_sr_tap_0_keyboard_decoder_sr_tap_0_shiftregister_with_taps_1_3_1_sr_tap_0_reg_shift_data_7_ ))))))))
+ (design keyboard_decoder (cellRef keyboard_decoder (libraryRef flappy_lib ))))

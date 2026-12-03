@@ -1,0 +1,29 @@
+# Info: [9569]: Logging project transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav/pixel_resolver_behav/precision.log
+# Info: [9569]: Logging suppressed messages transcript to file /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav/pixel_resolver_behav/precision.log.suppressed
+# Info: [9552]: Activated implementation pixel_resolver_behav in project /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav/pixel_resolver_behav.psp.
+# Info: [20026]: MultiProc: Precision will use a maximum of 20 logical processors.
+# Info: [15302]: Setting up the design to use synthesis library "cycloneive.syn"
+# Info: [585]: The global max fanout is currently set to 1000 for Intel FPGA - Cyclone IV E.
+# Info: [15328]: Setting Part to: "EP4CE115F29C7".
+# Info: [15329]: Setting Process to: "7".
+# Info: [3052]: Decompressing file : /sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive.syn in /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav/pixel_resolver_behav/synlib.
+# Info: [3022]: Reading file: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav/pixel_resolver_behav/synlib/cycloneive.syn.
+# Info: [645]: Loading library initialization file /sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/userware/yeager_rename.tcl
+# Info: [40000]: vhdlorder, Release 2021a.12
+# Info: [40000]: Files sorted successfully.
+# Info: [40000]: hdl-analyze, Release RTLC-Precision 2021a.12
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_lnsim_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_lpm_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_mf_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/altera_primitives_components.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_atoms.vhd" ...
+# Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_components.vhd" ...
+# Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd" ...
+# Error: [42512]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 345: Use of undeclared identifier 'hcount'
+# Error: [42549]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 345: Either Type mismatch or no visible function for this case
+# Error: [40008]: HDL analysis failed.
+# Error: [7502]: Can not run place_and_route.
+# Info: HDL Designer Synthesis run finished
+source /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/pixel_resolver_behav/hds/precision.tcl
+# COMMAND: exit -force
+# Warning: [9526]: Discarded unsaved work in implementation pixel_resolver_behav.

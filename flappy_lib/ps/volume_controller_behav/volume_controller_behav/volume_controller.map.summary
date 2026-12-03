@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Tue Dec  1 14:08:01 2026
+Quartus Prime Version : 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+Revision Name : volume_controller
+Top-level Entity Name : volume_controller
+Family : Cyclone IV E
+Total logic elements : 631
+    Total combinational functions : 627
+    Dedicated logic registers : 12
+Total registers : 12
+Total pins : 56
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 7
+Total PLLs : 0

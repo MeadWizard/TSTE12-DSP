@@ -67,12 +67,16 @@ BEGIN
   
   -- Apply gain depending on the active audio channel
   scaled_amplitude <= (to_integer(signed(ADC_amplitude_in)) * left_gain)/25 when ADC_channel_in = '0' -- / 25 
-      else (to_integer(signed(ADC_amplitude_in)) * right_gain)/25; -- /25
+     else (to_integer(signed(ADC_amplitude_in)) * right_gain)/25; -- /25
   
   volume_out  <= std_logic_vector(to_unsigned(volume_level, 4));
   balance_out <= std_logic_vector(to_unsigned(balance_level, 4));
   
   ADC_channel_out <= ADC_channel_in;
+  
+  --ADC_amplitude_out <= ADC_amplitude_in;
+  
+  
   ADC_amplitude_out <= std_logic_vector(to_signed(2**19-1, 20)) when scaled_amplitude > 2**19-1 else
     std_logic_vector(to_signed(-2**19, 20)) when scaled_amplitude < -2**19 
     else std_logic_vector(to_signed(scaled_amplitude, 20));

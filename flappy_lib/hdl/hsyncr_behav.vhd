@@ -14,10 +14,10 @@ USE ieee.numeric_std.all;
 ENTITY hsyncr IS
    PORT( 
       hcnt        : IN     UNSIGNED (11 DOWNTO 0);
-      clk65M      : IN     std_logic;
       reset_n     : IN     std_logic;
       hblank      : OUT    std_logic;
-      vga_hsync_n : OUT    std_logic
+      vga_hsync_n : OUT    std_logic;
+      clk65M      : IN     std_logic
    );
 
 -- Declarations

@@ -22,7 +22,7 @@ model (Symbol
 commonDM (CommonDM
 ldm (LogicalDM
 ordering 1
-suid 49,0
+suid 65,0
 usingSuid 1
 emptyRow *1 (LEmptyRow
 )
@@ -69,11 +69,11 @@ decl (Decl
 n "vga_b"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 4
-suid 42,0
+o 3
+suid 58,0
 )
 )
-uid 619,0
+uid 777,0
 )
 *15 (LogPort
 port (LogicalPort
@@ -81,11 +81,11 @@ lang 11
 decl (Decl
 n "vga_blank_n"
 t "std_logic"
-o 6
-suid 43,0
+o 5
+suid 59,0
 )
 )
-uid 621,0
+uid 779,0
 )
 *16 (LogPort
 port (LogicalPort
@@ -95,11 +95,11 @@ decl (Decl
 n "vga_g"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 3
-suid 44,0
+o 2
+suid 60,0
 )
 )
-uid 623,0
+uid 781,0
 )
 *17 (LogPort
 port (LogicalPort
@@ -109,11 +109,11 @@ decl (Decl
 n "vga_r"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 5
-suid 45,0
+o 4
+suid 61,0
 )
 )
-uid 625,0
+uid 783,0
 )
 *18 (LogPort
 port (LogicalPort
@@ -122,11 +122,11 @@ decl (Decl
 n "vga_rgb"
 t "std_logic_vector"
 b "(23 DOWNTO 0)"
-o 8
-suid 46,0
+o 7
+suid 62,0
 )
 )
-uid 627,0
+uid 785,0
 )
 *19 (LogPort
 port (LogicalPort
@@ -135,11 +135,11 @@ m 1
 decl (Decl
 n "vga_sync"
 t "std_logic"
-o 7
-suid 47,0
+o 6
+suid 63,0
 )
 )
-uid 629,0
+uid 787,0
 )
 *20 (LogPort
 port (LogicalPort
@@ -147,11 +147,11 @@ lang 11
 decl (Decl
 n "clk65M"
 t "std_logic"
-o 1
-suid 48,0
+o 8
+suid 64,0
 )
 )
-uid 631,0
+uid 789,0
 )
 *21 (LogPort
 port (LogicalPort
@@ -159,11 +159,11 @@ lang 11
 decl (Decl
 n "reset_n"
 t "std_logic"
-o 2
-suid 49,0
+o 1
+suid 65,0
 )
 )
-uid 633,0
+uid 791,0
 )
 ]
 )
@@ -219,49 +219,49 @@ uid 71,0
 litem &14
 pos 0
 dimension 20
-uid 620,0
+uid 778,0
 )
 *28 (MRCItem
 litem &15
 pos 1
 dimension 20
-uid 622,0
+uid 780,0
 )
 *29 (MRCItem
 litem &16
 pos 2
 dimension 20
-uid 624,0
+uid 782,0
 )
 *30 (MRCItem
 litem &17
 pos 3
 dimension 20
-uid 626,0
+uid 784,0
 )
 *31 (MRCItem
 litem &18
 pos 4
 dimension 20
-uid 628,0
+uid 786,0
 )
 *32 (MRCItem
 litem &19
 pos 5
 dimension 20
-uid 630,0
+uid 788,0
 )
 *33 (MRCItem
 litem &20
 pos 6
 dimension 20
-uid 632,0
+uid 790,0
 )
 *34 (MRCItem
 litem &21
 pos 7
 dimension 20
-uid 634,0
+uid 792,0
 )
 ]
 )
@@ -532,19 +532,19 @@ value "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hds/vga_gen"
 )
 (vvPair
 variable "date"
-value "11/26/26"
+value "12/07/26"
 )
 (vvPair
 variable "day"
-value "Thu"
+value "Mon"
 )
 (vvPair
 variable "day_long"
-value "Thursday"
+value "Monday"
 )
 (vvPair
 variable "dd"
-value "26"
+value "07"
 )
 (vvPair
 variable "entity_name"
@@ -572,7 +572,7 @@ value "simel521"
 )
 (vvPair
 variable "graphical_source_date"
-value "11/26/26"
+value "12/07/26"
 )
 (vvPair
 variable "graphical_source_group"
@@ -580,11 +580,11 @@ value "student-liu.se"
 )
 (vvPair
 variable "graphical_source_host"
-value "muxen1-113.ad.liu.se"
+value "muxen2-102.ad.liu.se"
 )
 (vvPair
 variable "graphical_source_time"
-value "10:11:05"
+value "16:31:53"
 )
 (vvPair
 variable "group"
@@ -592,7 +592,7 @@ value "student-liu.se"
 )
 (vvPair
 variable "host"
-value "muxen1-113.ad.liu.se"
+value "muxen2-102.ad.liu.se"
 )
 (vvPair
 variable "language"
@@ -616,7 +616,7 @@ value "$HDS_PROJECT_DIR/flappy_lib/questasim"
 )
 (vvPair
 variable "mm"
-value "11"
+value "12"
 )
 (vvPair
 variable "module_name"
@@ -624,11 +624,11 @@ value "vga_gen"
 )
 (vvPair
 variable "month"
-value "Nov"
+value "Dec"
 )
 (vvPair
 variable "month_long"
-value "November"
+value "December"
 )
 (vvPair
 variable "p"
@@ -696,7 +696,7 @@ value "interface"
 )
 (vvPair
 variable "time"
-value "10:11:05"
+value "16:31:53"
 )
 (vvPair
 variable "unit"
@@ -731,10 +731,10 @@ optionalChildren [
 uid 8,0
 optionalChildren [
 *68 (CptPort
-uid 579,0
+uid 737,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 580,0
+uid 738,0
 ro 90
 va (VaSet
 vasetType 1
@@ -743,11 +743,11 @@ fg "0,65535,0"
 xt "23000,10625,23750,11375"
 )
 tg (CPTG
-uid 581,0
+uid 739,0
 ps "CptPortTextPlaceStrategy"
 stg "RightVerticalLayoutStrategy"
 f (Text
-uid 582,0
+uid 740,0
 va (VaSet
 font "courier,8,0"
 )
@@ -759,11 +759,11 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 583,0
+uid 741,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,4500,70500,5400"
+xt "44000,3600,70500,4500"
 st "vga_b       : OUT    std_logic_vector (7 DOWNTO 0) ;
 "
 )
@@ -774,16 +774,16 @@ decl (Decl
 n "vga_b"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 4
-suid 42,0
+o 3
+suid 58,0
 )
 )
 )
 *69 (CptPort
-uid 584,0
+uid 742,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 585,0
+uid 743,0
 ro 90
 va (VaSet
 vasetType 1
@@ -792,11 +792,11 @@ fg "0,65535,0"
 xt "14250,12625,15000,13375"
 )
 tg (CPTG
-uid 586,0
+uid 744,0
 ps "CptPortTextPlaceStrategy"
 stg "VerticalLayoutStrategy"
 f (Text
-uid 587,0
+uid 745,0
 va (VaSet
 font "courier,8,0"
 )
@@ -807,11 +807,11 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 588,0
+uid 746,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,6300,61000,7200"
+xt "44000,5400,61000,6300"
 st "vga_blank_n : IN     std_logic  ;
 "
 )
@@ -820,16 +820,16 @@ lang 11
 decl (Decl
 n "vga_blank_n"
 t "std_logic"
-o 6
-suid 43,0
+o 5
+suid 59,0
 )
 )
 )
 *70 (CptPort
-uid 589,0
+uid 747,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 590,0
+uid 748,0
 ro 90
 va (VaSet
 vasetType 1
@@ -838,11 +838,11 @@ fg "0,65535,0"
 xt "23000,8625,23750,9375"
 )
 tg (CPTG
-uid 591,0
+uid 749,0
 ps "CptPortTextPlaceStrategy"
 stg "RightVerticalLayoutStrategy"
 f (Text
-uid 592,0
+uid 750,0
 va (VaSet
 font "courier,8,0"
 )
@@ -854,11 +854,11 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 593,0
+uid 751,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,3600,70500,4500"
+xt "44000,2700,70500,3600"
 st "vga_g       : OUT    std_logic_vector (7 DOWNTO 0) ;
 "
 )
@@ -869,16 +869,16 @@ decl (Decl
 n "vga_g"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 3
-suid 44,0
+o 2
+suid 60,0
 )
 )
 )
 *71 (CptPort
-uid 594,0
+uid 752,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 595,0
+uid 753,0
 ro 90
 va (VaSet
 vasetType 1
@@ -887,11 +887,11 @@ fg "0,65535,0"
 xt "23000,12625,23750,13375"
 )
 tg (CPTG
-uid 596,0
+uid 754,0
 ps "CptPortTextPlaceStrategy"
 stg "RightVerticalLayoutStrategy"
 f (Text
-uid 597,0
+uid 755,0
 va (VaSet
 font "courier,8,0"
 )
@@ -903,11 +903,11 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 598,0
+uid 756,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,5400,70500,6300"
+xt "44000,4500,70500,5400"
 st "vga_r       : OUT    std_logic_vector (7 DOWNTO 0) ;
 "
 )
@@ -918,16 +918,16 @@ decl (Decl
 n "vga_r"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 5
-suid 45,0
+o 4
+suid 61,0
 )
 )
 )
 *72 (CptPort
-uid 599,0
+uid 757,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 600,0
+uid 758,0
 va (VaSet
 vasetType 1
 fg "0,65535,0"
@@ -935,11 +935,11 @@ fg "0,65535,0"
 xt "17625,16000,18375,16750"
 )
 tg (CPTG
-uid 601,0
+uid 759,0
 ps "CptPortTextPlaceStrategy"
 stg "VerticalLayoutStrategy"
 f (Text
-uid 602,0
+uid 760,0
 ro 270
 va (VaSet
 font "courier,8,0"
@@ -951,12 +951,12 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 603,0
+uid 761,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,8100,70000,9000"
-st "vga_rgb     : IN     std_logic_vector (23 DOWNTO 0)
+xt "44000,7200,71000,8100"
+st "vga_rgb     : IN     std_logic_vector (23 DOWNTO 0) ;
 "
 )
 thePort (LogicalPort
@@ -965,16 +965,16 @@ decl (Decl
 n "vga_rgb"
 t "std_logic_vector"
 b "(23 DOWNTO 0)"
-o 8
-suid 46,0
+o 7
+suid 62,0
 )
 )
 )
 *73 (CptPort
-uid 604,0
+uid 762,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 605,0
+uid 763,0
 ro 90
 va (VaSet
 vasetType 1
@@ -983,11 +983,11 @@ fg "0,65535,0"
 xt "23000,14625,23750,15375"
 )
 tg (CPTG
-uid 606,0
+uid 764,0
 ps "CptPortTextPlaceStrategy"
 stg "RightVerticalLayoutStrategy"
 f (Text
-uid 607,0
+uid 765,0
 va (VaSet
 font "courier,8,0"
 )
@@ -999,11 +999,11 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 608,0
+uid 766,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,7200,61000,8100"
+xt "44000,6300,61000,7200"
 st "vga_sync    : OUT    std_logic  ;
 "
 )
@@ -1013,16 +1013,16 @@ m 1
 decl (Decl
 n "vga_sync"
 t "std_logic"
-o 7
-suid 47,0
+o 6
+suid 63,0
 )
 )
 )
 *74 (CptPort
-uid 609,0
+uid 767,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 610,0
+uid 768,0
 ro 90
 va (VaSet
 vasetType 1
@@ -1031,11 +1031,11 @@ fg "0,65535,0"
 xt "14250,13625,15000,14375"
 )
 tg (CPTG
-uid 611,0
+uid 769,0
 ps "CptPortTextPlaceStrategy"
 stg "VerticalLayoutStrategy"
 f (Text
-uid 612,0
+uid 770,0
 va (VaSet
 font "courier,8,0"
 )
@@ -1046,12 +1046,12 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 613,0
+uid 771,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,1800,61000,2700"
-st "clk65M      : IN     std_logic  ;
+xt "44000,8100,60000,9000"
+st "clk65M      : IN     std_logic 
 "
 )
 thePort (LogicalPort
@@ -1059,16 +1059,16 @@ lang 11
 decl (Decl
 n "clk65M"
 t "std_logic"
-o 1
-suid 48,0
+o 8
+suid 64,0
 )
 )
 )
 *75 (CptPort
-uid 614,0
+uid 772,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 615,0
+uid 773,0
 ro 90
 va (VaSet
 vasetType 1
@@ -1077,11 +1077,11 @@ fg "0,65535,0"
 xt "14250,14625,15000,15375"
 )
 tg (CPTG
-uid 616,0
+uid 774,0
 ps "CptPortTextPlaceStrategy"
 stg "VerticalLayoutStrategy"
 f (Text
-uid 617,0
+uid 775,0
 va (VaSet
 font "courier,8,0"
 )
@@ -1092,11 +1092,11 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 618,0
+uid 776,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,2700,61000,3600"
+xt "44000,1800,61000,2700"
 st "reset_n     : IN     std_logic  ;
 "
 )
@@ -1105,8 +1105,8 @@ lang 11
 decl (Decl
 n "reset_n"
 t "std_logic"
-o 2
-suid 49,0
+o 1
+suid 65,0
 )
 )
 )
@@ -1819,6 +1819,6 @@ xt "42000,0,42000,0"
 tm "SyDeclarativeTextMgr"
 )
 )
-lastUid 634,0
+lastUid 792,0
 activeModelName "Symbol:CDM"
 )

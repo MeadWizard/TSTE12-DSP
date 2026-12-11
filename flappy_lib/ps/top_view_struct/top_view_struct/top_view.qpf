@@ -19,12 +19,12 @@
 #
 # Quartus Prime
 # Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
-# Date created = 16:47:50  December 01, 2026
+# Date created = 12:14:09  December 11, 2026
 #
 # -------------------------------------------------------------------------- #
 
 QUARTUS_VERSION = "23.1"
-DATE = "16:47:50  December 01, 2026"
+DATE = "12:14:09  December 11, 2026"
 
 # Revisions
 

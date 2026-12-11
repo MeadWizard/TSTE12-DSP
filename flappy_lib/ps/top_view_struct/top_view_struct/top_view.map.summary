@@ -1,12 +1,12 @@
-Analysis & Synthesis Status : Successful - Tue Dec  1 16:47:55 2026
+Analysis & Synthesis Status : Successful - Fri Dec 11 12:14:15 2026
 Quartus Prime Version : 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
 Revision Name : top_view
 Top-level Entity Name : top_view
 Family : Cyclone IV E
-Total logic elements : 1,250
-    Total combinational functions : 1,161
-    Dedicated logic registers : 264
-Total registers : 264
+Total logic elements : 2,457
+    Total combinational functions : 2,338
+    Dedicated logic registers : 463
+Total registers : 463
 Total pins : 59
 Total virtual pins : 0
 Total memory bits : 0

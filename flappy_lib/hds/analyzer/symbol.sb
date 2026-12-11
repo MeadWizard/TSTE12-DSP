@@ -533,7 +533,7 @@ value "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hds/analyzer"
 )
 (vvPair
 variable "date"
-value "12/01/26"
+value "12/08/26"
 )
 (vvPair
 variable "day"
@@ -545,7 +545,7 @@ value "Tuesday"
 )
 (vvPair
 variable "dd"
-value "01"
+value "08"
 )
 (vvPair
 variable "entity_name"
@@ -573,7 +573,7 @@ value "jesan804"
 )
 (vvPair
 variable "graphical_source_date"
-value "12/01/26"
+value "12/08/26"
 )
 (vvPair
 variable "graphical_source_group"
@@ -581,11 +581,11 @@ value "student-liu.se"
 )
 (vvPair
 variable "graphical_source_host"
-value "muxen1-101.ad.liu.se"
+value "muxen1-103.ad.liu.se"
 )
 (vvPair
 variable "graphical_source_time"
-value "16:06:01"
+value "14:30:11"
 )
 (vvPair
 variable "group"
@@ -593,7 +593,7 @@ value "student-liu.se"
 )
 (vvPair
 variable "host"
-value "muxen1-101.ad.liu.se"
+value "muxen1-103.ad.liu.se"
 )
 (vvPair
 variable "language"
@@ -697,7 +697,7 @@ value "symbol"
 )
 (vvPair
 variable "time"
-value "16:06:01"
+value "14:30:11"
 )
 (vvPair
 variable "unit"
@@ -1813,6 +1813,6 @@ xt "42000,0,42000,0"
 tm "SyDeclarativeTextMgr"
 )
 )
-lastUid 299,0
+lastUid 322,0
 activeModelName "Symbol"
 )

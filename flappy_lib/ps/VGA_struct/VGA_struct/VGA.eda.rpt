@@ -1,5 +1,5 @@
 EDA Netlist Writer report for VGA
-Mon Nov 30 16:38:29 2026
+Mon Dec  7 18:16:06 2026
 Quartus Prime Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
 
 
@@ -37,7 +37,7 @@ https://fpgasoftware.intel.com/eula.
 +-------------------------------------------------------------------+
 ; EDA Netlist Writer Summary                                        ;
 +---------------------------+---------------------------------------+
-; EDA Netlist Writer Status ; Successful - Mon Nov 30 16:38:29 2026 ;
+; EDA Netlist Writer Status ; Successful - Mon Dec  7 18:16:06 2026 ;
 ; Revision Name             ; VGA                                   ;
 ; Top-level Entity Name     ; VGA                                   ;
 ; Family                    ; Cyclone IV E                          ;
@@ -81,7 +81,7 @@ https://fpgasoftware.intel.com/eula.
 Info: *******************************************************************
 Info: Running Quartus Prime EDA Netlist Writer
     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
-    Info: Processing started: Mon Nov 30 16:38:28 2026
+    Info: Processing started: Mon Dec  7 18:16:06 2026
 Info: Command: quartus_eda --read_settings_files=on --write_settings_files=off VGA -c VGA
 Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
@@ -97,9 +97,9 @@ Info (204019): Generated file VGA.vho in folder "/courses/TSTE12/proj/projgrp02/
 Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
 Info (22678): An alias for the "ModelSim (VHDL)" simulation tool has been found. Updating the tool name to "QuestaSim (VHDL)".
 Info: Quartus Prime EDA Netlist Writer was successful. 0 errors, 1 warning
-    Info: Peak virtual memory: 654 megabytes
-    Info: Processing ended: Mon Nov 30 16:38:29 2026
-    Info: Elapsed time: 00:00:01
+    Info: Peak virtual memory: 648 megabytes
+    Info: Processing ended: Mon Dec  7 18:16:06 2026
+    Info: Elapsed time: 00:00:00
     Info: Total CPU time (on all processors): 00:00:00
 
 

@@ -22,7 +22,7 @@ model (Symbol
 commonDM (CommonDM
 ldm (LogicalDM
 ordering 1
-suid 40,0
+suid 50,0
 usingSuid 1
 emptyRow *1 (LEmptyRow
 )
@@ -67,11 +67,11 @@ lang 11
 decl (Decl
 n "hblank"
 t "std_logic"
-o 5
-suid 36,0
+o 4
+suid 46,0
 )
 )
-uid 585,0
+uid 701,0
 )
 *15 (LogPort
 port (LogicalPort
@@ -79,11 +79,11 @@ lang 11
 decl (Decl
 n "vblank"
 t "std_logic"
-o 4
-suid 37,0
+o 3
+suid 47,0
 )
 )
-uid 587,0
+uid 703,0
 )
 *16 (LogPort
 port (LogicalPort
@@ -92,11 +92,11 @@ m 1
 decl (Decl
 n "vga_blank_n"
 t "std_logic"
-o 3
-suid 38,0
+o 2
+suid 48,0
 )
 )
-uid 589,0
+uid 705,0
 )
 *17 (LogPort
 port (LogicalPort
@@ -104,11 +104,11 @@ lang 11
 decl (Decl
 n "clk65M"
 t "std_logic"
-o 1
-suid 39,0
+o 5
+suid 49,0
 )
 )
-uid 591,0
+uid 707,0
 )
 *18 (LogPort
 port (LogicalPort
@@ -116,11 +116,11 @@ lang 11
 decl (Decl
 n "reset_n"
 t "std_logic"
-o 2
-suid 40,0
+o 1
+suid 50,0
 )
 )
-uid 593,0
+uid 709,0
 )
 ]
 )
@@ -176,31 +176,31 @@ uid 71,0
 litem &14
 pos 0
 dimension 20
-uid 586,0
+uid 702,0
 )
 *25 (MRCItem
 litem &15
 pos 1
 dimension 20
-uid 588,0
+uid 704,0
 )
 *26 (MRCItem
 litem &16
 pos 2
 dimension 20
-uid 590,0
+uid 706,0
 )
 *27 (MRCItem
 litem &17
 pos 3
 dimension 20
-uid 592,0
+uid 708,0
 )
 *28 (MRCItem
 litem &18
 pos 4
 dimension 20
-uid 594,0
+uid 710,0
 )
 ]
 )
@@ -471,19 +471,19 @@ value "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hds/blank_syncr"
 )
 (vvPair
 variable "date"
-value "11/26/26"
+value "12/07/26"
 )
 (vvPair
 variable "day"
-value "Thu"
+value "Mon"
 )
 (vvPair
 variable "day_long"
-value "Thursday"
+value "Monday"
 )
 (vvPair
 variable "dd"
-value "26"
+value "07"
 )
 (vvPair
 variable "entity_name"
@@ -511,7 +511,7 @@ value "simel521"
 )
 (vvPair
 variable "graphical_source_date"
-value "11/26/26"
+value "12/07/26"
 )
 (vvPair
 variable "graphical_source_group"
@@ -519,11 +519,11 @@ value "student-liu.se"
 )
 (vvPair
 variable "graphical_source_host"
-value "muxen1-113.ad.liu.se"
+value "muxen2-102.ad.liu.se"
 )
 (vvPair
 variable "graphical_source_time"
-value "09:57:42"
+value "16:31:52"
 )
 (vvPair
 variable "group"
@@ -531,7 +531,7 @@ value "student-liu.se"
 )
 (vvPair
 variable "host"
-value "muxen1-113.ad.liu.se"
+value "muxen2-102.ad.liu.se"
 )
 (vvPair
 variable "language"
@@ -555,7 +555,7 @@ value "$HDS_PROJECT_DIR/flappy_lib/questasim"
 )
 (vvPair
 variable "mm"
-value "11"
+value "12"
 )
 (vvPair
 variable "module_name"
@@ -563,11 +563,11 @@ value "blank_syncr"
 )
 (vvPair
 variable "month"
-value "Nov"
+value "Dec"
 )
 (vvPair
 variable "month_long"
-value "November"
+value "December"
 )
 (vvPair
 variable "p"
@@ -635,7 +635,7 @@ value "interface"
 )
 (vvPair
 variable "time"
-value "09:57:42"
+value "16:31:52"
 )
 (vvPair
 variable "unit"
@@ -670,10 +670,10 @@ optionalChildren [
 uid 8,0
 optionalChildren [
 *62 (CptPort
-uid 560,0
+uid 676,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 561,0
+uid 677,0
 ro 180
 va (VaSet
 vasetType 1
@@ -682,11 +682,11 @@ fg "0,65535,0"
 xt "15625,5250,16375,6000"
 )
 tg (CPTG
-uid 562,0
+uid 678,0
 ps "CptPortTextPlaceStrategy"
 stg "RightVerticalLayoutStrategy"
 f (Text
-uid 563,0
+uid 679,0
 ro 270
 va (VaSet
 font "courier,8,0"
@@ -699,12 +699,12 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 564,0
+uid 680,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,5400,60000,6300"
-st "hblank      : IN     std_logic 
+xt "44000,4500,61000,5400"
+st "hblank      : IN     std_logic  ;
 "
 )
 thePort (LogicalPort
@@ -712,16 +712,16 @@ lang 11
 decl (Decl
 n "hblank"
 t "std_logic"
-o 5
-suid 36,0
+o 4
+suid 46,0
 )
 )
 )
 *63 (CptPort
-uid 565,0
+uid 681,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 566,0
+uid 682,0
 ro 90
 va (VaSet
 vasetType 1
@@ -730,11 +730,11 @@ fg "0,65535,0"
 xt "14250,9625,15000,10375"
 )
 tg (CPTG
-uid 567,0
+uid 683,0
 ps "CptPortTextPlaceStrategy"
 stg "VerticalLayoutStrategy"
 f (Text
-uid 568,0
+uid 684,0
 va (VaSet
 font "courier,8,0"
 )
@@ -745,11 +745,11 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 569,0
+uid 685,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,4500,61000,5400"
+xt "44000,3600,61000,4500"
 st "vblank      : IN     std_logic  ;
 "
 )
@@ -758,16 +758,16 @@ lang 11
 decl (Decl
 n "vblank"
 t "std_logic"
-o 4
-suid 37,0
+o 3
+suid 47,0
 )
 )
 )
 *64 (CptPort
-uid 570,0
+uid 686,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 571,0
+uid 687,0
 ro 90
 va (VaSet
 vasetType 1
@@ -776,11 +776,11 @@ fg "0,65535,0"
 xt "23000,10625,23750,11375"
 )
 tg (CPTG
-uid 572,0
+uid 688,0
 ps "CptPortTextPlaceStrategy"
 stg "RightVerticalLayoutStrategy"
 f (Text
-uid 573,0
+uid 689,0
 va (VaSet
 font "courier,8,0"
 )
@@ -792,11 +792,11 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 574,0
+uid 690,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,3600,61000,4500"
+xt "44000,2700,61000,3600"
 st "vga_blank_n : OUT    std_logic  ;
 "
 )
@@ -806,16 +806,16 @@ m 1
 decl (Decl
 n "vga_blank_n"
 t "std_logic"
-o 3
-suid 38,0
+o 2
+suid 48,0
 )
 )
 )
 *65 (CptPort
-uid 575,0
+uid 691,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 576,0
+uid 692,0
 ro 90
 va (VaSet
 vasetType 1
@@ -824,11 +824,11 @@ fg "0,65535,0"
 xt "14250,10625,15000,11375"
 )
 tg (CPTG
-uid 577,0
+uid 693,0
 ps "CptPortTextPlaceStrategy"
 stg "VerticalLayoutStrategy"
 f (Text
-uid 578,0
+uid 694,0
 va (VaSet
 font "courier,8,0"
 )
@@ -839,12 +839,12 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 579,0
+uid 695,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,1800,61000,2700"
-st "clk65M      : IN     std_logic  ;
+xt "44000,5400,60000,6300"
+st "clk65M      : IN     std_logic 
 "
 )
 thePort (LogicalPort
@@ -852,16 +852,16 @@ lang 11
 decl (Decl
 n "clk65M"
 t "std_logic"
-o 1
-suid 39,0
+o 5
+suid 49,0
 )
 )
 )
 *66 (CptPort
-uid 580,0
+uid 696,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 581,0
+uid 697,0
 ro 90
 va (VaSet
 vasetType 1
@@ -870,11 +870,11 @@ fg "0,65535,0"
 xt "14250,11625,15000,12375"
 )
 tg (CPTG
-uid 582,0
+uid 698,0
 ps "CptPortTextPlaceStrategy"
 stg "VerticalLayoutStrategy"
 f (Text
-uid 583,0
+uid 699,0
 va (VaSet
 font "courier,8,0"
 )
@@ -885,11 +885,11 @@ tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 584,0
+uid 700,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,2700,61000,3600"
+xt "44000,1800,61000,2700"
 st "reset_n     : IN     std_logic  ;
 "
 )
@@ -898,8 +898,8 @@ lang 11
 decl (Decl
 n "reset_n"
 t "std_logic"
-o 2
-suid 40,0
+o 1
+suid 50,0
 )
 )
 )
@@ -1612,6 +1612,6 @@ xt "42000,0,42000,0"
 tm "SyDeclarativeTextMgr"
 )
 )
-lastUid 594,0
+lastUid 710,0
 activeModelName "Symbol:CDM"
 )

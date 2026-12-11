@@ -133,7 +133,7 @@ inclk[1] => pll1.CLK1
 locked <= locked.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|top_view|dec_21_0:U_9_rtlc2_106_dec_101
+|top_view|dec_21_0:U_9_rtlc2_106_dec_285
 cin => ~NO_FANOUT~
 a[0] => ix54_fadd.DATAA
 a[1] => ix58_fadd.DATAA
@@ -217,56 +217,56 @@ d[15] <= ix102_fadd.COMBOUT
 cout <= <GND>
 
 
-|top_view|mult_8_1:U_10_left_gain_multu7_0
+|top_view|mult_8_3:U_10_left_gain_multu7_0
 a[0] => ix99_fadd.DATAB
 a[0] => ix101_fadd.DATAB
-a[0] => modgen_add_57_ix29_fadd.DATAB
+a[0] => modgen_add_59_ix29_fadd.DATAB
 a[0] => ix37973z49269.DATAD
-a[1] => modgen_add_55_ix22_fadd.DATAB
-a[1] => modgen_add_56_ix22_fadd.DATAB
-a[1] => ix45917z49269.DATAD
-a[1] => ix3050z49269.DATAD
-a[2] => ix3288z49269.DATAD
-a[2] => ix45917z49270.DATAD
-a[2] => ix13281z49269.DATAD
-a[2] => ix3050z49270.DATAD
-a[3] => modgen_add_55_ix32_fadd.DATAB
-a[3] => ix3288z49270.DATAD
-a[3] => ix13281z49270.DATAD
-a[3] => modgen_add_56_ix40877z49269.DATAC
-a[3] => modgen_add_56_ix8328z49269.DATAC
+a[1] => modgen_add_57_ix22_fadd.DATAB
+a[1] => modgen_add_58_ix22_fadd.DATAB
+a[1] => ix13519z49269.DATAD
+a[1] => ix35448z49269.DATAD
+a[2] => ix35686z49269.DATAD
+a[2] => ix13519z49270.DATAD
+a[2] => ix46419z49269.DATAD
+a[2] => ix35448z49270.DATAD
+a[3] => modgen_add_57_ix32_fadd.DATAB
+a[3] => ix35686z49270.DATAD
+a[3] => ix46419z49270.DATAD
+a[3] => modgen_add_58_ix8479z49269.DATAC
+a[3] => modgen_add_58_ix40726z49269.DATAC
 a[4] => ~NO_FANOUT~
 a[5] => ~NO_FANOUT~
 a[6] => ~NO_FANOUT~
 a[7] => ~NO_FANOUT~
-b[0] => modgen_add_56_ix22_fadd.DATAA
-b[0] => ix13281z49270.DATAC
-b[0] => ix3050z49270.DATAC
+b[0] => modgen_add_58_ix22_fadd.DATAA
+b[0] => ix46419z49270.DATAC
+b[0] => ix35448z49270.DATAC
 b[0] => ix37973z49269.DATAC
 b[1] => ix101_fadd.DATAA
-b[1] => ix13281z49269.DATAC
-b[1] => ix3050z49269.DATAC
-b[1] => modgen_add_56_ix40877z49269.DATAB
-b[1] => modgen_add_56_ix8328z49269.DATAB
-b[2] => modgen_add_55_ix22_fadd.DATAA
-b[2] => modgen_add_57_ix29_fadd.DATAA
-b[2] => ix3288z49270.DATAC
-b[2] => ix45917z49270.DATAC
+b[1] => ix46419z49269.DATAC
+b[1] => ix35448z49269.DATAC
+b[1] => modgen_add_58_ix8479z49269.DATAB
+b[1] => modgen_add_58_ix40726z49269.DATAB
+b[2] => modgen_add_57_ix22_fadd.DATAA
+b[2] => modgen_add_59_ix29_fadd.DATAA
+b[2] => ix35686z49270.DATAC
+b[2] => ix13519z49270.DATAC
 b[3] => ix99_fadd.DATAA
-b[3] => modgen_add_55_ix32_fadd.DATAA
-b[3] => ix3288z49269.DATAC
-b[3] => ix45917z49269.DATAC
+b[3] => modgen_add_57_ix32_fadd.DATAA
+b[3] => ix35686z49269.DATAC
+b[3] => ix13519z49269.DATAC
 b[4] => ~NO_FANOUT~
 b[5] => ~NO_FANOUT~
 b[6] => ~NO_FANOUT~
 b[7] => ~NO_FANOUT~
 d[0] <= ix37973z49269.COMBOUT
-d[1] <= modgen_add_56_ix22_fadd.COMBOUT
-d[2] <= modgen_add_57_ix29_fadd.COMBOUT
-d[3] <= modgen_add_57_ix33_fadd.COMBOUT
-d[4] <= modgen_add_57_ix37_fadd.COMBOUT
-d[5] <= modgen_add_57_ix41_fadd.COMBOUT
-d[6] <= modgen_add_57_ix43_fadd.COMBOUT
+d[1] <= modgen_add_58_ix22_fadd.COMBOUT
+d[2] <= modgen_add_59_ix29_fadd.COMBOUT
+d[3] <= modgen_add_59_ix33_fadd.COMBOUT
+d[4] <= modgen_add_59_ix37_fadd.COMBOUT
+d[5] <= modgen_add_59_ix41_fadd.COMBOUT
+d[6] <= modgen_add_59_ix43_fadd.COMBOUT
 d[7] <= <GND>
 
 
@@ -786,6 +786,55 @@ d[18] <= ix131_fadd.COMBOUT
 d[19] <= ix135_fadd.COMBOUT
 d[20] <= ix139_fadd.COMBOUT
 d[21] <= ix141_fadd.COMBOUT
+cout <= <GND>
+
+
+|top_view|inc_7_0:U_6_U_5_rtlc_15048_inc_264
+cin => ~NO_FANOUT~
+a[0] => ix25_fadd.DATAA
+a[1] => ix29_fadd.DATAA
+a[2] => ix33_fadd.DATAA
+a[3] => ix37_fadd.DATAA
+a[4] => ix41_fadd.DATAA
+a[5] => ix45_fadd.DATAA
+a[6] => ix49_fadd.DATAA
+d[0] <= ix25_fadd.COMBOUT
+d[1] <= ix29_fadd.COMBOUT
+d[2] <= ix33_fadd.COMBOUT
+d[3] <= ix37_fadd.COMBOUT
+d[4] <= ix41_fadd.COMBOUT
+d[5] <= ix45_fadd.COMBOUT
+d[6] <= ix49_fadd.COMBOUT
+cout <= ix49_fadd_buf.COMBOUT
+
+
+|top_view|inc_5_0:U_6_U_5_rtlc5_8417_sub_57
+cin => ~NO_FANOUT~
+a[0] => ix18_fadd.DATAA
+a[1] => ix20_fadd.DATAA
+a[2] => ix22_fadd.DATAA
+a[3] => ix24_fadd.DATAA
+a[4] => ix26_fadd.DATAA
+d[0] <= <GND>
+d[1] <= <GND>
+d[2] <= <GND>
+d[3] <= <GND>
+d[4] <= ix26_fadd.COMBOUT
+cout <= <GND>
+
+
+|top_view|inc_5_1:U_6_U_5_rtlc_6252_sub_239
+cin => ~NO_FANOUT~
+a[0] => ix14_fadd.DATAA
+a[1] => ix16_fadd.DATAA
+a[2] => ix20_fadd.DATAA
+a[3] => ix24_fadd.DATAA
+a[4] => ix26_fadd.DATAA
+d[0] <= <GND>
+d[1] <= <GND>
+d[2] <= ix20_fadd.COMBOUT
+d[3] <= ix24_fadd.COMBOUT
+d[4] <= ix26_fadd.COMBOUT
 cout <= <GND>
 
 

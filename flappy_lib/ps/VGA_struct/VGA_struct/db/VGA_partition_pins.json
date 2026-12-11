@@ -196,11 +196,51 @@
 					"strict" : false
 				},
 				{
+					"name" : "balance_setting[3]",
+					"strict" : false
+				},
+				{
+					"name" : "balance_setting[2]",
+					"strict" : false
+				},
+				{
+					"name" : "balance_setting[1]",
+					"strict" : false
+				},
+				{
+					"name" : "balance_setting[0]",
+					"strict" : false
+				},
+				{
 					"name" : "clk65M",
 					"strict" : false
 				},
 				{
 					"name" : "reset_n",
+					"strict" : false
+				},
+				{
+					"name" : "vga_background_magic",
+					"strict" : false
+				},
+				{
+					"name" : "vga_next_background",
+					"strict" : false
+				},
+				{
+					"name" : "volume_setting[3]",
+					"strict" : false
+				},
+				{
+					"name" : "volume_setting[2]",
+					"strict" : false
+				},
+				{
+					"name" : "volume_setting[1]",
+					"strict" : false
+				},
+				{
+					"name" : "volume_setting[0]",
 					"strict" : false
 				}
 			]

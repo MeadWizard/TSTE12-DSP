@@ -6,9 +6,9 @@
 //            CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
 //          PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
 //  
-//  Running on Linux sorho210@muxen1-115.ad.liu.se #1 SMP Sun Nov 29 19:55:47 EST 2026 4.18.0-553.191.1.el8_10.x86_64 x86_64
+//  Running on Linux jesan804@muxen1-103.ad.liu.se #1 SMP Wed Dec 2 15:55:09 EST 2026 4.18.0-553.193.1.el8_10.x86_64 x86_64
 //  
-//  Start time Tue Dec  1 16:47:37 2026
+//  Start time Fri Dec 11 12:13:51 2026
 
 -- Device: Intel FPGA - Cyclone IV E : EP4CE115F29C7 : 7
 -- CTE report summary..
@@ -19,8 +19,8 @@
 
 	Domain                  Clock Name                            Min Period (Freq)             Required Period (Freq)
 	------                  ----------                            -----------------             ----------------------
-	fpga_clk_PS             U_1/altpll_component/clk(0)           31.237 (32.013 MHz)           15.385 (65.000 MHz)
-	fpga_clk_PS             fpga_clk                              40.608 (24.626 MHz)           20.000 (50.000 MHz)
+	fpga_clk_PS             U_1/altpll_component/clk(0)           31.464 (31.782 MHz)           15.385 (65.000 MHz)
+	fpga_clk_PS             fpga_clk                              40.903 (24.448 MHz)           20.000 (50.000 MHz)
 	fpga_clk_PS             ix40034z49270/combout                 0.482 (2074.689 MHz)          20.000 (50.000 MHz)
 
 
@@ -47,25 +47,25 @@ Setup Timing Analysis of U_1/altpll_component/clk(0)
 
 Setup Slack Path Summary
 
-                 Data                                                                                                                                       Data        
-        Setup    Path                                                                                                                                       End   Logic 
-Index   Slack   Delay          Source Clock                  Dest. Clock                        Data Start Pin                        Data End Pin          Edge  Levels
------  -------  ------  ---------------------------  ---------------------------  -------------------------------------------  ---------------------------  ----  ------
-  1    -15.857  31.133  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_10_reg_balance_level(1)/clk                U_0_U_2_reg_reg_right(18)/d  Rise      71
-  2    -15.732  31.008  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_dataa(0)/clk  U_0_U_2_reg_reg_right(18)/d  Rise      71
-  3    -15.611  30.887  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_10_reg_balance_level(2)/clk                U_0_U_2_reg_reg_right(18)/d  Rise      71
-  4    -15.443  30.719  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_10_reg_balance_level(3)/clk                U_0_U_2_reg_reg_right(18)/d  Rise      71
-  5    -15.340  30.616  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_datab(0)/clk  U_0_U_2_reg_reg_right(18)/d  Rise      78
-  6    -15.132  30.408  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_datab(1)/clk  U_0_U_2_reg_reg_right(18)/d  Rise      76
-  7    -15.062  30.338  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_datab(2)/clk  U_0_U_2_reg_reg_right(18)/d  Rise      77
-  8    -14.862  30.138  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_datab(3)/clk  U_0_U_2_reg_reg_right(18)/d  Rise      75
-  9     -8.966  24.242  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_0_U_1_reg_ADC_channel/clk                  U_0_U_2_reg_reg_right(18)/d  Rise      66
- 10      7.359   7.917  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_q(2)_dup_25/clk                          U_6_U_5_reg_vga_rgb(15)/d    Rise      15
+                 Data                                                                                                                                          Data        
+        Setup    Path                                                                                                                                          End   Logic 
+Index   Slack   Delay          Source Clock                  Dest. Clock                        Data Start Pin                          Data End Pin           Edge  Levels
+-----  -------  ------  ---------------------------  ---------------------------  -------------------------------------------  ------------------------------  ----  ------
+  1    -16.084  31.360  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_10_reg_balance_level(1)/clk                U_0_U_2_reg_reg_right(15)/d     Rise      71
+  2    -16.083  31.359  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_dataa(0)/clk  U_0_U_2_reg_reg_right(15)/d     Rise      71
+  3    -16.014  31.290  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_10_reg_balance_level(2)/clk                U_0_U_2_reg_reg_right(15)/d     Rise      71
+  4    -15.734  31.010  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_10_reg_balance_level(3)/clk                U_0_U_2_reg_reg_right(15)/d     Rise      71
+  5    -15.340  30.616  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_datab(0)/clk  U_0_U_2_reg_reg_right(15)/d     Rise      78
+  6    -15.132  30.408  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_datab(1)/clk  U_0_U_2_reg_reg_right(15)/d     Rise      76
+  7    -15.062  30.338  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_datab(2)/clk  U_0_U_2_reg_reg_right(15)/d     Rise      77
+  8    -14.862  30.138  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  reg_pipe_cycloneive_mac_mult_0_datab(3)/clk  U_0_U_2_reg_reg_right(15)/d     Rise      75
+  9     -8.966  24.242  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_0_U_1_reg_ADC_channel/clk                  U_0_U_2_reg_reg_right(15)/d     Rise      66
+ 10      3.094  12.182  U_1/altpll_component/clk(0)  U_1/altpll_component/clk(0)  U_6_U_5_reg_star_field_mem(0)_x_pos(9)/clk   U_6_U_5_reg_star_field_bg(1)/d  Rise      33
 
                   CTE Path Report
 
 
-Critical path #1, (path slack = -15.857):, Logic Levels = 71
+Critical path #1, (path slack = -16.084):, Logic Levels = 71
 
 SOURCE CLOCK: name: U_1/altpll_component/clk(0) period: 15.384615
      Times are relative to the 1st rising edge
@@ -75,221 +75,221 @@ SOURCE CLOCK: name: U_1/altpll_component/clk(0) period: 15.384615
 NAME                                                                   GATE                      DELAY    ARRIVAL DIR  FANOUT LEVEL
 U_10_reg_balance_level(1)/clk                                       dffeas                                0.000   up
 U_10_reg_balance_level(1)/q                                         dffeas                      0.232     0.232   up
-U_10_balance_out(1)                                                 (net)                       0.336                  14     0  
-ix30851z49269/datab                                                 cycloneive_lcell_comb                 0.568   up
-ix30851z49269/combout                                               cycloneive_lcell_comb       0.418     0.986   up
+balance_out(1)                                                      (net)                       0.563                  27     0  
+ix30851z49269/datab                                                 cycloneive_lcell_comb                 0.795   up
+ix30851z49269/combout                                               cycloneive_lcell_comb       0.418     1.213   up
 nx30851z1                                                           (net)                       0.102                   5     1  
-cycloneive_mac_mult_0/dataa(8)                                      cycloneive_mac_mult                   1.088   up
-cycloneive_mac_mult_0/dataout(0)                                    cycloneive_mac_mult         3.193     4.281   up
+cycloneive_mac_mult_0/dataa(4)                                      cycloneive_mac_mult                   1.315   up
+cycloneive_mac_mult_0/dataout(0)                                    cycloneive_mac_mult         3.193     4.508   up
 nx60412z18                                                          (net)                       0.040                   1     2  
-cycloneive_mac_out_1/dataa(0)                                       cycloneive_mac_out                    4.321   up
-cycloneive_mac_out_1/dataout(0)                                     cycloneive_mac_out          0.134     4.455   up
+cycloneive_mac_out_1/dataa(0)                                       cycloneive_mac_out                    4.548   up
+cycloneive_mac_out_1/dataout(0)                                     cycloneive_mac_out          0.134     4.682   up
 U_10_right_gain(0)                                                  (net)                       0.053                   2     3  
-cycloneive_mac_mult_6/datab(0)                                      cycloneive_mac_mult                   4.508   up
-cycloneive_mac_mult_6/dataout(0)                                    cycloneive_mac_mult         2.701     7.209   up
+cycloneive_mac_mult_6/datab(0)                                      cycloneive_mac_mult                   4.735   up
+cycloneive_mac_mult_6/dataout(0)                                    cycloneive_mac_mult         2.701     7.436   up
 nx60418z36                                                          (net)                       0.040                   1     4  
-cycloneive_mac_out_7/dataa(0)                                       cycloneive_mac_out                    7.249   up
-cycloneive_mac_out_7/dataout(1)                                     cycloneive_mac_out          0.134     7.383   up
+cycloneive_mac_out_7/dataa(0)                                       cycloneive_mac_out                    7.476   up
+cycloneive_mac_out_7/dataout(1)                                     cycloneive_mac_out          0.134     7.610   up
 U_10_rtlc1n0_1n1s5(1)                                               (net)                       0.040                   1     5  
-ix9695z49294/datab                                                  cycloneive_lcell_comb                 7.423   up
-ix9695z49294/combout                                                cycloneive_lcell_comb       0.418     7.841   up
+ix9695z49294/datab                                                  cycloneive_lcell_comb                 7.650   up
+ix9695z49294/combout                                                cycloneive_lcell_comb       0.418     8.068   up
 nx9695z26                                                           (net)                       0.053                   2     6  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix69_fadd/dataa    cycloneive_lcell_comb                 7.894   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix69_fadd/cout     cycloneive_lcell_comb       0.586     8.480   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix69_fadd/dataa    cycloneive_lcell_comb                 8.121   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix69_fadd/cout     cycloneive_lcell_comb       0.586     8.707   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx30157z2          (net)                       0.040                   1     7  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix73_fadd/cin      cycloneive_lcell_comb                 8.520   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix73_fadd/cout     cycloneive_lcell_comb       0.176     8.696   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix73_fadd/cin      cycloneive_lcell_comb                 8.747   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix73_fadd/cout     cycloneive_lcell_comb       0.176     8.923   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx64545z2          (net)                       0.040                   1     8  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix77_fadd/cin      cycloneive_lcell_comb                 8.736   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix77_fadd/cout     cycloneive_lcell_comb       0.176     8.912   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix77_fadd/cin      cycloneive_lcell_comb                 8.963   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix77_fadd/cout     cycloneive_lcell_comb       0.176     9.139   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx50196z2          (net)                       0.040                   1     9  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix81_fadd/cin      cycloneive_lcell_comb                 8.952   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix81_fadd/cout     cycloneive_lcell_comb       0.176     9.128   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix81_fadd/cin      cycloneive_lcell_comb                 9.179   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix81_fadd/cout     cycloneive_lcell_comb       0.176     9.355   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx49728z2          (net)                       0.040                   1    10  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix85_fadd/cin      cycloneive_lcell_comb                 9.168   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix85_fadd/cout     cycloneive_lcell_comb       0.176     9.344   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix85_fadd/cin      cycloneive_lcell_comb                 9.395   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix85_fadd/cout     cycloneive_lcell_comb       0.176     9.571   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx18580z2          (net)                       0.040                   1    11  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix89_fadd/cin      cycloneive_lcell_comb                 9.384   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix89_fadd/cout     cycloneive_lcell_comb       0.176     9.560   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix89_fadd/cin      cycloneive_lcell_comb                 9.611   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix89_fadd/cout     cycloneive_lcell_comb       0.176     9.787   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx30625z2          (net)                       0.040                   1    12  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix93_fadd/cin      cycloneive_lcell_comb                 9.600   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix93_fadd/cout     cycloneive_lcell_comb       0.176     9.776   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix93_fadd/cin      cycloneive_lcell_comb                 9.827   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix93_fadd/cout     cycloneive_lcell_comb       0.176    10.003   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx61773z2          (net)                       0.040                   1    13  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix97_fadd/cin      cycloneive_lcell_comb                 9.816   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix97_fadd/cout     cycloneive_lcell_comb       0.176     9.992   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix97_fadd/cin      cycloneive_lcell_comb                10.043   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix97_fadd/cout     cycloneive_lcell_comb       0.176    10.219   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx4805z2           (net)                       0.040                   1    14  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix101_fadd/cin     cycloneive_lcell_comb                10.032   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix101_fadd/cout    cycloneive_lcell_comb       0.176    10.208   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix101_fadd/cin     cycloneive_lcell_comb                10.259   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix101_fadd/cout    cycloneive_lcell_comb       0.176    10.435   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx26343z2          (net)                       0.040                   1    15  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix105_fadd/cin     cycloneive_lcell_comb                10.248   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix105_fadd/cout    cycloneive_lcell_comb       0.176    10.424   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix105_fadd/cin     cycloneive_lcell_comb                10.475   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix105_fadd/cout    cycloneive_lcell_comb       0.176    10.651   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx8045z2           (net)                       0.040                   1    16  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix109_fadd/cin     cycloneive_lcell_comb                10.464   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix109_fadd/cout    cycloneive_lcell_comb       0.176    10.640   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix109_fadd/cin     cycloneive_lcell_comb                10.691   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix109_fadd/cout    cycloneive_lcell_comb       0.176    10.867   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx24376z2          (net)                       0.040                   1    17  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix113_fadd/cin     cycloneive_lcell_comb                10.680   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix113_fadd/cout    cycloneive_lcell_comb       0.176    10.856   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix113_fadd/cin     cycloneive_lcell_comb                10.907   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix113_fadd/cout    cycloneive_lcell_comb       0.176    11.083   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx6772z2           (net)                       0.040                   1    18  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix117_fadd/cin     cycloneive_lcell_comb                10.896   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix117_fadd/cout    cycloneive_lcell_comb       0.176    11.072   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix117_fadd/cin     cycloneive_lcell_comb                11.123   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix117_fadd/cout    cycloneive_lcell_comb       0.176    11.299   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx55977z2          (net)                       0.040                   1    19  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix121_fadd/cin     cycloneive_lcell_comb                11.112   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix121_fadd/cout    cycloneive_lcell_comb       0.176    11.288   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix121_fadd/cin     cycloneive_lcell_comb                11.339   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix121_fadd/cout    cycloneive_lcell_comb       0.176    11.515   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx43947z2          (net)                       0.040                   1    20  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix125_fadd/cin     cycloneive_lcell_comb                11.328   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix125_fadd/cout    cycloneive_lcell_comb       0.176    11.504   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix125_fadd/cin     cycloneive_lcell_comb                11.555   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix125_fadd/cout    cycloneive_lcell_comb       0.176    11.731   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx52737z2          (net)                       0.040                   1    21  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix129_fadd/cin     cycloneive_lcell_comb                11.544   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix129_fadd/cout    cycloneive_lcell_comb       0.176    11.720   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix129_fadd/cin     cycloneive_lcell_comb                11.771   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix129_fadd/cout    cycloneive_lcell_comb       0.176    11.947   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx36406z2          (net)                       0.040                   1    22  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix133_fadd/cin     cycloneive_lcell_comb                11.760   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix133_fadd/cout    cycloneive_lcell_comb       0.176    11.936   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix133_fadd/cin     cycloneive_lcell_comb                11.987   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix133_fadd/cout    cycloneive_lcell_comb       0.176    12.163   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx63518z2          (net)                       0.040                   1    23  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix137_fadd/cin     cycloneive_lcell_comb                11.976   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix137_fadd/cout    cycloneive_lcell_comb       0.176    12.152   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix137_fadd/cin     cycloneive_lcell_comb                12.203   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix137_fadd/cout    cycloneive_lcell_comb       0.176    12.379   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx14313z2          (net)                       0.040                   1    24  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix141_fadd/cin     cycloneive_lcell_comb                12.192   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix141_fadd/combout cycloneive_lcell_comb       0.536    12.728   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix141_fadd/cin     cycloneive_lcell_comb                12.419   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/ix141_fadd/combout cycloneive_lcell_comb       0.536    12.955   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_twosComp_inc27_0i1/nx6235z1           (net)                       0.040                   1    25  
-ix322z49269/datab                                                   cycloneive_lcell_comb                12.768   up
-ix322z49269/combout                                                 cycloneive_lcell_comb       0.418    13.186   up
+ix322z49269/datab                                                   cycloneive_lcell_comb                12.995   up
+ix322z49269/combout                                                 cycloneive_lcell_comb       0.418    13.413   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_valuein1(19)                          (net)                       0.270                  12    26  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd/datab             cycloneive_lcell_comb                13.456   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd/cout              cycloneive_lcell_comb       0.592    14.048   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd/datab             cycloneive_lcell_comb                13.683   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix18_fadd/cout              cycloneive_lcell_comb       0.592    14.275   up
 nx58923z1                                                           (net)                       0.040                   1    27  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd/cin               cycloneive_lcell_comb                14.088   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd/cout              cycloneive_lcell_comb       0.176    14.264   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd/cin               cycloneive_lcell_comb                14.315   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix22_fadd/cout              cycloneive_lcell_comb       0.176    14.491   up
 nx24535z1                                                           (net)                       0.040                   1    28  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd/cin               cycloneive_lcell_comb                14.304   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd/cout              cycloneive_lcell_comb       0.176    14.480   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd/cin               cycloneive_lcell_comb                14.531   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix26_fadd/cout              cycloneive_lcell_comb       0.176    14.707   up
 nx57332z1                                                           (net)                       0.040                   1    29  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd/cin               cycloneive_lcell_comb                14.520   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd/cout              cycloneive_lcell_comb       0.176    14.696   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd/cin               cycloneive_lcell_comb                14.747   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix30_fadd/cout              cycloneive_lcell_comb       0.176    14.923   up
 nx26184z1                                                           (net)                       0.040                   1    30  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix34_fadd/cin               cycloneive_lcell_comb                14.736   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix34_fadd/combout           cycloneive_lcell_comb       0.536    15.272   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix34_fadd/cin               cycloneive_lcell_comb                14.963   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add5_32_ix34_fadd/combout           cycloneive_lcell_comb       0.536    15.499   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_r(1040)                               (net)                       0.040                   1    31  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd/datab             cycloneive_lcell_comb                15.312   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd/cout              cycloneive_lcell_comb       0.592    15.904   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd/datab             cycloneive_lcell_comb                15.539   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd/cout              cycloneive_lcell_comb       0.592    16.131   up
 nx58504z1                                                           (net)                       0.040                   1    32  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf/cin           cycloneive_lcell_comb                15.944   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf/combout       cycloneive_lcell_comb       0.536    16.480   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf/cin           cycloneive_lcell_comb                16.171   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix45_fadd_buf/combout       cycloneive_lcell_comb       0.536    16.707   up
 nx5160z1                                                            (net)                       0.040                   1    33  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd/datab             cycloneive_lcell_comb                16.520   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd/combout           cycloneive_lcell_comb       0.418    16.938   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd/datab             cycloneive_lcell_comb                16.747   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add6_33_ix49_fadd/combout           cycloneive_lcell_comb       0.418    17.165   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_r(1293)                               (net)                       0.040                   1    34  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd/dataa             cycloneive_lcell_comb                16.978   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd/cout              cycloneive_lcell_comb       0.586    17.564   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd/dataa             cycloneive_lcell_comb                17.205   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd/cout              cycloneive_lcell_comb       0.586    17.791   up
 nx1626z1                                                            (net)                       0.040                   1    35  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf/cin           cycloneive_lcell_comb                17.604   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf/combout       cycloneive_lcell_comb       0.536    18.140   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf/cin           cycloneive_lcell_comb                17.831   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix49_fadd_buf/combout       cycloneive_lcell_comb       0.536    18.367   up
 nx61279z1                                                           (net)                       0.040                   1    36  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd/dataa             cycloneive_lcell_comb                18.180   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd/combout           cycloneive_lcell_comb       0.417    18.597   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd/dataa             cycloneive_lcell_comb                18.407   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add7_34_ix53_fadd/combout           cycloneive_lcell_comb       0.417    18.824   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_r(1434)                               (net)                       0.040                   1    37  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd/datab             cycloneive_lcell_comb                18.637   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd/cout              cycloneive_lcell_comb       0.592    19.229   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd/datab             cycloneive_lcell_comb                18.864   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd/cout              cycloneive_lcell_comb       0.592    19.456   up
 nx41185z1                                                           (net)                       0.040                   1    38  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf/cin           cycloneive_lcell_comb                19.269   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf/combout       cycloneive_lcell_comb       0.536    19.805   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf/cin           cycloneive_lcell_comb                19.496   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix59_fadd_buf/combout       cycloneive_lcell_comb       0.536    20.032   up
 nx22168z1                                                           (net)                       0.040                   1    39  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd/datab             cycloneive_lcell_comb                19.845   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd/combout           cycloneive_lcell_comb       0.418    20.263   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd/datab             cycloneive_lcell_comb                20.072   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add8_35_ix63_fadd/combout           cycloneive_lcell_comb       0.418    20.490   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_r(1491)                               (net)                       0.040                   1    40  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd/datab             cycloneive_lcell_comb                20.303   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd/combout           cycloneive_lcell_comb       0.418    20.721   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd/datab             cycloneive_lcell_comb                20.530   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_r_add9_36_ix65_fadd/combout           cycloneive_lcell_comb       0.418    20.948   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_r(1519)                               (net)                       0.563                  23    41  
-ix44140z49297/datac                                                 cycloneive_lcell_comb                21.284   up
-ix44140z49297/combout                                               cycloneive_lcell_comb       0.348    21.632   up
+ix44140z49297/datac                                                 cycloneive_lcell_comb                21.511   up
+ix44140z49297/combout                                               cycloneive_lcell_comb       0.348    21.859   up
 nx44140z25                                                          (net)                       0.040                   1    42  
-ix44140z49296/datac                                                 cycloneive_lcell_comb                21.672   up
-ix44140z49296/combout                                               cycloneive_lcell_comb       0.348    22.020   up
+ix44140z49296/datac                                                 cycloneive_lcell_comb                21.899   up
+ix44140z49296/combout                                               cycloneive_lcell_comb       0.348    22.247   up
 nx44140z24                                                          (net)                       0.040                   1    43  
-ix44140z49295/dataa                                                 cycloneive_lcell_comb                22.060   up
-ix44140z49295/combout                                               cycloneive_lcell_comb       0.417    22.477   up
+ix44140z49295/dataa                                                 cycloneive_lcell_comb                22.287   up
+ix44140z49295/combout                                               cycloneive_lcell_comb       0.417    22.704   up
 nx44140z23                                                          (net)                       0.040                   1    44  
-ix44140z49294/dataa                                                 cycloneive_lcell_comb                22.517   up
-ix44140z49294/combout                                               cycloneive_lcell_comb       0.417    22.934   up
+ix44140z49294/dataa                                                 cycloneive_lcell_comb                22.744   up
+ix44140z49294/combout                                               cycloneive_lcell_comb       0.417    23.161   up
 nx44140z22                                                          (net)                       0.040                   1    45  
-ix44140z49293/dataa                                                 cycloneive_lcell_comb                22.974   up
-ix44140z49293/combout                                               cycloneive_lcell_comb       0.417    23.391   up
+ix44140z49293/dataa                                                 cycloneive_lcell_comb                23.201   up
+ix44140z49293/combout                                               cycloneive_lcell_comb       0.417    23.618   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_i(0)                                  (net)                       0.040                   1    46  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix60_fadd/datab    cycloneive_lcell_comb                23.431   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix60_fadd/cout     cycloneive_lcell_comb       0.592    24.023   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix60_fadd/datab    cycloneive_lcell_comb                23.658   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix60_fadd/cout     cycloneive_lcell_comb       0.592    24.250   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx52761z3          (net)                       0.040                   1    47  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix64_fadd/cin      cycloneive_lcell_comb                24.063   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix64_fadd/cout     cycloneive_lcell_comb       0.176    24.239   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix64_fadd/cin      cycloneive_lcell_comb                24.290   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix64_fadd/cout     cycloneive_lcell_comb       0.176    24.466   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx43923z3          (net)                       0.040                   1    48  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix68_fadd/cin      cycloneive_lcell_comb                24.279   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix68_fadd/cout     cycloneive_lcell_comb       0.176    24.455   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix68_fadd/cin      cycloneive_lcell_comb                24.506   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix68_fadd/cout     cycloneive_lcell_comb       0.176    24.682   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx37944z3          (net)                       0.040                   1    49  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix72_fadd/cin      cycloneive_lcell_comb                24.495   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix72_fadd/cout     cycloneive_lcell_comb       0.176    24.671   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix72_fadd/cin      cycloneive_lcell_comb                24.722   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix72_fadd/cout     cycloneive_lcell_comb       0.176    24.898   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx6796z2           (net)                       0.040                   1    50  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix76_fadd/cin      cycloneive_lcell_comb                24.711   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix76_fadd/cout     cycloneive_lcell_comb       0.176    24.887   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix76_fadd/cin      cycloneive_lcell_comb                24.938   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix76_fadd/cout     cycloneive_lcell_comb       0.176    25.114   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx42409z2          (net)                       0.040                   1    51  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix80_fadd/cin      cycloneive_lcell_comb                24.927   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix80_fadd/cout     cycloneive_lcell_comb       0.176    25.103   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix80_fadd/cin      cycloneive_lcell_comb                25.154   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix80_fadd/cout     cycloneive_lcell_comb       0.176    25.330   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx8021z2           (net)                       0.040                   1    52  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix84_fadd/cin      cycloneive_lcell_comb                25.143   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix84_fadd/cout     cycloneive_lcell_comb       0.176    25.319   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix84_fadd/cin      cycloneive_lcell_comb                25.370   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix84_fadd/cout     cycloneive_lcell_comb       0.176    25.546   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx26367z2          (net)                       0.040                   1    53  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix88_fadd/cin      cycloneive_lcell_comb                25.359   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix88_fadd/cout     cycloneive_lcell_comb       0.176    25.535   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix88_fadd/cin      cycloneive_lcell_comb                25.586   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix88_fadd/cout     cycloneive_lcell_comb       0.176    25.762   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx22838z2          (net)                       0.040                   1    54  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix92_fadd/cin      cycloneive_lcell_comb                25.575   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix92_fadd/cout     cycloneive_lcell_comb       0.176    25.751   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix92_fadd/cin      cycloneive_lcell_comb                25.802   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix92_fadd/cout     cycloneive_lcell_comb       0.176    25.978   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx53986z2          (net)                       0.040                   1    55  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix96_fadd/cin      cycloneive_lcell_comb                25.791   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix96_fadd/cout     cycloneive_lcell_comb       0.176    25.967   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix96_fadd/cin      cycloneive_lcell_comb                26.018   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix96_fadd/cout     cycloneive_lcell_comb       0.176    26.194   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx12592z2          (net)                       0.040                   1    56  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix100_fadd/cin     cycloneive_lcell_comb                26.007   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix100_fadd/cout    cycloneive_lcell_comb       0.176    26.183   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix100_fadd/cin     cycloneive_lcell_comb                26.234   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix100_fadd/cout    cycloneive_lcell_comb       0.176    26.410   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx18556z2          (net)                       0.040                   1    57  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix104_fadd/cin     cycloneive_lcell_comb                26.223   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix104_fadd/cout    cycloneive_lcell_comb       0.176    26.399   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix104_fadd/cin     cycloneive_lcell_comb                26.450   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix104_fadd/cout    cycloneive_lcell_comb       0.176    26.626   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx49704z2          (net)                       0.040                   1    58  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix108_fadd/cin     cycloneive_lcell_comb                26.439   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix108_fadd/cout    cycloneive_lcell_comb       0.176    26.615   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix108_fadd/cin     cycloneive_lcell_comb                26.666   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix108_fadd/cout    cycloneive_lcell_comb       0.176    26.842   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx32163z2          (net)                       0.040                   1    59  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix112_fadd/cin     cycloneive_lcell_comb                26.655   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix112_fadd/cout    cycloneive_lcell_comb       0.176    26.831   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix112_fadd/cin     cycloneive_lcell_comb                26.882   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix112_fadd/cout    cycloneive_lcell_comb       0.176    27.058   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx64521z2          (net)                       0.040                   1    60  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix116_fadd/cin     cycloneive_lcell_comb                26.871   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix116_fadd/cout    cycloneive_lcell_comb       0.176    27.047   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix116_fadd/cin     cycloneive_lcell_comb                27.098   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix116_fadd/cout    cycloneive_lcell_comb       0.176    27.274   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx48190z2          (net)                       0.040                   1    61  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix120_fadd/cin     cycloneive_lcell_comb                27.087   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix120_fadd/cout    cycloneive_lcell_comb       0.176    27.263   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix120_fadd/cin     cycloneive_lcell_comb                27.314   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix120_fadd/cout    cycloneive_lcell_comb       0.176    27.490   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx51734z2          (net)                       0.040                   1    62  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix124_fadd/cin     cycloneive_lcell_comb                27.303   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix124_fadd/cout    cycloneive_lcell_comb       0.176    27.479   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix124_fadd/cin     cycloneive_lcell_comb                27.530   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix124_fadd/cout    cycloneive_lcell_comb       0.176    27.706   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx20586z2          (net)                       0.040                   1    63  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix128_fadd/cin     cycloneive_lcell_comb                27.519   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix128_fadd/cout    cycloneive_lcell_comb       0.176    27.695   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix128_fadd/cin     cycloneive_lcell_comb                27.746   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix128_fadd/cout    cycloneive_lcell_comb       0.176    27.922   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx28619z2          (net)                       0.040                   1    64  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix132_fadd/cin     cycloneive_lcell_comb                27.735   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix132_fadd/cout    cycloneive_lcell_comb       0.176    27.911   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix132_fadd/cin     cycloneive_lcell_comb                27.962   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix132_fadd/cout    cycloneive_lcell_comb       0.176    28.138   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx5769z2           (net)                       0.040                   1    65  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix136_fadd/cin     cycloneive_lcell_comb                27.951   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix136_fadd/cout    cycloneive_lcell_comb       0.176    28.127   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix136_fadd/cin     cycloneive_lcell_comb                28.178   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix136_fadd/cout    cycloneive_lcell_comb       0.176    28.354   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx22100z2          (net)                       0.040                   1    66  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix140_fadd/cin     cycloneive_lcell_comb                28.167   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix140_fadd/combout cycloneive_lcell_comb       0.536    28.703   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix140_fadd/cin     cycloneive_lcell_comb                28.394   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/ix140_fadd/combout cycloneive_lcell_comb       0.536    28.930   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_quotient_add27_0i2/nx8231z1           (net)                       0.040                   1    67  
-ix3378z49271/dataa                                                  cycloneive_lcell_comb                28.743   up
-ix3378z49271/combout                                                cycloneive_lcell_comb       0.417    29.160   up
+ix3378z49271/dataa                                                  cycloneive_lcell_comb                28.970   up
+ix3378z49271/combout                                                cycloneive_lcell_comb       0.417    29.387   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_f1(20)                         (net)                       0.040                   1    68  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/ix93_fadd/dataa        cycloneive_lcell_comb                29.200   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/ix93_fadd/cout         cycloneive_lcell_comb       0.586    29.786   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/ix93_fadd/dataa        cycloneive_lcell_comb                29.427   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/ix93_fadd/cout         cycloneive_lcell_comb       0.586    30.013   up
 U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/nx46199z2              (net)                       0.040                   1    69  
-U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/ix95_fadd/cin          cycloneive_lcell_comb                29.826   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/ix95_fadd/combout      cycloneive_lcell_comb       0.536    30.362   up
-U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/d(21)                  (net)                       0.563                  21    70  
-ix46758z49269/datad                                                 cycloneive_lcell_comb                30.925   up
-ix46758z49269/combout                                               cycloneive_lcell_comb       0.155    31.080   up
-nx46758z1                                                           (net)                       0.053                   2    71  
-U_0_U_2_reg_reg_right(18)/d                                         dffeas                               31.133   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/ix95_fadd/cin          cycloneive_lcell_comb                30.053   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/ix95_fadd/combout      cycloneive_lcell_comb       0.536    30.589   up
+U_10_rtlc1n0_divs_1i3_rtlcm_0_out_27_inc28_0/d(21)                  (net)                       0.563                  53    70  
+ix43767z49269/datad                                                 cycloneive_lcell_comb                31.152   up
+ix43767z49269/combout                                               cycloneive_lcell_comb       0.155    31.307   up
+ADC_amplitude_out(15)                                               (net)                       0.053                   2    71  
+U_0_U_2_reg_reg_right(15)/d                                         dffeas                               31.360   up
 
 		Initial edge separation:     15.380
 		Source clock delay:      -    0.563
@@ -299,9 +299,9 @@ U_0_U_2_reg_reg_right(18)/d                                         dffeas      
 		Setup constraint:        -    0.104
 		                        -----------
 		Data required time:          15.276
-		Data arrival time:       -   31.133   ( 85.38% cell delay, 14.62% net delay )
+		Data arrival time:       -   31.360   ( 84.76% cell delay, 15.24% net delay )
 		                        -----------
-		Slack (VIOLATED):           -15.857
+		Slack (VIOLATED):           -16.084
 
 
 

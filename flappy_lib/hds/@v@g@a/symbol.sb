@@ -21,7 +21,7 @@ appVersion "2024.1 Built on 24 Jan 2024 at 18:06:06"
 model (Symbol
 commonDM (CommonDM
 ldm (LogicalDM
-suid 31,0
+suid 40,0
 usingSuid 1
 emptyRow *1 (LEmptyRow
 )
@@ -66,7 +66,7 @@ lang 11
 decl (Decl
 n "reset_n"
 t "std_logic"
-o 4
+o 7
 suid 13,0
 )
 )
@@ -75,55 +75,43 @@ uid 176,0
 *15 (LogPort
 port (LogicalPort
 lang 11
+m 1
 decl (Decl
-n "clk65M"
+n "vga_vsync_n"
 t "std_logic"
-o 3
-suid 12,0
+o 18
+suid 8,0
 )
 )
-uid 174,0
+uid 160,0
 )
 *16 (LogPort
 port (LogicalPort
 lang 11
 m 1
 decl (Decl
-n "vga_vsync_n"
+n "vga_sync"
 t "std_logic"
-o 13
-suid 8,0
+o 17
+suid 7,0
 )
 )
-uid 160,0
+uid 158,0
 )
 *17 (LogPort
 port (LogicalPort
 lang 11
 m 1
 decl (Decl
-n "vga_sync"
-t "std_logic"
-o 12
-suid 7,0
-)
-)
-uid 158,0
-)
-*18 (LogPort
-port (LogicalPort
-lang 11
-m 1
-decl (Decl
 n "vga_clk"
 t "std_logic"
-o 8
+o 13
 suid 5,0
 )
 )
 uid 154,0
 )
-*19 (LogPort
+*18 (LogPort
 port (LogicalPort
 lang 11
 m 1
@@ -131,13 +119,13 @@ decl (Decl
 n "vga_g"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 9
+o 14
 suid 3,0
 )
 )
 uid 152,0
 )
-*20 (LogPort
+*19 (LogPort
 port (LogicalPort
 lang 11
 m 1
@@ -145,13 +133,13 @@ decl (Decl
 n "vga_b"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 6
+o 11
 suid 2,0
 )
 )
 uid 150,0
 )
-*21 (LogPort
+*20 (LogPort
 port (LogicalPort
 lang 11
 m 1
@@ -159,76 +147,151 @@ decl (Decl
 n "vga_r"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 11
+o 16
 suid 1,0
 )
 )
 uid 148,0
 )
-*22 (LogPort
+*21 (LogPort
 port (LogicalPort
 lang 11
 m 1
 decl (Decl
 n "vga_hsync_n"
 t "std_logic"
-o 10
+o 15
 suid 10,0
 )
 )
 uid 162,0
 )
-*23 (LogPort
+*22 (LogPort
 port (LogicalPort
 lang 11
 m 1
 decl (Decl
 n "vga_blank_n"
 t "std_logic"
-o 7
+o 12
 suid 6,0
 )
 )
 uid 156,0
 )
-*24 (LogPort
+*23 (LogPort
 port (LogicalPort
 lang 11
 decl (Decl
 n "average_volume_left"
 t "std_logic_vector"
-b "(9 DOWNTO 0)"
+b "(19 DOWNTO 0)"
 o 1
 suid 28,0
 )
 )
 uid 222,0
 )
-*25 (LogPort
+*24 (LogPort
 port (LogicalPort
 lang 11
 decl (Decl
 n "average_volume_right"
 t "std_logic_vector"
-b "(9 DOWNTO 0)"
+b "(19 DOWNTO 0)"
 o 2
 suid 29,0
 )
 )
 uid 224,0
 )
-*26 (LogPort
+*25 (LogPort
 port (LogicalPort
 lang 11
 decl (Decl
 n "volume_setting"
 t "std_logic_vector"
 b "(3 DOWNTO 0)"
-o 5
+o 10
 suid 31,0
 )
 )
 uid 250,0
+)
+*26 (LogPort
+port (LogicalPort
+lang 11
+decl (Decl
+n "balance_setting"
+t "std_logic_vector"
+b "(3 DOWNTO 0)"
+o 3
+suid 32,0
+)
+)
+uid 330,0
+)
+*27 (LogPort
+port (LogicalPort
+lang 11
+decl (Decl
+n "clk65M"
+t "std_logic"
+o 4
+suid 35,0
+)
+)
+uid 409,0
+)
+*28 (LogPort
+port (LogicalPort
+lang 11
+decl (Decl
+n "vga_next_background"
+t "std_logic"
+o 9
+suid 36,0
+)
+)
+uid 448,0
+)
+*29 (LogPort
+port (LogicalPort
+lang 11
+decl (Decl
+n "vga_background_magic"
+t "std_logic"
+o 8
+suid 37,0
+)
+)
+uid 450,0
+)
+*30 (LogPort
+port (LogicalPort
+lang 11
+decl (Decl
+n "peak_left"
+t "std_logic_vector"
+b "(19 DOWNTO 0)"
+o 5
+suid 39,0
+)
+)
+uid 498,0
+)
+*31 (LogPort
+port (LogicalPort
+lang 11
+decl (Decl
+n "peak_right"
+t "std_logic_vector"
+b "(19 DOWNTO 0)"
+o 6
+suid 40,0
+)
+)
+uid 500,0
 )
 ]
 )
@@ -237,7 +300,7 @@ displayShortBounds 1
 editShortBounds 1
 uid 66,0
 optionalChildren [
-*27 (Sheet
+*32 (Sheet
 sheetRow (SheetRow
 headerVa (MVa
 cellColor "49152,49152,49152"
@@ -254,109 +317,139 @@ cellColor "39936,56832,65280"
 fontColor "0,0,0"
 font "courier,10,0"
 )
-emptyMRCItem *28 (MRCItem
+emptyMRCItem *33 (MRCItem
 litem &1
-pos 12
+pos 18
 dimension 20
 )
 uid 68,0
 optionalChildren [
-*29 (MRCItem
+*34 (MRCItem
 litem &2
 pos 0
 dimension 20
 uid 69,0
 )
-*30 (MRCItem
+*35 (MRCItem
 litem &3
 pos 1
 dimension 23
 uid 70,0
 )
-*31 (MRCItem
+*36 (MRCItem
 litem &4
 pos 2
 hidden 1
 dimension 20
 uid 71,0
 )
-*32 (MRCItem
+*37 (MRCItem
 litem &14
-pos 9
+pos 8
 dimension 20
 uid 177,0
 )
-*33 (MRCItem
+*38 (MRCItem
 litem &15
-pos 8
-dimension 20
-uid 175,0
-)
-*34 (MRCItem
-litem &16
 pos 6
 dimension 20
 uid 161,0
 )
-*35 (MRCItem
-litem &17
+*39 (MRCItem
+litem &16
 pos 5
 dimension 20
 uid 159,0
 )
-*36 (MRCItem
-litem &18
+*40 (MRCItem
+litem &17
 pos 3
 dimension 20
 uid 155,0
 )
-*37 (MRCItem
-litem &19
+*41 (MRCItem
+litem &18
 pos 2
 dimension 20
 uid 153,0
 )
-*38 (MRCItem
-litem &20
+*42 (MRCItem
+litem &19
 pos 1
 dimension 20
 uid 151,0
 )
-*39 (MRCItem
-litem &21
+*43 (MRCItem
+litem &20
 pos 0
 dimension 20
 uid 149,0
 )
-*40 (MRCItem
-litem &22
+*44 (MRCItem
+litem &21
 pos 7
 dimension 20
 uid 163,0
 )
-*41 (MRCItem
-litem &23
+*45 (MRCItem
+litem &22
 pos 4
 dimension 20
 uid 157,0
 )
-*42 (MRCItem
-litem &24
-pos 10
+*46 (MRCItem
+litem &23
+pos 9
 dimension 20
 uid 223,0
 )
-*43 (MRCItem
-litem &25
-pos 11
+*47 (MRCItem
+litem &24
+pos 10
 dimension 20
 uid 225,0
 )
-*44 (MRCItem
+*48 (MRCItem
+litem &25
+pos 11
+dimension 20
+uid 249,0
+)
+*49 (MRCItem
 litem &26
 pos 12
 dimension 20
-uid 249,0
+uid 331,0
+)
+*50 (MRCItem
+litem &27
+pos 13
+dimension 20
+uid 408,0
+)
+*51 (MRCItem
+litem &28
+pos 14
+dimension 20
+uid 449,0
+)
+*52 (MRCItem
+litem &29
+pos 15
+dimension 20
+uid 451,0
+)
+*53 (MRCItem
+litem &30
+pos 16
+dimension 20
+uid 499,0
+)
+*54 (MRCItem
+litem &31
+pos 17
+dimension 20
+uid 501,0
 )
 ]
 )
@@ -369,49 +462,49 @@ textAngle 90
 )
 uid 72,0
 optionalChildren [
-*45 (MRCItem
+*55 (MRCItem
 litem &5
 pos 0
 dimension 20
 uid 73,0
 )
-*46 (MRCItem
+*56 (MRCItem
 litem &7
 pos 1
 dimension 50
 uid 74,0
 )
-*47 (MRCItem
+*57 (MRCItem
 litem &8
 pos 2
 dimension 100
 uid 75,0
 )
-*48 (MRCItem
+*58 (MRCItem
 litem &9
 pos 3
 dimension 50
 uid 76,0
 )
-*49 (MRCItem
+*59 (MRCItem
 litem &10
 pos 4
 dimension 100
 uid 77,0
 )
-*50 (MRCItem
+*60 (MRCItem
 litem &11
 pos 5
 dimension 100
 uid 78,0
 )
-*51 (MRCItem
+*61 (MRCItem
 litem &12
 pos 6
 dimension 50
 uid 79,0
 )
-*52 (MRCItem
+*62 (MRCItem
 litem &13
 pos 7
 dimension 80
@@ -432,38 +525,38 @@ uid 52,0
 )
 genericsCommonDM (CommonDM
 ldm (LogicalDM
-emptyRow *53 (LEmptyRow
+emptyRow *63 (LEmptyRow
 )
 uid 82,0
 optionalChildren [
-*54 (RefLabelRowHdr
+*64 (RefLabelRowHdr
 )
-*55 (TitleRowHdr
+*65 (TitleRowHdr
 )
-*56 (FilterRowHdr
+*66 (FilterRowHdr
 )
-*57 (RefLabelColHdr
+*67 (RefLabelColHdr
 tm "RefLabelColHdrMgr"
 )
-*58 (RowExpandColHdr
+*68 (RowExpandColHdr
 tm "RowExpandColHdrMgr"
 )
-*59 (GroupColHdr
+*69 (GroupColHdr
 tm "GroupColHdrMgr"
 )
-*60 (NameColHdr
+*70 (NameColHdr
 tm "GenericNameColHdrMgr"
 )
-*61 (TypeColHdr
+*71 (TypeColHdr
 tm "GenericTypeColHdrMgr"
 )
-*62 (InitColHdr
+*72 (InitColHdr
 tm "GenericValueColHdrMgr"
 )
-*63 (PragmaColHdr
+*73 (PragmaColHdr
 tm "GenericPragmaColHdrMgr"
 )
-*64 (EolColHdr
+*74 (EolColHdr
 tm "GenericEolColHdrMgr"
 )
 ]
@@ -473,7 +566,7 @@ displayShortBounds 1
 editShortBounds 1
 uid 94,0
 optionalChildren [
-*65 (Sheet
+*75 (Sheet
 sheetRow (SheetRow
 headerVa (MVa
 cellColor "49152,49152,49152"
@@ -490,27 +583,27 @@ cellColor "39936,56832,65280"
 fontColor "0,0,0"
 font "courier,10,0"
 )
-emptyMRCItem *66 (MRCItem
-litem &53
+emptyMRCItem *76 (MRCItem
+litem &63
 pos 0
 dimension 20
 )
 uid 96,0
 optionalChildren [
-*67 (MRCItem
-litem &54
+*77 (MRCItem
+litem &64
 pos 0
 dimension 20
 uid 97,0
 )
-*68 (MRCItem
-litem &55
+*78 (MRCItem
+litem &65
 pos 1
 dimension 23
 uid 98,0
 )
-*69 (MRCItem
-litem &56
+*79 (MRCItem
+litem &66
 pos 2
 hidden 1
 dimension 20
@@ -527,44 +620,44 @@ textAngle 90
 )
 uid 100,0
 optionalChildren [
-*70 (MRCItem
-litem &57
+*80 (MRCItem
+litem &67
 pos 0
 dimension 20
 uid 101,0
 )
-*71 (MRCItem
-litem &59
+*81 (MRCItem
+litem &69
 pos 1
 dimension 50
 uid 102,0
 )
-*72 (MRCItem
-litem &60
+*82 (MRCItem
+litem &70
 pos 2
 dimension 100
 uid 103,0
 )
-*73 (MRCItem
-litem &61
+*83 (MRCItem
+litem &71
 pos 3
 dimension 100
 uid 104,0
 )
-*74 (MRCItem
-litem &62
+*84 (MRCItem
+litem &72
 pos 4
 dimension 50
 uid 105,0
 )
-*75 (MRCItem
-litem &63
+*85 (MRCItem
+litem &73
 pos 5
 dimension 50
 uid 106,0
 )
-*76 (MRCItem
-litem &64
+*86 (MRCItem
+litem &74
 pos 6
 dimension 80
 uid 107,0
@@ -627,7 +720,7 @@ value "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hds/VGA"
 )
 (vvPair
 variable "date"
-value "12/01/26"
+value "12/08/26"
 )
 (vvPair
 variable "day"
@@ -639,7 +732,7 @@ value "Tuesday"
 )
 (vvPair
 variable "dd"
-value "01"
+value "08"
 )
 (vvPair
 variable "entity_name"
@@ -663,11 +756,11 @@ value "symbol"
 )
 (vvPair
 variable "graphical_source_author"
-value "sorho210"
+value "jesan804"
 )
 (vvPair
 variable "graphical_source_date"
-value "12/01/26"
+value "12/08/26"
 )
 (vvPair
 variable "graphical_source_group"
@@ -675,11 +768,11 @@ value "student-liu.se"
 )
 (vvPair
 variable "graphical_source_host"
-value "muxen1-115.ad.liu.se"
+value "muxen1-103.ad.liu.se"
 )
 (vvPair
 variable "graphical_source_time"
-value "15:34:46"
+value "14:41:35"
 )
 (vvPair
 variable "group"
@@ -687,7 +780,7 @@ value "student-liu.se"
 )
 (vvPair
 variable "host"
-value "muxen1-115.ad.liu.se"
+value "muxen1-103.ad.liu.se"
 )
 (vvPair
 variable "language"
@@ -791,7 +884,7 @@ value "symbol"
 )
 (vvPair
 variable "time"
-value "15:34:46"
+value "14:41:35"
 )
 (vvPair
 variable "unit"
@@ -799,7 +892,7 @@ value "VGA"
 )
 (vvPair
 variable "user"
-value "sorho210"
+value "jesan804"
 )
 (vvPair
 variable "version"
@@ -822,10 +915,10 @@ value "26"
 LanguageMgr "Vhdl2008LangMgr"
 uid 51,0
 optionalChildren [
-*77 (SymbolBody
+*87 (SymbolBody
 uid 8,0
 optionalChildren [
-*78 (CptPort
+*88 (CptPort
 uid 169,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -857,65 +950,21 @@ uid 173,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,4500,65500,5400"
-st "reset_n              : IN     std_logic  ;"
+xt "44000,7200,65500,8100"
+st "reset_n              : IN     std_logic  ;
+"
 )
 thePort (LogicalPort
 lang 11
 decl (Decl
 n "reset_n"
 t "std_logic"
-o 4
+o 7
 suid 13,0
 )
 )
 )
-*79 (CptPort
-uid 164,0
-ps "OnEdgeStrategy"
-shape (Triangle
-uid 165,0
-ro 90
-va (VaSet
-vasetType 1
-fg "0,65535,0"
-)
-xt "14250,16625,15000,17375"
-)
-tg (CPTG
-uid 166,0
-ps "CptPortTextPlaceStrategy"
-stg "VerticalLayoutStrategy"
-f (Text
-uid 167,0
-va (VaSet
-font "courier,8,0"
-)
-xt "16000,16550,19000,17450"
-st "clk65M"
-blo "16000,17250"
-tm "CptPortNameMgr"
-)
-)
-dt (MLText
-uid 168,0
-va (VaSet
-font "courier,8,0"
-)
-xt "44000,3600,65500,4500"
-st "clk65M               : IN     std_logic  ;"
-)
-thePort (LogicalPort
-lang 11
-decl (Decl
-n "clk65M"
-t "std_logic"
-o 3
-suid 12,0
-)
-)
-)
-*80 (CptPort
+*89 (CptPort
 uid 138,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -925,7 +974,7 @@ va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "47000,17625,47750,18375"
+xt "48000,17625,48750,18375"
 )
 tg (CPTG
 uid 140,0
@@ -936,10 +985,10 @@ uid 141,0
 va (VaSet
 font "courier,8,0"
 )
-xt "40000,17550,46000,18450"
+xt "41000,17550,47000,18450"
 st "vga_vsync_n"
 ju 2
-blo "46000,18250"
+blo "47000,18250"
 tm "CptPortNameMgr"
 )
 )
@@ -948,8 +997,9 @@ uid 142,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,12600,64500,13500"
-st "vga_vsync_n          : OUT    std_logic "
+xt "44000,17100,64500,18000"
+st "vga_vsync_n          : OUT    std_logic 
+"
 )
 thePort (LogicalPort
 lang 11
@@ -957,12 +1007,12 @@ m 1
 decl (Decl
 n "vga_vsync_n"
 t "std_logic"
-o 13
+o 18
 suid 8,0
 )
 )
 )
-*81 (CptPort
+*90 (CptPort
 uid 133,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -972,7 +1022,7 @@ va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "47000,15625,47750,16375"
+xt "48000,15625,48750,16375"
 )
 tg (CPTG
 uid 135,0
@@ -983,10 +1033,10 @@ uid 136,0
 va (VaSet
 font "courier,8,0"
 )
-xt "42000,15550,46000,16450"
+xt "43000,15550,47000,16450"
 st "vga_sync"
 ju 2
-blo "46000,16250"
+blo "47000,16250"
 tm "CptPortNameMgr"
 )
 )
@@ -995,8 +1045,9 @@ uid 137,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,11700,65500,12600"
-st "vga_sync             : OUT    std_logic  ;"
+xt "44000,16200,65500,17100"
+st "vga_sync             : OUT    std_logic  ;
+"
 )
 thePort (LogicalPort
 lang 11
@@ -1004,12 +1055,12 @@ m 1
 decl (Decl
 n "vga_sync"
 t "std_logic"
-o 12
+o 17
 suid 7,0
 )
 )
 )
-*82 (CptPort
+*91 (CptPort
 uid 123,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -1019,7 +1070,7 @@ va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "47000,14625,47750,15375"
+xt "48000,14625,48750,15375"
 )
 tg (CPTG
 uid 125,0
@@ -1030,10 +1081,10 @@ uid 126,0
 va (VaSet
 font "courier,8,0"
 )
-xt "42500,14550,46000,15450"
+xt "43500,14550,47000,15450"
 st "vga_clk"
 ju 2
-blo "46000,15250"
+blo "47000,15250"
 tm "CptPortNameMgr"
 )
 )
@@ -1042,8 +1093,9 @@ uid 127,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,8100,65500,9000"
-st "vga_clk              : OUT    std_logic  ;"
+xt "44000,12600,65500,13500"
+st "vga_clk              : OUT    std_logic  ;
+"
 )
 thePort (LogicalPort
 lang 11
@@ -1051,12 +1103,12 @@ m 1
 decl (Decl
 n "vga_clk"
 t "std_logic"
-o 8
+o 13
 suid 5,0
 )
 )
 )
-*83 (CptPort
+*92 (CptPort
 uid 118,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -1066,7 +1118,7 @@ va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "47000,23625,47750,24375"
+xt "48000,23625,48750,24375"
 )
 tg (CPTG
 uid 120,0
@@ -1077,10 +1129,10 @@ uid 121,0
 va (VaSet
 font "courier,8,0"
 )
-xt "39000,23550,46000,24450"
+xt "40000,23550,47000,24450"
 st "vga_g : (7:0)"
 ju 2
-blo "46000,24250"
+blo "47000,24250"
 tm "CptPortNameMgr"
 )
 )
@@ -1089,8 +1141,9 @@ uid 122,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,9000,75000,9900"
-st "vga_g                : OUT    std_logic_vector (7 DOWNTO 0) ;"
+xt "44000,13500,75000,14400"
+st "vga_g                : OUT    std_logic_vector (7 DOWNTO 0) ;
+"
 )
 thePort (LogicalPort
 lang 11
@@ -1099,12 +1152,12 @@ decl (Decl
 n "vga_g"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 9
+o 14
 suid 3,0
 )
 )
 )
-*84 (CptPort
+*93 (CptPort
 uid 113,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -1114,7 +1167,7 @@ va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "47000,24625,47750,25375"
+xt "48000,24625,48750,25375"
 )
 tg (CPTG
 uid 115,0
@@ -1125,10 +1178,10 @@ uid 116,0
 va (VaSet
 font "courier,8,0"
 )
-xt "39000,24550,46000,25450"
+xt "40000,24550,47000,25450"
 st "vga_b : (7:0)"
 ju 2
-blo "46000,25250"
+blo "47000,25250"
 tm "CptPortNameMgr"
 )
 )
@@ -1137,8 +1190,9 @@ uid 117,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,6300,75000,7200"
-st "vga_b                : OUT    std_logic_vector (7 DOWNTO 0) ;"
+xt "44000,10800,75000,11700"
+st "vga_b                : OUT    std_logic_vector (7 DOWNTO 0) ;
+"
 )
 thePort (LogicalPort
 lang 11
@@ -1147,12 +1201,12 @@ decl (Decl
 n "vga_b"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 6
+o 11
 suid 2,0
 )
 )
 )
-*85 (CptPort
+*94 (CptPort
 uid 108,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -1162,7 +1216,7 @@ va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "47000,22625,47750,23375"
+xt "48000,22625,48750,23375"
 )
 tg (CPTG
 uid 110,0
@@ -1173,10 +1227,10 @@ uid 111,0
 va (VaSet
 font "courier,8,0"
 )
-xt "39000,22550,46000,23450"
+xt "40000,22550,47000,23450"
 st "vga_r : (7:0)"
 ju 2
-blo "46000,23250"
+blo "47000,23250"
 tm "CptPortNameMgr"
 )
 )
@@ -1185,8 +1239,9 @@ uid 112,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,10800,75000,11700"
-st "vga_r                : OUT    std_logic_vector (7 DOWNTO 0) ;"
+xt "44000,15300,75000,16200"
+st "vga_r                : OUT    std_logic_vector (7 DOWNTO 0) ;
+"
 )
 thePort (LogicalPort
 lang 11
@@ -1195,12 +1250,12 @@ decl (Decl
 n "vga_r"
 t "std_logic_vector"
 b "(7 DOWNTO 0)"
-o 11
+o 16
 suid 1,0
 )
 )
 )
-*86 (CptPort
+*95 (CptPort
 uid 143,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -1210,7 +1265,7 @@ va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "47000,18625,47750,19375"
+xt "48000,18625,48750,19375"
 )
 tg (CPTG
 uid 145,0
@@ -1221,10 +1276,10 @@ uid 146,0
 va (VaSet
 font "courier,8,0"
 )
-xt "40000,18550,46000,19450"
+xt "41000,18550,47000,19450"
 st "vga_hsync_n"
 ju 2
-blo "46000,19250"
+blo "47000,19250"
 tm "CptPortNameMgr"
 )
 )
@@ -1233,8 +1288,9 @@ uid 147,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,9900,65500,10800"
-st "vga_hsync_n          : OUT    std_logic  ;"
+xt "44000,14400,65500,15300"
+st "vga_hsync_n          : OUT    std_logic  ;
+"
 )
 thePort (LogicalPort
 lang 11
@@ -1242,12 +1298,12 @@ m 1
 decl (Decl
 n "vga_hsync_n"
 t "std_logic"
-o 10
+o 15
 suid 10,0
 )
 )
 )
-*87 (CptPort
+*96 (CptPort
 uid 128,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -1257,7 +1313,7 @@ va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "47000,16625,47750,17375"
+xt "48000,16625,48750,17375"
 )
 tg (CPTG
 uid 130,0
@@ -1268,10 +1324,10 @@ uid 131,0
 va (VaSet
 font "courier,8,0"
 )
-xt "40000,16550,46000,17450"
+xt "41000,16550,47000,17450"
 st "vga_blank_n"
 ju 2
-blo "46000,17250"
+blo "47000,17250"
 tm "CptPortNameMgr"
 )
 )
@@ -1280,8 +1336,9 @@ uid 132,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,7200,65500,8100"
-st "vga_blank_n          : OUT    std_logic  ;"
+xt "44000,11700,65500,12600"
+st "vga_blank_n          : OUT    std_logic  ;
+"
 )
 thePort (LogicalPort
 lang 11
@@ -1289,12 +1346,12 @@ m 1
 decl (Decl
 n "vga_blank_n"
 t "std_logic"
-o 7
+o 12
 suid 6,0
 )
 )
 )
-*88 (CptPort
+*97 (CptPort
 uid 212,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -1315,8 +1372,8 @@ uid 215,0
 va (VaSet
 font "courier,8,0"
 )
-xt "16000,24550,30000,25450"
-st "average_volume_left : (9:0)"
+xt "16000,24550,30500,25450"
+st "average_volume_left : (19:0)"
 blo "16000,25250"
 tm "CptPortNameMgr"
 )
@@ -1326,21 +1383,22 @@ uid 216,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,1800,75000,2700"
-st "average_volume_left  : IN     std_logic_vector (9 DOWNTO 0) ;"
+xt "44000,1800,75500,2700"
+st "average_volume_left  : IN     std_logic_vector (19 DOWNTO 0) ;
+"
 )
 thePort (LogicalPort
 lang 11
 decl (Decl
 n "average_volume_left"
 t "std_logic_vector"
-b "(9 DOWNTO 0)"
+b "(19 DOWNTO 0)"
 o 1
 suid 28,0
 )
 )
 )
-*89 (CptPort
+*98 (CptPort
 uid 217,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -1361,8 +1419,8 @@ uid 220,0
 va (VaSet
 font "courier,8,0"
 )
-xt "16000,26550,30500,27450"
-st "average_volume_right : (9:0)"
+xt "16000,26550,31000,27450"
+st "average_volume_right : (19:0)"
 blo "16000,27250"
 tm "CptPortNameMgr"
 )
@@ -1372,21 +1430,22 @@ uid 221,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,2700,75000,3600"
-st "average_volume_right : IN     std_logic_vector (9 DOWNTO 0) ;"
+xt "44000,2700,75500,3600"
+st "average_volume_right : IN     std_logic_vector (19 DOWNTO 0) ;
+"
 )
 thePort (LogicalPort
 lang 11
 decl (Decl
 n "average_volume_right"
 t "std_logic_vector"
-b "(9 DOWNTO 0)"
+b "(19 DOWNTO 0)"
 o 2
 suid 29,0
 )
 )
 )
-*90 (CptPort
+*99 (CptPort
 uid 251,0
 ps "OnEdgeStrategy"
 shape (Triangle
@@ -1396,7 +1455,7 @@ va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "14250,27625,15000,28375"
+xt "14250,29625,15000,30375"
 )
 tg (CPTG
 uid 253,0
@@ -1407,9 +1466,9 @@ uid 254,0
 va (VaSet
 font "courier,8,0"
 )
-xt "16000,27550,27500,28450"
+xt "16000,29550,27500,30450"
 st "volume_setting : (3:0)"
-blo "16000,28250"
+blo "16000,30250"
 tm "CptPortNameMgr"
 )
 )
@@ -1418,8 +1477,9 @@ uid 255,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,5400,75000,6300"
-st "volume_setting       : IN     std_logic_vector (3 DOWNTO 0) ;"
+xt "44000,9900,75000,10800"
+st "volume_setting       : IN     std_logic_vector (3 DOWNTO 0) ;
+"
 )
 thePort (LogicalPort
 lang 11
@@ -1427,8 +1487,287 @@ decl (Decl
 n "volume_setting"
 t "std_logic_vector"
 b "(3 DOWNTO 0)"
-o 5
+o 10
 suid 31,0
+)
+)
+)
+*100 (CptPort
+uid 325,0
+ps "OnEdgeStrategy"
+shape (Triangle
+uid 326,0
+ro 90
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+)
+xt "14250,30625,15000,31375"
+)
+tg (CPTG
+uid 327,0
+ps "CptPortTextPlaceStrategy"
+stg "VerticalLayoutStrategy"
+f (Text
+uid 328,0
+va (VaSet
+font "courier,8,0"
+)
+xt "16000,30550,28000,31450"
+st "balance_setting : (3:0)"
+blo "16000,31250"
+tm "CptPortNameMgr"
+)
+)
+dt (MLText
+uid 329,0
+va (VaSet
+font "courier,8,0"
+)
+xt "44000,3600,75000,4500"
+st "balance_setting      : IN     std_logic_vector (3 DOWNTO 0) ;
+"
+)
+thePort (LogicalPort
+lang 11
+decl (Decl
+n "balance_setting"
+t "std_logic_vector"
+b "(3 DOWNTO 0)"
+o 3
+suid 32,0
+)
+)
+)
+*101 (CptPort
+uid 410,0
+ps "OnEdgeStrategy"
+shape (Triangle
+uid 411,0
+ro 90
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+)
+xt "14250,31625,15000,32375"
+)
+tg (CPTG
+uid 412,0
+ps "CptPortTextPlaceStrategy"
+stg "VerticalLayoutStrategy"
+f (Text
+uid 413,0
+va (VaSet
+font "courier,8,0"
+)
+xt "16000,31550,19000,32450"
+st "clk65M"
+blo "16000,32250"
+tm "CptPortNameMgr"
+)
+)
+dt (MLText
+uid 414,0
+va (VaSet
+font "courier,8,0"
+)
+xt "44000,4500,65500,5400"
+st "clk65M               : IN     std_logic  ;
+"
+)
+thePort (LogicalPort
+lang 11
+decl (Decl
+n "clk65M"
+t "std_logic"
+o 4
+suid 35,0
+)
+)
+)
+*102 (CptPort
+uid 438,0
+ps "OnEdgeStrategy"
+shape (Triangle
+uid 439,0
+ro 90
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+)
+xt "14250,14625,15000,15375"
+)
+tg (CPTG
+uid 440,0
+ps "CptPortTextPlaceStrategy"
+stg "VerticalLayoutStrategy"
+f (Text
+uid 441,0
+va (VaSet
+font "courier,8,0"
+)
+xt "16000,14550,26000,15450"
+st "vga_next_background"
+blo "16000,15250"
+tm "CptPortNameMgr"
+)
+)
+dt (MLText
+uid 442,0
+va (VaSet
+font "courier,8,0"
+)
+xt "44000,9000,65500,9900"
+st "vga_next_background  : IN     std_logic  ;
+"
+)
+thePort (LogicalPort
+lang 11
+decl (Decl
+n "vga_next_background"
+t "std_logic"
+o 9
+suid 36,0
+)
+)
+)
+*103 (CptPort
+uid 443,0
+ps "OnEdgeStrategy"
+shape (Triangle
+uid 444,0
+ro 90
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+)
+xt "14250,15625,15000,16375"
+)
+tg (CPTG
+uid 445,0
+ps "CptPortTextPlaceStrategy"
+stg "VerticalLayoutStrategy"
+f (Text
+uid 446,0
+va (VaSet
+font "courier,8,0"
+)
+xt "16000,15550,26500,16450"
+st "vga_background_magic"
+blo "16000,16250"
+tm "CptPortNameMgr"
+)
+)
+dt (MLText
+uid 447,0
+va (VaSet
+font "courier,8,0"
+)
+xt "44000,8100,65500,9000"
+st "vga_background_magic : IN     std_logic  ;
+"
+)
+thePort (LogicalPort
+lang 11
+decl (Decl
+n "vga_background_magic"
+t "std_logic"
+o 8
+suid 37,0
+)
+)
+)
+*104 (CptPort
+uid 502,0
+ps "OnEdgeStrategy"
+shape (Triangle
+uid 503,0
+ro 90
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+)
+xt "14250,32625,15000,33375"
+)
+tg (CPTG
+uid 504,0
+ps "CptPortTextPlaceStrategy"
+stg "VerticalLayoutStrategy"
+f (Text
+uid 505,0
+va (VaSet
+font "courier,8,0"
+)
+xt "16000,32550,25500,33450"
+st "peak_left : (19:0)"
+blo "16000,33250"
+tm "CptPortNameMgr"
+)
+)
+dt (MLText
+uid 506,0
+va (VaSet
+font "courier,8,0"
+)
+xt "44000,5400,75500,6300"
+st "peak_left            : IN     std_logic_vector (19 DOWNTO 0) ;
+"
+)
+thePort (LogicalPort
+lang 11
+decl (Decl
+n "peak_left"
+t "std_logic_vector"
+b "(19 DOWNTO 0)"
+o 5
+suid 39,0
+)
+)
+)
+*105 (CptPort
+uid 507,0
+ps "OnEdgeStrategy"
+shape (Triangle
+uid 508,0
+ro 90
+va (VaSet
+vasetType 1
+fg "0,65535,0"
+)
+xt "14250,33625,15000,34375"
+)
+tg (CPTG
+uid 509,0
+ps "CptPortTextPlaceStrategy"
+stg "VerticalLayoutStrategy"
+f (Text
+uid 510,0
+va (VaSet
+font "courier,8,0"
+)
+xt "16000,33550,26000,34450"
+st "peak_right : (19:0)"
+blo "16000,34250"
+tm "CptPortNameMgr"
+)
+)
+dt (MLText
+uid 511,0
+va (VaSet
+font "courier,8,0"
+)
+xt "44000,6300,75500,7200"
+st "peak_right           : IN     std_logic_vector (19 DOWNTO 0) ;
+"
+)
+thePort (LogicalPort
+lang 11
+decl (Decl
+n "peak_right"
+t "std_logic_vector"
+b "(19 DOWNTO 0)"
+o 6
+suid 40,0
 )
 )
 )
@@ -1441,7 +1780,7 @@ fg "0,65535,0"
 lineColor "0,32896,0"
 lineWidth 2
 )
-xt "15000,14000,47000,34000"
+xt "15000,14000,48000,35000"
 )
 oxt "15000,6000,39000,26000"
 biTextGroup (BiTextGroup
@@ -1467,7 +1806,7 @@ st "VGA"
 blo "24750,24700"
 )
 )
-gi *91 (GenericInterface
+gi *106 (GenericInterface
 uid 13,0
 ps "CenterOffsetStrategy"
 matrix (Matrix
@@ -1494,10 +1833,10 @@ portVis (PortSigDisplay
 sIVOD 1
 )
 )
-*92 (Grouping
+*107 (Grouping
 uid 16,0
 optionalChildren [
-*93 (CommentText
+*108 (CommentText
 uid 18,0
 shape (Rectangle
 uid 19,0
@@ -1529,7 +1868,7 @@ position 1
 ignorePrefs 1
 titleBlock 1
 )
-*94 (CommentText
+*109 (CommentText
 uid 21,0
 shape (Rectangle
 uid 22,0
@@ -1561,7 +1900,7 @@ position 1
 ignorePrefs 1
 titleBlock 1
 )
-*95 (CommentText
+*110 (CommentText
 uid 24,0
 shape (Rectangle
 uid 25,0
@@ -1593,7 +1932,7 @@ position 1
 ignorePrefs 1
 titleBlock 1
 )
-*96 (CommentText
+*111 (CommentText
 uid 27,0
 shape (Rectangle
 uid 28,0
@@ -1625,7 +1964,7 @@ position 1
 ignorePrefs 1
 titleBlock 1
 )
-*97 (CommentText
+*112 (CommentText
 uid 30,0
 shape (Rectangle
 uid 31,0
@@ -1656,7 +1995,7 @@ visibleWidth 20000
 ignorePrefs 1
 titleBlock 1
 )
-*98 (CommentText
+*113 (CommentText
 uid 33,0
 shape (Rectangle
 uid 34,0
@@ -1688,7 +2027,7 @@ position 1
 ignorePrefs 1
 titleBlock 1
 )
-*99 (CommentText
+*114 (CommentText
 uid 36,0
 shape (Rectangle
 uid 37,0
@@ -1719,7 +2058,7 @@ position 1
 ignorePrefs 1
 titleBlock 1
 )
-*100 (CommentText
+*115 (CommentText
 uid 39,0
 shape (Rectangle
 uid 40,0
@@ -1751,7 +2090,7 @@ position 1
 ignorePrefs 1
 titleBlock 1
 )
-*101 (CommentText
+*116 (CommentText
 uid 42,0
 shape (Rectangle
 uid 43,0
@@ -1783,7 +2122,7 @@ position 1
 ignorePrefs 1
 titleBlock 1
 )
-*102 (CommentText
+*117 (CommentText
 uid 45,0
 shape (Rectangle
 uid 46,0
@@ -1840,11 +2179,11 @@ xShown 1
 yShown 1
 color "26368,26368,26368"
 )
-packageList *103 (PackageList
+packageList *118 (PackageList
 uid 48,0
 stg "VerticalLayoutStrategy"
 textVec [
-*104 (Text
+*119 (Text
 uid 49,0
 va (VaSet
 font "courier,8,1"
@@ -1853,7 +2192,7 @@ xt "0,0,6500,900"
 st "Package List"
 blo "0,700"
 )
-*105 (MLText
+*120 (MLText
 uid 50,0
 va (VaSet
 font "courier,8,0"
@@ -1867,8 +2206,8 @@ tm "PackageList"
 ]
 )
 windowSize "-8,41,1928,1170"
-viewArea "-20464,2295,56895,46823"
-cachedDiagramExtent "0,0,75000,51000"
+viewArea "-2404,-3138,64403,34224"
+cachedDiagramExtent "0,0,75500,51000"
 hasePageBreakOrigin 1
 pageBreakOrigin "0,0"
 defaultCommentText (CommentText
@@ -1982,7 +2321,7 @@ st "<cell>"
 blo "24750,16700"
 )
 )
-gi *106 (GenericInterface
+gi *121 (GenericInterface
 ps "CenterOffsetStrategy"
 matrix (Matrix
 text (MLText
@@ -2083,7 +2422,7 @@ o 0
 )
 )
 )
-DeclarativeBlock *107 (SymDeclBlock
+DeclarativeBlock *122 (SymDeclBlock
 uid 1,0
 stg "SymDeclLayoutStrategy"
 declLabel (Text
@@ -2109,9 +2448,9 @@ uid 4,0
 va (VaSet
 font "courier,8,1"
 )
-xt "42000,13500,44500,14400"
+xt "42000,18000,44500,18900"
 st "User:"
-blo "42000,14200"
+blo "42000,18700"
 )
 internalLabel (Text
 uid 6,0
@@ -2128,7 +2467,7 @@ uid 5,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,14400,44000,14400"
+xt "44000,18900,44000,18900"
 tm "SyDeclarativeTextMgr"
 )
 internalText (MLText
@@ -2141,8 +2480,8 @@ xt "42000,0,42000,0"
 tm "SyDeclarativeTextMgr"
 )
 )
-lastUid 301,0
+lastUid 511,0
 okToSyncOnLoad 1
 OkToSyncGenericsOnLoad 1
-activeModelName "Symbol"
+activeModelName "Symbol:CDM"
 )

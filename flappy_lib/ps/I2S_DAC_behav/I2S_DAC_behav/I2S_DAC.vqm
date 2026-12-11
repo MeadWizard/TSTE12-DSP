@@ -1,0 +1,486 @@
+//
+// Verilog description for cell I2S_DAC, 
+// Mon Dec  7 17:40:34 2026
+//
+// Precision RTL Synthesis, 64-bit 2021.1.0.4//
+
+
+module I2S_DAC ( DACLRC, DAC_amplitude, DAC_channel, bclk_pulse, bclk_pulse_fall, 
+                 pll_clk, reset_n, DACDAT ) ;
+
+    input DACLRC ;
+    input [19:0]DAC_amplitude ;
+    input DAC_channel ;
+    input bclk_pulse ;
+    input bclk_pulse_fall ;
+    input pll_clk ;
+    input reset_n ;
+    output DACDAT ;
+
+    wire DACDAT_dup_0, counter_3_, counter_2_;
+    wire [19:0]reg_left;
+    wire [19:0]reg_right;
+    wire [19:0]\output ;
+    wire DAC_channel_old, DACLRC_old, DACLRC_old_bit_counter, nx26776z14, 
+         nx26776z11, nx26776z9, nx26776z7, nx26776z4, nx26776z2, nx26776z5, 
+         nx26776z8, nx26776z10, nx26776z12, nx26776z3, nx26776z15, DACLRC_int;
+    wire [19:0]DAC_amplitude_int;
+    wire DAC_channel_int, bclk_pulse_fall_int, pll_clk_int, reset_n_int, GND, 
+         nx48422z1, nx46211z1;
+    wire [19:0]output_6n1ss1;
+    wire nx27205z1, output_bit_9n1s1, nx34204z2, nx35201z1, nx34204z1, nx32210z2, 
+         nx22309z1, nx15881z1, nx26776z1, nx26776z13, a_3_, a_2_, nx35201z2, 
+         nx32210z3, a_4_, nx26776z6, nx32210z1, nx32210z4, nx33207z1, nx32210z5, 
+         nx36198z1;
+    wire [455:0] xmplr_dummy ;
+
+
+
+
+    assign GND = 1'b0 ;
+    assign nx22309z1 = 1'b1 ;
+    cycloneive_io_ibuf DACLRC_ibuf (.o (DACLRC_int), .i (DACLRC)) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_19_ (.o (DAC_amplitude_int[19]), .i (
+                       DAC_amplitude[19])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_18_ (.o (DAC_amplitude_int[18]), .i (
+                       DAC_amplitude[18])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_17_ (.o (DAC_amplitude_int[17]), .i (
+                       DAC_amplitude[17])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_16_ (.o (DAC_amplitude_int[16]), .i (
+                       DAC_amplitude[16])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_15_ (.o (DAC_amplitude_int[15]), .i (
+                       DAC_amplitude[15])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_14_ (.o (DAC_amplitude_int[14]), .i (
+                       DAC_amplitude[14])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_13_ (.o (DAC_amplitude_int[13]), .i (
+                       DAC_amplitude[13])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_12_ (.o (DAC_amplitude_int[12]), .i (
+                       DAC_amplitude[12])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_11_ (.o (DAC_amplitude_int[11]), .i (
+                       DAC_amplitude[11])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_10_ (.o (DAC_amplitude_int[10]), .i (
+                       DAC_amplitude[10])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_9_ (.o (DAC_amplitude_int[9]), .i (
+                       DAC_amplitude[9])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_8_ (.o (DAC_amplitude_int[8]), .i (
+                       DAC_amplitude[8])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_7_ (.o (DAC_amplitude_int[7]), .i (
+                       DAC_amplitude[7])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_6_ (.o (DAC_amplitude_int[6]), .i (
+                       DAC_amplitude[6])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_5_ (.o (DAC_amplitude_int[5]), .i (
+                       DAC_amplitude[5])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_4_ (.o (DAC_amplitude_int[4]), .i (
+                       DAC_amplitude[4])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_3_ (.o (DAC_amplitude_int[3]), .i (
+                       DAC_amplitude[3])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_2_ (.o (DAC_amplitude_int[2]), .i (
+                       DAC_amplitude[2])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_1_ (.o (DAC_amplitude_int[1]), .i (
+                       DAC_amplitude[1])) ;
+    cycloneive_io_ibuf DAC_amplitude_ibuf_0_ (.o (DAC_amplitude_int[0]), .i (
+                       DAC_amplitude[0])) ;
+    cycloneive_io_ibuf DAC_channel_ibuf (.o (DAC_channel_int), .i (DAC_channel)
+                       ) ;
+    cycloneive_io_ibuf bclk_pulse_fall_ibuf (.o (bclk_pulse_fall_int), .i (
+                       bclk_pulse_fall)) ;
+    cycloneive_io_ibuf pll_clk_ibuf (.o (pll_clk_int), .i (pll_clk)) ;
+    cycloneive_io_ibuf reset_n_ibuf (.o (reset_n_int), .i (reset_n)) ;
+    cycloneive_io_obuf DACDAT_obuf (.o (DACDAT), .i (DACDAT_dup_0)) ;
+    dffeas reg_output_bit (.q (DACDAT_dup_0), .d (nx26776z1), .clk (pll_clk_int)
+           , .ena (nx22309z1), .clrn (nx22309z1), .prn (nx22309z1), .asdata (GND
+           )) ;
+    dffeas reg_DACLRC_old_bit_counter (.q (DACLRC_old_bit_counter), .d (
+           nx15881z1), .clk (pll_clk_int), .ena (nx22309z1), .clrn (reset_n_int)
+           , .prn (nx22309z1), .asdata (GND)) ;
+    cycloneive_lcell_comb ix48422z49269 (.combout (nx48422z1), .datac (
+                          DAC_channel_int), .datad (DAC_channel_old)) ;
+                          defparam ix48422z49269.lut_mask = 16'h0f00;
+    cycloneive_lcell_comb ix46211z49269 (.combout (nx46211z1), .datac (
+                          DAC_channel_int), .datad (DAC_channel_old)) ;
+                          defparam ix46211z49269.lut_mask = 16'h00f0;
+    cycloneive_lcell_comb ix30055z49269 (.combout (output_6n1ss1[19]), .datab (
+                          DACLRC_int), .datac (reg_right[19]), .datad (
+                          reg_left[19])) ;
+                          defparam ix30055z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix31052z49269 (.combout (output_6n1ss1[18]), .datab (
+                          DACLRC_int), .datac (reg_right[18]), .datad (
+                          reg_left[18])) ;
+                          defparam ix31052z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix32049z49269 (.combout (output_6n1ss1[17]), .datab (
+                          DACLRC_int), .datac (reg_right[17]), .datad (
+                          reg_left[17])) ;
+                          defparam ix32049z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix33046z49269 (.combout (output_6n1ss1[16]), .datab (
+                          DACLRC_int), .datac (reg_right[16]), .datad (
+                          reg_left[16])) ;
+                          defparam ix33046z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix34043z49269 (.combout (output_6n1ss1[15]), .datab (
+                          DACLRC_int), .datac (reg_right[15]), .datad (
+                          reg_left[15])) ;
+                          defparam ix34043z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix35040z49269 (.combout (output_6n1ss1[14]), .datab (
+                          DACLRC_int), .datac (reg_right[14]), .datad (
+                          reg_left[14])) ;
+                          defparam ix35040z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix36037z49269 (.combout (output_6n1ss1[13]), .datab (
+                          DACLRC_int), .datac (reg_right[13]), .datad (
+                          reg_left[13])) ;
+                          defparam ix36037z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix37034z49269 (.combout (output_6n1ss1[12]), .datab (
+                          DACLRC_int), .datac (reg_right[12]), .datad (
+                          reg_left[12])) ;
+                          defparam ix37034z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix38031z49269 (.combout (output_6n1ss1[11]), .datab (
+                          DACLRC_int), .datac (reg_right[11]), .datad (
+                          reg_left[11])) ;
+                          defparam ix38031z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix39028z49269 (.combout (output_6n1ss1[10]), .datab (
+                          DACLRC_int), .datac (reg_right[10]), .datad (
+                          reg_left[10])) ;
+                          defparam ix39028z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix18232z49269 (.combout (output_6n1ss1[9]), .datab (
+                          DACLRC_int), .datac (reg_right[9]), .datad (
+                          reg_left[9])) ;
+                          defparam ix18232z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix19229z49269 (.combout (output_6n1ss1[8]), .datab (
+                          DACLRC_int), .datac (reg_right[8]), .datad (
+                          reg_left[8])) ;
+                          defparam ix19229z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix20226z49269 (.combout (output_6n1ss1[7]), .datab (
+                          DACLRC_int), .datac (reg_right[7]), .datad (
+                          reg_left[7])) ;
+                          defparam ix20226z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix21223z49269 (.combout (output_6n1ss1[6]), .datab (
+                          DACLRC_int), .datac (reg_right[6]), .datad (
+                          reg_left[6])) ;
+                          defparam ix21223z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix22220z49269 (.combout (output_6n1ss1[5]), .datab (
+                          DACLRC_int), .datac (reg_right[5]), .datad (
+                          reg_left[5])) ;
+                          defparam ix22220z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix23217z49269 (.combout (output_6n1ss1[4]), .datab (
+                          DACLRC_int), .datac (reg_right[4]), .datad (
+                          reg_left[4])) ;
+                          defparam ix23217z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix24214z49269 (.combout (output_6n1ss1[3]), .datab (
+                          DACLRC_int), .datac (reg_right[3]), .datad (
+                          reg_left[3])) ;
+                          defparam ix24214z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix25211z49269 (.combout (output_6n1ss1[2]), .datab (
+                          DACLRC_int), .datac (reg_right[2]), .datad (
+                          reg_left[2])) ;
+                          defparam ix25211z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix26208z49269 (.combout (output_6n1ss1[1]), .datab (
+                          DACLRC_int), .datac (reg_right[1]), .datad (
+                          reg_left[1])) ;
+                          defparam ix26208z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix27205z49269 (.combout (output_6n1ss1[0]), .datab (
+                          DACLRC_int), .datac (reg_right[0]), .datad (
+                          reg_left[0])) ;
+                          defparam ix27205z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix27205z49270 (.combout (nx27205z1), .datac (
+                          DACLRC_int), .datad (DACLRC_old)) ;
+                          defparam ix27205z49270.lut_mask = 16'h0ff0;
+    cycloneive_lcell_comb ix26776z49270 (.combout (output_bit_9n1s1), .datab (
+                          nx26776z2), .datac (nx26776z13), .datad (nx32210z5)) ;
+                          defparam ix26776z49270.lut_mask = 16'hccf0;
+    cycloneive_lcell_comb ix34204z49270 (.combout (nx34204z2), .datac (
+                          DACLRC_int), .datad (DACLRC_old_bit_counter)) ;
+                          defparam ix34204z49270.lut_mask = 16'hf00f;
+    cycloneive_lcell_comb ix36198z49269 (.combout (nx36198z1), .dataa (a_4_), .datab (
+                          nx35201z2), .datac (a_2_), .datad (a_3_)) ;
+                          defparam ix36198z49269.lut_mask = 16'h5556;
+    cycloneive_lcell_comb ix35201z49269 (.combout (nx35201z1), .dataa (nx35201z2
+                          ), .datab (nx34204z2), .datac (counter_2_), .datad (
+                          counter_3_)) ;
+                          defparam ix35201z49269.lut_mask = 16'hd915;
+    cycloneive_lcell_comb ix34204z49269 (.combout (nx34204z1), .dataa (nx34204z2
+                          ), .datab (nx26776z6), .datac (nx32210z4), .datad (
+                          counter_2_)) ;
+                          defparam ix34204z49269.lut_mask = 16'h2a80;
+    cycloneive_lcell_comb ix33207z49269 (.combout (nx33207z1), .dataa (
+                          DACLRC_int), .datab (DACLRC_old_bit_counter), .datac (
+                          nx26776z6), .datad (nx32210z4)) ;
+                          defparam ix33207z49269.lut_mask = 16'h0990;
+    cycloneive_lcell_comb ix32210z49269 (.combout (nx32210z1), .datab (
+                          DACLRC_int), .datac (DACLRC_old_bit_counter), .datad (
+                          nx26776z6)) ;
+                          defparam ix32210z49269.lut_mask = 16'h00c3;
+    cycloneive_lcell_comb ix32210z49270 (.combout (nx32210z2), .dataa (
+                          bclk_pulse_fall_int), .datab (nx32210z3), .datac (
+                          nx34204z2), .datad (nx32210z5)) ;
+                          defparam ix32210z49270.lut_mask = 16'h8aaa;
+    cycloneive_lcell_comb ix15881z49269 (.combout (nx15881z1), .datab (
+                          bclk_pulse_fall_int), .datac (DACLRC_int), .datad (
+                          DACLRC_old_bit_counter)) ;
+                          defparam ix15881z49269.lut_mask = 16'hf3c0;
+    cycloneive_lcell_comb ix26776z49269 (.combout (nx26776z1), .dataa (
+                          reset_n_int), .datab (bclk_pulse_fall_int), .datac (
+                          output_bit_9n1s1), .datad (DACDAT_dup_0)) ;
+                          defparam ix26776z49269.lut_mask = 16'hf780;
+    cycloneive_lcell_comb ix26776z49281 (.combout (nx26776z13), .dataa (
+                          nx26776z14), .datab (\output [19]), .datac (counter_2_
+                          ), .datad (counter_3_)) ;
+                          defparam ix26776z49281.lut_mask = 16'hccca;
+    cycloneive_lcell_comb ix36198z49272 (.combout (a_3_), .datab (DACLRC_int), .datac (
+                          DACLRC_old_bit_counter), .datad (counter_3_)) ;
+                          defparam ix36198z49272.lut_mask = 16'hc300;
+    cycloneive_lcell_comb ix36198z49271 (.combout (a_2_), .datab (DACLRC_int), .datac (
+                          DACLRC_old_bit_counter), .datad (counter_2_)) ;
+                          defparam ix36198z49271.lut_mask = 16'hc300;
+    cycloneive_lcell_comb ix35201z49270 (.combout (nx35201z2), .dataa (
+                          DACLRC_int), .datab (DACLRC_old_bit_counter), .datac (
+                          nx26776z6), .datad (nx32210z4)) ;
+                          defparam ix35201z49270.lut_mask = 16'h6fff;
+    cycloneive_lcell_comb ix32210z49271 (.combout (nx32210z3), .dataa (nx26776z6
+                          ), .datab (nx32210z4), .datac (counter_2_), .datad (
+                          counter_3_)) ;
+                          defparam ix32210z49271.lut_mask = 16'hfff7;
+    cycloneive_lcell_comb ix36198z49270 (.combout (a_4_), .datab (DACLRC_int), .datac (
+                          DACLRC_old_bit_counter), .datad (nx32210z5)) ;
+                          defparam ix36198z49270.lut_mask = 16'h3cff;
+    dffeas reg_reg_right_19_ (.q (reg_right[19]), .d (DAC_amplitude_int[19]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_18_ (.q (reg_right[18]), .d (DAC_amplitude_int[18]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_17_ (.q (reg_right[17]), .d (DAC_amplitude_int[17]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_16_ (.q (reg_right[16]), .d (DAC_amplitude_int[16]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_15_ (.q (reg_right[15]), .d (DAC_amplitude_int[15]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_14_ (.q (reg_right[14]), .d (DAC_amplitude_int[14]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_13_ (.q (reg_right[13]), .d (DAC_amplitude_int[13]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_12_ (.q (reg_right[12]), .d (DAC_amplitude_int[12]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_11_ (.q (reg_right[11]), .d (DAC_amplitude_int[11]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_10_ (.q (reg_right[10]), .d (DAC_amplitude_int[10]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_9_ (.q (reg_right[9]), .d (DAC_amplitude_int[9]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_8_ (.q (reg_right[8]), .d (DAC_amplitude_int[8]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_7_ (.q (reg_right[7]), .d (DAC_amplitude_int[7]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_6_ (.q (reg_right[6]), .d (DAC_amplitude_int[6]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_5_ (.q (reg_right[5]), .d (DAC_amplitude_int[5]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_4_ (.q (reg_right[4]), .d (DAC_amplitude_int[4]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_3_ (.q (reg_right[3]), .d (DAC_amplitude_int[3]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_2_ (.q (reg_right[2]), .d (DAC_amplitude_int[2]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_1_ (.q (reg_right[1]), .d (DAC_amplitude_int[1]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_right_0_ (.q (reg_right[0]), .d (DAC_amplitude_int[0]), .clk (
+           pll_clk_int), .ena (nx46211z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_19_ (.q (reg_left[19]), .d (DAC_amplitude_int[19]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_18_ (.q (reg_left[18]), .d (DAC_amplitude_int[18]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_17_ (.q (reg_left[17]), .d (DAC_amplitude_int[17]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_16_ (.q (reg_left[16]), .d (DAC_amplitude_int[16]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_15_ (.q (reg_left[15]), .d (DAC_amplitude_int[15]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_14_ (.q (reg_left[14]), .d (DAC_amplitude_int[14]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_13_ (.q (reg_left[13]), .d (DAC_amplitude_int[13]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_12_ (.q (reg_left[12]), .d (DAC_amplitude_int[12]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_11_ (.q (reg_left[11]), .d (DAC_amplitude_int[11]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_10_ (.q (reg_left[10]), .d (DAC_amplitude_int[10]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_9_ (.q (reg_left[9]), .d (DAC_amplitude_int[9]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_8_ (.q (reg_left[8]), .d (DAC_amplitude_int[8]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_7_ (.q (reg_left[7]), .d (DAC_amplitude_int[7]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_6_ (.q (reg_left[6]), .d (DAC_amplitude_int[6]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_5_ (.q (reg_left[5]), .d (DAC_amplitude_int[5]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_4_ (.q (reg_left[4]), .d (DAC_amplitude_int[4]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_3_ (.q (reg_left[3]), .d (DAC_amplitude_int[3]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_2_ (.q (reg_left[2]), .d (DAC_amplitude_int[2]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_1_ (.q (reg_left[1]), .d (DAC_amplitude_int[1]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_reg_left_0_ (.q (reg_left[0]), .d (DAC_amplitude_int[0]), .clk (
+           pll_clk_int), .ena (nx48422z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_DAC_channel_old (.q (DAC_channel_old), .d (DAC_channel_int), .clk (
+           pll_clk_int), .clrn (reset_n_int), .prn (nx22309z1)) ;
+    dffeas reg_output_19_ (.q (\output [19]), .d (output_6n1ss1[19]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_18_ (.q (\output [18]), .d (output_6n1ss1[18]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_17_ (.q (\output [17]), .d (output_6n1ss1[17]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_16_ (.q (\output [16]), .d (output_6n1ss1[16]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_15_ (.q (\output [15]), .d (output_6n1ss1[15]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_14_ (.q (\output [14]), .d (output_6n1ss1[14]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_13_ (.q (\output [13]), .d (output_6n1ss1[13]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_12_ (.q (\output [12]), .d (output_6n1ss1[12]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_11_ (.q (\output [11]), .d (output_6n1ss1[11]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_10_ (.q (\output [10]), .d (output_6n1ss1[10]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_9_ (.q (\output [9]), .d (output_6n1ss1[9]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_8_ (.q (\output [8]), .d (output_6n1ss1[8]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_7_ (.q (\output [7]), .d (output_6n1ss1[7]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_6_ (.q (\output [6]), .d (output_6n1ss1[6]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_5_ (.q (\output [5]), .d (output_6n1ss1[5]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_4_ (.q (\output [4]), .d (output_6n1ss1[4]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_3_ (.q (\output [3]), .d (output_6n1ss1[3]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_2_ (.q (\output [2]), .d (output_6n1ss1[2]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_1_ (.q (\output [1]), .d (output_6n1ss1[1]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_output_0_ (.q (\output [0]), .d (output_6n1ss1[0]), .clk (
+           pll_clk_int), .ena (nx27205z1), .clrn (reset_n_int), .prn (nx22309z1)
+           ) ;
+    dffeas reg_DACLRC_old (.q (DACLRC_old), .d (DACLRC_int), .clk (pll_clk_int)
+           , .clrn (reset_n_int), .prn (nx22309z1)) ;
+    dffeas reg_counter_0_ (.q (nx26776z6), .d (nx32210z1), .clk (pll_clk_int), .ena (
+           nx32210z2), .clrn (reset_n_int), .prn (nx22309z1)) ;
+    dffeas reg_counter_1_ (.q (nx32210z4), .d (nx33207z1), .clk (pll_clk_int), .ena (
+           nx32210z2), .clrn (reset_n_int), .prn (nx22309z1)) ;
+    dffeas reg_counter_2_ (.q (counter_2_), .d (nx34204z1), .clk (pll_clk_int), 
+           .ena (nx32210z2), .clrn (reset_n_int), .prn (nx22309z1)) ;
+    dffeas reg_counter_3_ (.q (counter_3_), .d (nx35201z1), .clk (pll_clk_int), 
+           .ena (nx32210z2), .clrn (reset_n_int), .prn (nx22309z1)) ;
+    dffeas reg_counter_4_ (.q (nx32210z5), .d (nx36198z1), .clk (pll_clk_int), .ena (
+           nx32210z2), .clrn (reset_n_int), .prn (nx22309z1)) ;
+    cycloneive_lcell_comb ix26776z49274 (.combout (nx26776z5), .dataa (
+                          \output [0]), .datab (nx26776z6), .datac (nx32210z4), 
+                          .datad (\output [1])) ;
+                          defparam ix26776z49274.lut_mask = 16'hb383;
+    cycloneive_lcell_comb ix26776z49273 (.combout (nx26776z4), .dataa (nx26776z5
+                          ), .datab (nx32210z4), .datac (\output [2]), .datad (
+                          \output [3])) ;
+                          defparam ix26776z49273.lut_mask = 16'hba98;
+    cycloneive_lcell_comb ix26776z49276 (.combout (nx26776z8), .dataa (
+                          \output [4]), .datab (nx26776z6), .datac (nx32210z4), 
+                          .datad (\output [5])) ;
+                          defparam ix26776z49276.lut_mask = 16'hb383;
+    cycloneive_lcell_comb ix26776z49275 (.combout (nx26776z7), .dataa (nx26776z8
+                          ), .datab (nx32210z4), .datac (\output [6]), .datad (
+                          \output [7])) ;
+                          defparam ix26776z49275.lut_mask = 16'hba98;
+    cycloneive_lcell_comb ix26776z49278 (.combout (nx26776z10), .dataa (
+                          \output [8]), .datab (nx26776z6), .datac (nx32210z4), 
+                          .datad (\output [9])) ;
+                          defparam ix26776z49278.lut_mask = 16'hb383;
+    cycloneive_lcell_comb ix26776z49277 (.combout (nx26776z9), .dataa (
+                          nx26776z10), .datab (nx32210z4), .datac (\output [10])
+                          , .datad (\output [11])) ;
+                          defparam ix26776z49277.lut_mask = 16'hba98;
+    cycloneive_lcell_comb ix26776z49280 (.combout (nx26776z12), .dataa (
+                          \output [12]), .datab (nx26776z6), .datac (nx32210z4)
+                          , .datad (\output [13])) ;
+                          defparam ix26776z49280.lut_mask = 16'hb383;
+    cycloneive_lcell_comb ix26776z49279 (.combout (nx26776z11), .dataa (
+                          nx26776z12), .datab (nx32210z4), .datac (\output [14])
+                          , .datad (\output [15])) ;
+                          defparam ix26776z49279.lut_mask = 16'hba98;
+    cycloneive_lcell_comb ix26776z49272 (.combout (nx26776z3), .dataa (nx26776z4
+                          ), .datab (counter_2_), .datac (counter_3_), .datad (
+                          nx26776z7)) ;
+                          defparam ix26776z49272.lut_mask = 16'hcec2;
+    cycloneive_lcell_comb ix26776z49271 (.combout (nx26776z2), .dataa (nx26776z3
+                          ), .datab (counter_3_), .datac (nx26776z9), .datad (
+                          nx26776z11)) ;
+                          defparam ix26776z49271.lut_mask = 16'hea62;
+    cycloneive_lcell_comb ix26776z49283 (.combout (nx26776z15), .dataa (
+                          \output [16]), .datab (nx26776z6), .datac (nx32210z4)
+                          , .datad (\output [17])) ;
+                          defparam ix26776z49283.lut_mask = 16'hb383;
+    cycloneive_lcell_comb ix26776z49282 (.combout (nx26776z14), .dataa (
+                          nx26776z15), .datab (nx32210z4), .datac (\output [18])
+                          , .datad (\output [19])) ;
+                          defparam ix26776z49282.lut_mask = 16'hba98;
+endmodule
+

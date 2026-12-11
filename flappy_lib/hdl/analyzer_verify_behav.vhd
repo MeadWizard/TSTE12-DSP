@@ -26,23 +26,12 @@ END analyzer_verify ;
 
 --
 ARCHITECTURE behav OF analyzer_verify IS
+
+  signal verifying : std_logic;
+
 BEGIN
   
-  
-  
-  
-  
-  -- OBS OBS OBS ALLT DETTA ÄR KOPIERAT FRÅN KEYBOARD TB --
-  
-  
-  
-  
-  
-  
-  
-  -- do /courses/TSTE12/proj/projgrp02/flappy/questa_do_macros/keyboard_TB.do
-  
-   key <= SCANCODE;
+  -- do /courses/TSTE12/proj/projgrp02/flappy/questa_do_macros/analyzer_TB.do
   
   ---- verify process ----
 	verify_proc : process
@@ -50,28 +39,20 @@ BEGIN
 	 
 	  verifying <= '0';
 	 
+	 	report "Starting simulation.";
+
 		-- Reset-systemet
-		wait for 20 ns;  -- längre reset
-		wait for 20 ns;
+		wait for 2 ns;  -- längre reset
+		wait for 2 ns;
 
+	
 		
 		
 		
-		
-		----- Test 1 -----
-		-- PS2-paket för scancode 1C (A-tangent)
-		-- 0 startbit + 00011100 (1C) + parity 0 + stop 1
-		
-		-- Skicka 11 bitar
-		for i in 0 to 10 loop
-			wait for 20 ns;      -- ge tid för data att stabilisera
-			wait for 40 ns;
-			wait for 20 ns;
-		end loop;
-
-		-- Vänta lite efter ordet är skickat
-    
-		wait for 100 ns;
+    ----- Test 1 -----
+		-- Genomsnitt ska ges som: left=80 och right=75
+		-- Peek: left=150 och right=100
+		wait for 2050 ns;
     
  	  verifying <= '1';
     
@@ -80,14 +61,29 @@ BEGIN
     
  	  verifying <= '0';
     
-    -- reversed
-    -- key = X"1C"
-  		-- key = X"38"
 
-		if key = X"1C" then
-		  report "Key1 test ok!";
+		if Left_Average_Audio = std_logic_vector(to_unsigned(80,20)) or Left_Average_Audio = std_logic_vector(to_unsigned(79,20))then
+		  report "Left_Average_Audio test1 ok!";
 		else 
-		  report "Key1 test Failed... >:(" severity error;
+		  report "Left_Average_Audio test1 Failed... >:(" severity error;
+		end if;
+		
+		if Right_Average_Audio = std_logic_vector(to_unsigned(75,20)) or Right_Average_Audio = std_logic_vector(to_unsigned(74,20)) then
+		  report "Right_Average_Audio test1 ok!";
+		else 
+		  report "Right_Average_Audio test1 Failed... >:(" severity error;
+		end if;
+		
+		if Left_Peak_Audio = std_logic_vector(to_unsigned(150,20)) then
+		  report "Left_Peak_Audio test1 ok!";
+		else 
+		  report "Left_Peak_Audio test1 Failed... >:(" severity error;
+		end if;
+		
+		if Right_Peak_Audio = std_logic_vector(to_unsigned(100,20)) then
+		  report "Right_Peak_Audio test1 ok!";
+		else 
+		  report "Right_Peak_Audio test1 Failed... >:(" severity error;
 		end if;
 		
 		
@@ -95,27 +91,39 @@ BEGIN
 		
 		
 		----- Test 2 -----
-		-- PS2-paket för scancode 2E (5-tangent)
-		-- 0 startbit + 00101110 (2E) + parity 1 + stop 1
-		
-		-- Vänta lite
-		wait for 1070 ns;
-
-		verifying <= '1';
+  	 -- Genomsnitt ska ges som: left=1080 och right=1075
+		-- Peek: left=1150 och right=1100
+		wait for 2050 ns;
+    
+ 	  verifying <= '1';
     
 		-- Läs av svaret från din UUT
 		wait until rising_edge(fpga_clk);
     
  	  verifying <= '0';
-		
-		-- reversed 
-		-- key = X"2E"
-		-- key = X"74"
-		
-		if key = X"2E" then
-		  report "Key2 test ok!";
+
+		if Left_Average_Audio = std_logic_vector(to_unsigned(1080,20)) or Left_Average_Audio = std_logic_vector(to_unsigned(1079,20)) or Left_Average_Audio = std_logic_vector(to_unsigned(1078,20)) then
+		  report "Left_Average_Audio test2 ok!";
 		else 
-		  report "Key2 test Failed... >:(" severity error;
+		  report "Left_Average_Audio test2 Failed... >:(" severity error;
+		end if;
+		
+		if Right_Average_Audio = std_logic_vector(to_unsigned(1075,20)) or Right_Average_Audio = std_logic_vector(to_unsigned(1074,20)) or Right_Average_Audio = std_logic_vector(to_unsigned(1073,20)) then
+		  report "Right_Average_Audio test2 ok!";
+		else 
+		  report "Right_Average_Audio test2 Failed... >:(" severity error;
+		end if;
+		
+		if Left_Peak_Audio = std_logic_vector(to_unsigned(1150,20)) then
+		  report "Left_Peak_Audio test2 ok!";
+		else 
+		  report "Left_Peak_Audio test2 Failed... >:(" severity error;
+		end if;
+		
+		if Right_Peak_Audio = std_logic_vector(to_unsigned(1100,20)) then
+		  report "Right_Peak_Audio test2 ok!";
+		else 
+		  report "Right_Peak_Audio test2 Failed... >:(" severity error;
 		end if;
 		
 		

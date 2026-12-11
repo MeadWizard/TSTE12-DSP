@@ -27,79 +27,78 @@ END analyzer_generate ;
 ARCHITECTURE behav OF analyzer_generate IS
 BEGIN
   
-  
-  
-  
-  -- OBS OBS OBS ALLT DETTA ÄR KOPIERAT FRÅN KEYBOARD TB --
-  
-  
-  
-  
-  -- do /courses/TSTE12/proj/projgrp02/flappy/questa_do_macros/keyboard_TB.do
-
+  -- do /courses/TSTE12/proj/projgrp02/flappy/questa_do_macros/analyzer_TB.do
   
   ---- Klockgenerator för systemklocka ----
 	clk_proc : process
 	begin
 		while true loop
 			fpga_clk <= '0';
-			wait for 10 ns;
+			wait for 1 ns;
 			fpga_clk <= '1';
-			wait for 10 ns;
+			wait for 1 ns;
 		end loop;
 	end process;
+
+
+
+
 
 	---- Stimuli process ----
 	stim_proc : process
 	  
 	  -- Hjälpfunktion
-    procedure send_packet(constant pkt : in std_logic_vector(10 downto 0)) is
+    procedure send_packet(constant left_pkt : in std_logic_vector(19 downto 0);
+                          constant right_pkt : in std_logic_vector(19 downto 0)) is
     begin
-      for i in 10 downto 0 loop
-        kb_data <= pkt(i);
-        wait for 20 ns; -- ge tid för data att stabilisera
-        kb_clk <= '0';
-        wait for 40 ns; -- fallande flank (data lï¿½ses in)
-        kb_clk <= '1';
-        wait for 20 ns; -- klocka hög igen
+      
+      for i in 255 downto 0 loop
+        
+        -- SEND LEFT '1'
+        Modified_Channel_in <= '1';
+        Modifed_Amplitude_in <= left_pkt;
+        wait for 2 ns; -- 
+        
+        -- SEND RIGHT '0'
+        Modified_Channel_in <= '0';
+        Modifed_Amplitude_in <= right_pkt;
+        wait for 2 ns;
+                
       end loop;
     end procedure;
 	
 	begin
 	  
-	  -- När ingen tangent är nedtryckt är båda signaler från KB höga 
-	  kb_data <= '1';
-    kb_clk  <= '1';
 	 
 		-- Reset av systemet
-		reset <= '0';
-		wait for 20 ns;  -- längre reset
 		reset <= '1';
-		wait for 20 ns;
+		wait for 4 ns; 
+		reset <= '0';
+		wait for 2 ns;
 
 
 
 		----- Test 1 -----
-		-- PS2-paket för scancode 1C (A-tangent)
-		-- 0 startbit + 0001 1100 (1C) + parity 0 + stop 1
-		-- 0 startbit + 0011 1000 (38) + parity 0 + stop 1
-		-- 1C eller 38 omvänt
-		
-		send_packet("00011100001");   -- Test 1 (1C)
-		
-		
-		
-		
-    wait for 200 ns;              -- Chilla lite
-		
-		
-		
+		-- Genomsnitt ska ges som: left=80 och right=75
+		-- Peek: left=150 och right=100
+		send_packet(std_logic_vector(to_unsigned(10,20)), std_logic_vector(to_unsigned(100,20)));
+		send_packet(std_logic_vector(to_unsigned(150,20)), std_logic_vector(to_unsigned(50,20)));
+	
+	
 		
 		----- Test 2 -----
-		-- PS2-paket för scancode 2E (5-tangent)
-		-- 0 startbit + omvänd 00101110 (2E) + parity 1 + stop 1
-		-- 2E eller 74 omvänt
-    send_packet("00111010011");   -- Test 2 (2E)
+  	 -- Genomsnitt ska ges som: left=1080 och right=1075
+		-- Peek: left=1150 och right=1100
+		send_packet(std_logic_vector(to_unsigned(1150,20)), std_logic_vector(to_unsigned(1050,20)));
+		send_packet(std_logic_vector(to_unsigned(1010,20)), std_logic_vector(to_unsigned(1100,20)));
+		
+		Modified_Channel_in <= '1';
+    Modifed_Amplitude_in <= x"FFFFF";
+    wait for 2 ns; -- 
+        
+        -- SEND RIGHT '0'
+    Modified_Channel_in <= '0';
+    Modifed_Amplitude_in <= x"FFFFF";
 		
 		wait;
 	end process;

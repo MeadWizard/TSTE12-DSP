@@ -10,8 +10,10 @@ flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2S_DAC_behav.v
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/PLL65M.vhd" -2002
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/volume_controller_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/average_analyzer_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/settings_decoder_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/keyboard_decoder_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/filter_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/reset_inv_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/ms_pulser_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/I2C_stream_behav.vhd" -2008
@@ -26,8 +28,8 @@ flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vsyncr_behav.vh
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_clk_gen_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_gen_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/xorshift_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/audio_clock_div_behav.vhd" -2008
-flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/TEST_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/bclk_div_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd" -2008

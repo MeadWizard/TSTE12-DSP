@@ -3,13 +3,14 @@ puts "Info: HDL Designer Synthesis run started"
 
 ## Set current project and folder
 if {[string length [info commands new_project]]} {
-   new_project -name VGA_struct -folder "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct"
+   open_project "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct.psp"
 } else {
    set_working_dir "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct"
 }
 
 ## Overwrite implementation folder
 if {[string length [info commands new_impl]]} {
+   delete_impl -impl VGA_struct
    new_impl -name VGA_struct
 } else {
    file delete -force VGA_struct

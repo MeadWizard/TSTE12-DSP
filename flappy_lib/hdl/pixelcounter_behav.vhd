@@ -14,8 +14,8 @@ USE ieee.numeric_std.all;
 ENTITY pixelcounter IS
    PORT( 
       hcnt    : OUT    UNSIGNED (11 DOWNTO 0);
-      clk65M  : IN     std_logic;
-      reset_n : IN     std_logic
+      reset_n : IN     std_logic;
+      clk65M  : IN     std_logic
    );
 
 -- Declarations

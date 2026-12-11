@@ -1,20 +1,22 @@
 22 serialization::archive 18 0 1 0
-0 0 0 9 16 0 0 0 22 flappy_lib.vga(struct) 3 1 0
+0 0 0 10 16 0 0 0 22 flappy_lib.vga(struct) 3 1 0
 1 22 flappy_lib.vga(struct) 25 flappy_lib.VGA(struct)__0 8 _no_attr 22 flappy_lib.VGA(struct) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 13 26 flappy_lib.vga(struct).u_0 3
-2 26 flappy_lib.vga(struct).u_0 33 flappy_lib.pixelcounter(behav)__0 0  30 flappy_lib.pixelcounter(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 187 26 flappy_lib.vga(struct).u_7 3
-3 26 flappy_lib.vga(struct).u_7 28 flappy_lib.vga_gen(behav)__0 0  25 flappy_lib.vga_gen(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 199 26 flappy_lib.vga(struct).u_1 3
-4 26 flappy_lib.vga(struct).u_1 32 flappy_lib.blank_syncr(behav)__0 0  29 flappy_lib.blank_syncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 154 26 flappy_lib.vga(struct).u_3 3
-5 26 flappy_lib.vga(struct).u_3 32 flappy_lib.linecounter(behav)__0 0  29 flappy_lib.linecounter(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 170 26 flappy_lib.vga(struct).u_2 3
-6 26 flappy_lib.vga(struct).u_2 27 flappy_lib.hsyncr(behav)__0 0  24 flappy_lib.hsyncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 162 26 flappy_lib.vga(struct).u_4 3
-7 26 flappy_lib.vga(struct).u_4 27 flappy_lib.vsyncr(behav)__0 0  24 flappy_lib.vsyncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 210 26 flappy_lib.vga(struct).u_5 3
-8 26 flappy_lib.vga(struct).u_5 35 flappy_lib.pixel_resolver(behav)__0 0  32 flappy_lib.pixel_resolver(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 177 26 flappy_lib.vga(struct).u_6 3
-9 26 flappy_lib.vga(struct).u_6 32 flappy_lib.vga_clk_gen(behav)__0 0  29 flappy_lib.vga_clk_gen(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 193 0 0 9 16 0 0 0 25 flappy_lib.VGA(struct)__0 6 1 0
-10 25 flappy_lib.VGA(struct)__0 0 0 0 16 0 0 0 0 16 0 33 flappy_lib.pixelcounter(behav)__0 6
-11 33 flappy_lib.pixelcounter(behav)__0 0 16 0 0 16 0 28 flappy_lib.vga_gen(behav)__0 6
-12 28 flappy_lib.vga_gen(behav)__0 0 16 0 0 16 0 32 flappy_lib.blank_syncr(behav)__0 6
-13 32 flappy_lib.blank_syncr(behav)__0 0 16 0 0 16 0 32 flappy_lib.linecounter(behav)__0 6
-14 32 flappy_lib.linecounter(behav)__0 0 16 0 0 16 0 27 flappy_lib.hsyncr(behav)__0 6
-15 27 flappy_lib.hsyncr(behav)__0 0 16 0 0 16 0 27 flappy_lib.vsyncr(behav)__0 6
-16 27 flappy_lib.vsyncr(behav)__0 0 16 0 0 16 0 35 flappy_lib.pixel_resolver(behav)__0 6
-17 35 flappy_lib.pixel_resolver(behav)__0 0 16 0 0 16 0 32 flappy_lib.vga_clk_gen(behav)__0 6
-18 32 flappy_lib.vga_clk_gen(behav)__0 0 16 0 0 16 0 0
+2 26 flappy_lib.vga(struct).u_0 33 flappy_lib.pixelcounter(behav)__0 0  30 flappy_lib.pixelcounter(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 210 26 flappy_lib.vga(struct).u_7 3
+3 26 flappy_lib.vga(struct).u_7 28 flappy_lib.vga_gen(behav)__0 0  25 flappy_lib.vga_gen(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 222 26 flappy_lib.vga(struct).u_1 3
+4 26 flappy_lib.vga(struct).u_1 32 flappy_lib.blank_syncr(behav)__0 0  29 flappy_lib.blank_syncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 172 26 flappy_lib.vga(struct).u_3 3
+5 26 flappy_lib.vga(struct).u_3 32 flappy_lib.linecounter(behav)__0 0  29 flappy_lib.linecounter(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 188 26 flappy_lib.vga(struct).u_2 3
+6 26 flappy_lib.vga(struct).u_2 27 flappy_lib.hsyncr(behav)__0 0  24 flappy_lib.hsyncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 180 26 flappy_lib.vga(struct).u_4 3
+7 26 flappy_lib.vga(struct).u_4 27 flappy_lib.vsyncr(behav)__0 0  24 flappy_lib.vsyncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 233 26 flappy_lib.vga(struct).u_5 3
+8 26 flappy_lib.vga(struct).u_5 35 flappy_lib.pixel_resolver(behav)__0 0  32 flappy_lib.pixel_resolver(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 195 26 flappy_lib.vga(struct).u_6 3
+9 26 flappy_lib.vga(struct).u_6 32 flappy_lib.vga_clk_gen(behav)__0 0  29 flappy_lib.vga_clk_gen(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 216 26 flappy_lib.vga(struct).u_8 3
+10 26 flappy_lib.vga(struct).u_8 29 flappy_lib.xorshift(behav)__0 0  26 flappy_lib.xorshift(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 241 0 0 10 16 0 0 0 25 flappy_lib.VGA(struct)__0 6 1 0
+11 25 flappy_lib.VGA(struct)__0 0 0 0 16 0 0 0 0 16 0 33 flappy_lib.pixelcounter(behav)__0 6
+12 33 flappy_lib.pixelcounter(behav)__0 0 16 0 0 16 0 28 flappy_lib.vga_gen(behav)__0 6
+13 28 flappy_lib.vga_gen(behav)__0 0 16 0 0 16 0 32 flappy_lib.blank_syncr(behav)__0 6
+14 32 flappy_lib.blank_syncr(behav)__0 0 16 0 0 16 0 32 flappy_lib.linecounter(behav)__0 6
+15 32 flappy_lib.linecounter(behav)__0 0 16 0 0 16 0 27 flappy_lib.hsyncr(behav)__0 6
+16 27 flappy_lib.hsyncr(behav)__0 0 16 0 0 16 0 27 flappy_lib.vsyncr(behav)__0 6
+17 27 flappy_lib.vsyncr(behav)__0 0 16 0 0 16 0 35 flappy_lib.pixel_resolver(behav)__0 6
+18 35 flappy_lib.pixel_resolver(behav)__0 0 16 0 0 16 0 32 flappy_lib.vga_clk_gen(behav)__0 6
+19 32 flappy_lib.vga_clk_gen(behav)__0 0 16 0 0 16 0 29 flappy_lib.xorshift(behav)__0 6
+20 29 flappy_lib.xorshift(behav)__0 0 16 0 0 16 0 0

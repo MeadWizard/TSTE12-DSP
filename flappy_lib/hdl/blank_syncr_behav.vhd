@@ -13,11 +13,11 @@ USE ieee.numeric_std.all;
 
 ENTITY blank_syncr IS
    PORT( 
-      clk65M      : IN     std_logic;
       reset_n     : IN     std_logic;
       vga_blank_n : OUT    std_logic;
       vblank      : IN     std_logic;
-      hblank      : IN     std_logic
+      hblank      : IN     std_logic;
+      clk65M      : IN     std_logic
    );
 
 -- Declarations

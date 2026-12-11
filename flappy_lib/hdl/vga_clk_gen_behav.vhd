@@ -13,9 +13,9 @@ USE ieee.numeric_std.all;
 
 ENTITY vga_clk_gen IS
    PORT( 
-      clk65M  : IN     std_logic;
       reset_n : IN     std_logic;
-      vga_clk : OUT    std_logic
+      vga_clk : OUT    std_logic;
+      clk65M  : IN     std_logic
    );
 
 -- Declarations

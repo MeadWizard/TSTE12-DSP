@@ -1,56 +1,60 @@
 22 serialization::archive 18 0 1 0
-0 0 0 27 32 0 0 0 27 flappy_lib.top_view(struct) 3 1 0
-1 27 flappy_lib.top_view(struct) 30 flappy_lib.top_view(struct)__0 8 _no_attr 27 flappy_lib.top_view(struct) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 13 32 flappy_lib.top_view(struct).u_10 3
-2 32 flappy_lib.top_view(struct).u_10 38 flappy_lib.volume_controller(behav)__0 0  35 flappy_lib.volume_controller(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 376 35 flappy_lib.top_view(struct).u_6.u_4 3
-3 35 flappy_lib.top_view(struct).u_6.u_4 27 flappy_lib.vsyncr(behav)__0 0  24 flappy_lib.vsyncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 213 31 flappy_lib.top_view(struct).u_7 3
-4 31 flappy_lib.top_view(struct).u_7 36 flappy_lib.audio_clock_div(behav)__0 0  33 flappy_lib.audio_clock_div(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 333 31 flappy_lib.top_view(struct).u_2 3
-5 31 flappy_lib.top_view(struct).u_2 30 flappy_lib.reset_inv(behav)__0 0  27 flappy_lib.reset_inv(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 355 35 flappy_lib.top_view(struct).u_6.u_1 3
-6 35 flappy_lib.top_view(struct).u_6.u_1 32 flappy_lib.blank_syncr(behav)__0 0  29 flappy_lib.blank_syncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 156 35 flappy_lib.top_view(struct).u_0.u_1 3
-7 35 flappy_lib.top_view(struct).u_0.u_1 28 flappy_lib.I2S_ADC(behav)__0 0  25 flappy_lib.I2S_ADC(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd 101 32 flappy_lib.top_view(struct).u_12 3
-8 32 flappy_lib.top_view(struct).u_12 37 flappy_lib.settings_decoder(behav)__0 0  34 flappy_lib.settings_decoder(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 365 35 flappy_lib.top_view(struct).u_6.u_0 3
-9 35 flappy_lib.top_view(struct).u_6.u_0 33 flappy_lib.pixelcounter(behav)__0 0  30 flappy_lib.pixelcounter(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 190 31 flappy_lib.top_view(struct).u_9 3
-10 31 flappy_lib.top_view(struct).u_9 29 flappy_lib.bclk_div(behav)__0 0  26 flappy_lib.bclk_div(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 339 35 flappy_lib.top_view(struct).u_6.u_5 3
-11 35 flappy_lib.top_view(struct).u_6.u_5 35 flappy_lib.pixel_resolver(behav)__0 0  32 flappy_lib.pixel_resolver(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 179 31 flappy_lib.top_view(struct).u_0 3
-12 31 flappy_lib.top_view(struct).u_0 25 flappy_lib.I2S(struct)__0 0  22 flappy_lib.I2S(struct) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 291 31 flappy_lib.top_view(struct).u_3 3
-13 31 flappy_lib.top_view(struct).u_3 25 flappy_lib.I2C(struct)__0 0  22 flappy_lib.I2C(struct) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 284 35 flappy_lib.top_view(struct).u_0.u_0 3
-14 35 flappy_lib.top_view(struct).u_0.u_0 30 flappy_lib.one_pulse(behav)__0 0  27 flappy_lib.one_pulse(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd 122 35 flappy_lib.top_view(struct).u_0.u_2 3
-15 35 flappy_lib.top_view(struct).u_0.u_2 28 flappy_lib.I2S_DAC(behav)__0 0  25 flappy_lib.I2S_DAC(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd 111 31 flappy_lib.top_view(struct).u_1 3
-16 31 flappy_lib.top_view(struct).u_1 25 flappy_lib.PLL65M(SYN)__0 0  22 flappy_lib.PLL65M(SYN) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 305 35 flappy_lib.top_view(struct).u_3.u_0 3
-17 35 flappy_lib.top_view(struct).u_3.u_0 30 flappy_lib.ms_pulser(behav)__0 0  27 flappy_lib.ms_pulser(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2c_struct.vhd 84 35 flappy_lib.top_view(struct).u_6.u_6 3
-18 35 flappy_lib.top_view(struct).u_6.u_6 32 flappy_lib.vga_clk_gen(behav)__0 0  29 flappy_lib.vga_clk_gen(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 196 35 flappy_lib.top_view(struct).u_3.u_1 3
-19 35 flappy_lib.top_view(struct).u_3.u_1 31 flappy_lib.I2C_stream(behav)__0 0  28 flappy_lib.I2C_stream(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2c_struct.vhd 76 31 flappy_lib.top_view(struct).u_4 3
-20 31 flappy_lib.top_view(struct).u_4 28 flappy_lib.Gruppnr(behav)__0 0  25 flappy_lib.Gruppnr(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 279 31 flappy_lib.top_view(struct).u_5 3
-21 31 flappy_lib.top_view(struct).u_5 30 flappy_lib.reset_led(behav)__0 0  27 flappy_lib.reset_led(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 360 31 flappy_lib.top_view(struct).u_6 3
-22 31 flappy_lib.top_view(struct).u_6 25 flappy_lib.VGA(struct)__0 0  22 flappy_lib.VGA(struct) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 317 32 flappy_lib.top_view(struct).u_13 3
-23 32 flappy_lib.top_view(struct).u_13 37 flappy_lib.keyboard_decoder(behav)__0 0  34 flappy_lib.keyboard_decoder(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 346 35 flappy_lib.top_view(struct).u_6.u_3 3
-24 35 flappy_lib.top_view(struct).u_6.u_3 32 flappy_lib.linecounter(behav)__0 0  29 flappy_lib.linecounter(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 172 35 flappy_lib.top_view(struct).u_6.u_2 3
-25 35 flappy_lib.top_view(struct).u_6.u_2 27 flappy_lib.hsyncr(behav)__0 0  24 flappy_lib.hsyncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 164 35 flappy_lib.top_view(struct).u_6.u_7 3
-26 35 flappy_lib.top_view(struct).u_6.u_7 28 flappy_lib.vga_gen(behav)__0 0  25 flappy_lib.vga_gen(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 202 31 flappy_lib.top_view(struct).u_8 3
-27 31 flappy_lib.top_view(struct).u_8 25 flappy_lib.TEST(behav)__0 0  22 flappy_lib.TEST(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 312 0 0 27 32 0 0 0 27 flappy_lib.vsyncr(behav)__0 6 1 0
-28 27 flappy_lib.vsyncr(behav)__0 0 0 0 16 0 0 0 0 16 0 30 flappy_lib.reset_inv(behav)__0 6
-29 30 flappy_lib.reset_inv(behav)__0 0 16 0 0 16 0 32 flappy_lib.blank_syncr(behav)__0 6
-30 32 flappy_lib.blank_syncr(behav)__0 0 16 0 0 16 0 33 flappy_lib.pixelcounter(behav)__0 6
-31 33 flappy_lib.pixelcounter(behav)__0 0 16 0 0 16 0 38 flappy_lib.volume_controller(behav)__0 6
-32 38 flappy_lib.volume_controller(behav)__0 0 16 0 0 16 0 28 flappy_lib.I2S_ADC(behav)__0 6
-33 28 flappy_lib.I2S_ADC(behav)__0 0 16 0 0 16 0 29 flappy_lib.bclk_div(behav)__0 6
-34 29 flappy_lib.bclk_div(behav)__0 0 16 0 0 16 0 37 flappy_lib.keyboard_decoder(behav)__0 6
-35 37 flappy_lib.keyboard_decoder(behav)__0 0 16 0 0 16 0 32 flappy_lib.linecounter(behav)__0 6
-36 32 flappy_lib.linecounter(behav)__0 0 16 0 0 16 0 37 flappy_lib.settings_decoder(behav)__0 6
-37 37 flappy_lib.settings_decoder(behav)__0 0 16 0 0 16 0 25 flappy_lib.I2S(struct)__0 6
-38 25 flappy_lib.I2S(struct)__0 0 16 0 0 16 0 28 flappy_lib.I2S_DAC(behav)__0 6
-39 28 flappy_lib.I2S_DAC(behav)__0 0 16 0 0 16 0 25 flappy_lib.I2C(struct)__0 6
-40 25 flappy_lib.I2C(struct)__0 0 16 0 0 16 0 25 flappy_lib.PLL65M(SYN)__0 6
-41 25 flappy_lib.PLL65M(SYN)__0 0 16 0 0 16 0 30 flappy_lib.ms_pulser(behav)__0 6
-42 30 flappy_lib.ms_pulser(behav)__0 0 16 0 0 16 0 36 flappy_lib.audio_clock_div(behav)__0 6
-43 36 flappy_lib.audio_clock_div(behav)__0 0 16 0 0 16 0 28 flappy_lib.Gruppnr(behav)__0 6
-44 28 flappy_lib.Gruppnr(behav)__0 0 16 0 0 16 0 31 flappy_lib.I2C_stream(behav)__0 6
-45 31 flappy_lib.I2C_stream(behav)__0 0 16 0 0 16 0 35 flappy_lib.pixel_resolver(behav)__0 6
-46 35 flappy_lib.pixel_resolver(behav)__0 0 16 0 0 16 0 32 flappy_lib.vga_clk_gen(behav)__0 6
-47 32 flappy_lib.vga_clk_gen(behav)__0 0 16 0 0 16 0 30 flappy_lib.one_pulse(behav)__0 6
-48 30 flappy_lib.one_pulse(behav)__0 0 16 0 0 16 0 25 flappy_lib.VGA(struct)__0 6
-49 25 flappy_lib.VGA(struct)__0 0 16 0 0 16 0 30 flappy_lib.reset_led(behav)__0 6
-50 30 flappy_lib.reset_led(behav)__0 0 16 0 0 16 0 27 flappy_lib.hsyncr(behav)__0 6
-51 27 flappy_lib.hsyncr(behav)__0 0 16 0 0 16 0 28 flappy_lib.vga_gen(behav)__0 6
-52 28 flappy_lib.vga_gen(behav)__0 0 16 0 0 16 0 30 flappy_lib.top_view(struct)__0 6
-53 30 flappy_lib.top_view(struct)__0 0 16 0 0 16 0 25 flappy_lib.TEST(behav)__0 6
-54 25 flappy_lib.TEST(behav)__0 0 16 0 0 16 0 0
+0 0 0 29 32 0 0 0 32 flappy_lib.top_view(struct).u_11 3 1 0
+1 32 flappy_lib.top_view(struct).u_11 29 flappy_lib.analyzer(behav)__0 0  26 flappy_lib.analyzer(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 368 27 flappy_lib.top_view(struct) 3
+2 27 flappy_lib.top_view(struct) 30 flappy_lib.top_view(struct)__0 8 _no_attr 27 flappy_lib.top_view(struct) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 13 32 flappy_lib.top_view(struct).u_10 3
+3 32 flappy_lib.top_view(struct).u_10 38 flappy_lib.volume_controller(behav)__0 0  35 flappy_lib.volume_controller(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 434 35 flappy_lib.top_view(struct).u_6.u_4 3
+4 35 flappy_lib.top_view(struct).u_6.u_4 27 flappy_lib.vsyncr(behav)__0 0  24 flappy_lib.vsyncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 239 31 flappy_lib.top_view(struct).u_7 3
+5 31 flappy_lib.top_view(struct).u_7 36 flappy_lib.audio_clock_div(behav)__0 0  33 flappy_lib.audio_clock_div(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 379 31 flappy_lib.top_view(struct).u_2 3
+6 31 flappy_lib.top_view(struct).u_2 30 flappy_lib.reset_inv(behav)__0 0  27 flappy_lib.reset_inv(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 411 35 flappy_lib.top_view(struct).u_6.u_1 3
+7 35 flappy_lib.top_view(struct).u_6.u_1 32 flappy_lib.blank_syncr(behav)__0 0  29 flappy_lib.blank_syncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 176 35 flappy_lib.top_view(struct).u_0.u_1 3
+8 35 flappy_lib.top_view(struct).u_0.u_1 28 flappy_lib.I2S_ADC(behav)__0 0  25 flappy_lib.I2S_ADC(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd 101 32 flappy_lib.top_view(struct).u_12 3
+9 32 flappy_lib.top_view(struct).u_12 37 flappy_lib.settings_decoder(behav)__0 0  34 flappy_lib.settings_decoder(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 421 35 flappy_lib.top_view(struct).u_6.u_0 3
+10 35 flappy_lib.top_view(struct).u_6.u_0 33 flappy_lib.pixelcounter(behav)__0 0  30 flappy_lib.pixelcounter(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 216 31 flappy_lib.top_view(struct).u_9 3
+11 31 flappy_lib.top_view(struct).u_9 29 flappy_lib.bclk_div(behav)__0 0  26 flappy_lib.bclk_div(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 385 32 flappy_lib.top_view(struct).u_13 3
+12 32 flappy_lib.top_view(struct).u_13 37 flappy_lib.keyboard_decoder(behav)__0 0  34 flappy_lib.keyboard_decoder(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 402 35 flappy_lib.top_view(struct).u_6.u_3 3
+13 35 flappy_lib.top_view(struct).u_6.u_3 32 flappy_lib.linecounter(behav)__0 0  29 flappy_lib.linecounter(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 192 35 flappy_lib.top_view(struct).u_6.u_6 3
+14 35 flappy_lib.top_view(struct).u_6.u_6 32 flappy_lib.vga_clk_gen(behav)__0 0  29 flappy_lib.vga_clk_gen(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 222 32 flappy_lib.top_view(struct).u_14 3
+15 32 flappy_lib.top_view(struct).u_14 27 flappy_lib.filter(behav)__0 0  24 flappy_lib.filter(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 392 35 flappy_lib.top_view(struct).u_3.u_1 3
+16 35 flappy_lib.top_view(struct).u_3.u_1 31 flappy_lib.I2C_stream(behav)__0 0  28 flappy_lib.I2C_stream(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2c_struct.vhd 76 35 flappy_lib.top_view(struct).u_6.u_5 3
+17 35 flappy_lib.top_view(struct).u_6.u_5 35 flappy_lib.pixel_resolver(behav)__0 0  32 flappy_lib.pixel_resolver(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 199 31 flappy_lib.top_view(struct).u_0 3
+18 31 flappy_lib.top_view(struct).u_0 25 flappy_lib.I2S(struct)__0 0  22 flappy_lib.I2S(struct) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 326 31 flappy_lib.top_view(struct).u_3 3
+19 31 flappy_lib.top_view(struct).u_3 25 flappy_lib.I2C(struct)__0 0  22 flappy_lib.I2C(struct) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 319 35 flappy_lib.top_view(struct).u_0.u_0 3
+20 35 flappy_lib.top_view(struct).u_0.u_0 30 flappy_lib.one_pulse(behav)__0 0  27 flappy_lib.one_pulse(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd 122 35 flappy_lib.top_view(struct).u_0.u_2 3
+21 35 flappy_lib.top_view(struct).u_0.u_2 28 flappy_lib.I2S_DAC(behav)__0 0  25 flappy_lib.I2S_DAC(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2s_struct.vhd 111 31 flappy_lib.top_view(struct).u_1 3
+22 31 flappy_lib.top_view(struct).u_1 25 flappy_lib.PLL65M(SYN)__0 0  22 flappy_lib.PLL65M(SYN) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 340 31 flappy_lib.top_view(struct).u_4 3
+23 31 flappy_lib.top_view(struct).u_4 28 flappy_lib.Gruppnr(behav)__0 0  25 flappy_lib.Gruppnr(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 314 31 flappy_lib.top_view(struct).u_6 3
+24 31 flappy_lib.top_view(struct).u_6 25 flappy_lib.VGA(struct)__0 0  22 flappy_lib.VGA(struct) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 347 31 flappy_lib.top_view(struct).u_5 3
+25 31 flappy_lib.top_view(struct).u_5 30 flappy_lib.reset_led(behav)__0 0  27 flappy_lib.reset_led(behav) 72 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/top_view_struct.vhd 416 35 flappy_lib.top_view(struct).u_6.u_2 3
+26 35 flappy_lib.top_view(struct).u_6.u_2 27 flappy_lib.hsyncr(behav)__0 0  24 flappy_lib.hsyncr(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 184 35 flappy_lib.top_view(struct).u_6.u_7 3
+27 35 flappy_lib.top_view(struct).u_6.u_7 28 flappy_lib.vga_gen(behav)__0 0  25 flappy_lib.vga_gen(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 228 35 flappy_lib.top_view(struct).u_3.u_0 3
+28 35 flappy_lib.top_view(struct).u_3.u_0 30 flappy_lib.ms_pulser(behav)__0 0  27 flappy_lib.ms_pulser(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/i2c_struct.vhd 84 35 flappy_lib.top_view(struct).u_6.u_8 3
+29 35 flappy_lib.top_view(struct).u_6.u_8 29 flappy_lib.xorshift(behav)__0 0  26 flappy_lib.xorshift(behav) 67 /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd 247 0 0 29 32 0 0 0 29 flappy_lib.analyzer(behav)__0 6 1 0
+30 29 flappy_lib.analyzer(behav)__0 0 0 0 16 0 0 0 0 16 0 30 flappy_lib.top_view(struct)__0 6
+31 30 flappy_lib.top_view(struct)__0 0 16 0 0 16 0 27 flappy_lib.vsyncr(behav)__0 6
+32 27 flappy_lib.vsyncr(behav)__0 0 16 0 0 16 0 30 flappy_lib.reset_inv(behav)__0 6
+33 30 flappy_lib.reset_inv(behav)__0 0 16 0 0 16 0 32 flappy_lib.blank_syncr(behav)__0 6
+34 32 flappy_lib.blank_syncr(behav)__0 0 16 0 0 16 0 38 flappy_lib.volume_controller(behav)__0 6
+35 38 flappy_lib.volume_controller(behav)__0 0 16 0 0 16 0 28 flappy_lib.I2S_ADC(behav)__0 6
+36 28 flappy_lib.I2S_ADC(behav)__0 0 16 0 0 16 0 29 flappy_lib.bclk_div(behav)__0 6
+37 29 flappy_lib.bclk_div(behav)__0 0 16 0 0 16 0 37 flappy_lib.keyboard_decoder(behav)__0 6
+38 37 flappy_lib.keyboard_decoder(behav)__0 0 16 0 0 16 0 32 flappy_lib.linecounter(behav)__0 6
+39 32 flappy_lib.linecounter(behav)__0 0 16 0 0 16 0 37 flappy_lib.settings_decoder(behav)__0 6
+40 37 flappy_lib.settings_decoder(behav)__0 0 16 0 0 16 0 25 flappy_lib.I2S(struct)__0 6
+41 25 flappy_lib.I2S(struct)__0 0 16 0 0 16 0 28 flappy_lib.I2S_DAC(behav)__0 6
+42 28 flappy_lib.I2S_DAC(behav)__0 0 16 0 0 16 0 25 flappy_lib.I2C(struct)__0 6
+43 25 flappy_lib.I2C(struct)__0 0 16 0 0 16 0 25 flappy_lib.PLL65M(SYN)__0 6
+44 25 flappy_lib.PLL65M(SYN)__0 0 16 0 0 16 0 33 flappy_lib.pixelcounter(behav)__0 6
+45 33 flappy_lib.pixelcounter(behav)__0 0 16 0 0 16 0 27 flappy_lib.filter(behav)__0 6
+46 27 flappy_lib.filter(behav)__0 0 16 0 0 16 0 30 flappy_lib.ms_pulser(behav)__0 6
+47 30 flappy_lib.ms_pulser(behav)__0 0 16 0 0 16 0 36 flappy_lib.audio_clock_div(behav)__0 6
+48 36 flappy_lib.audio_clock_div(behav)__0 0 16 0 0 16 0 28 flappy_lib.Gruppnr(behav)__0 6
+49 28 flappy_lib.Gruppnr(behav)__0 0 16 0 0 16 0 35 flappy_lib.pixel_resolver(behav)__0 6
+50 35 flappy_lib.pixel_resolver(behav)__0 0 16 0 0 16 0 31 flappy_lib.I2C_stream(behav)__0 6
+51 31 flappy_lib.I2C_stream(behav)__0 0 16 0 0 16 0 30 flappy_lib.one_pulse(behav)__0 6
+52 30 flappy_lib.one_pulse(behav)__0 0 16 0 0 16 0 32 flappy_lib.vga_clk_gen(behav)__0 6
+53 32 flappy_lib.vga_clk_gen(behav)__0 0 16 0 0 16 0 30 flappy_lib.reset_led(behav)__0 6
+54 30 flappy_lib.reset_led(behav)__0 0 16 0 0 16 0 25 flappy_lib.VGA(struct)__0 6
+55 25 flappy_lib.VGA(struct)__0 0 16 0 0 16 0 27 flappy_lib.hsyncr(behav)__0 6
+56 27 flappy_lib.hsyncr(behav)__0 0 16 0 0 16 0 28 flappy_lib.vga_gen(behav)__0 6
+57 28 flappy_lib.vga_gen(behav)__0 0 16 0 0 16 0 29 flappy_lib.xorshift(behav)__0 6
+58 29 flappy_lib.xorshift(behav)__0 0 16 0 0 16 0 0

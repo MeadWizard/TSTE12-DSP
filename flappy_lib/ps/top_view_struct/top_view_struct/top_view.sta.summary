@@ -3,39 +3,39 @@ Timing Analyzer Summary
 ------------------------------------------------------------
 
 Type  : Slow 1200mV 85C Model Setup 'fpga_clk'
-Slack : -13.447
-TNS   : -513.755
+Slack : -13.877
+TNS   : -521.591
 
 Type  : Slow 1200mV 85C Model Hold 'fpga_clk'
-Slack : 0.403
+Slack : 0.401
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'fpga_clk'
-Slack : 9.510
+Slack : 9.512
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ix40034z49270/combout'
-Slack : 9.976
+Slack : 9.975
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ix55123z49272/combout'
-Slack : 9.977
+Slack : 9.976
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Setup 'fpga_clk'
-Slack : -10.407
-TNS   : -393.259
+Slack : -10.713
+TNS   : -397.399
 
 Type  : Slow 1200mV 0C Model Hold 'fpga_clk'
-Slack : 0.355
+Slack : 0.353
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'fpga_clk'
-Slack : 9.523
+Slack : 9.525
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ix40034z49270/combout'
-Slack : 9.980
+Slack : 9.950
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ix55123z49272/combout'
@@ -43,23 +43,23 @@ Slack : 9.981
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Setup 'fpga_clk'
-Slack : 3.665
+Slack : 3.499
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Hold 'fpga_clk'
-Slack : 0.182
+Slack : 0.181
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'fpga_clk'
-Slack : 9.365
+Slack : 9.364
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ix40034z49270/combout'
-Slack : 9.982
+Slack : 9.971
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ix55123z49272/combout'
-Slack : 9.982
+Slack : 9.983
 TNS   : 0.000
 
 ------------------------------------------------------------

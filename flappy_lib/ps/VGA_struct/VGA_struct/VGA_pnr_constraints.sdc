@@ -11,7 +11,7 @@
 # Precision Generated
 create_clock [get_ports {clk65M}] -name {clk65M} -period 20 -waveform {0 10}
 create_clock [get_pins {ix55169z49270|combout}] -name {ix55169z49270/combout} -period 20 -waveform {0 10}
-create_clock [get_pins {ix7884z49272|combout}] -name {ix7884z49272/combout} -period 20 -waveform {0 10}
+create_clock [get_pins {ix7884z49273|combout}] -name {ix7884z49273/combout} -period 20 -waveform {0 10}
 
 ##########################
 # create generated clock #

@@ -19,8 +19,7 @@
 # Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_atoms.vhd" ...
 # Info: [42502]: Analyzing input file "/sw/mentor/precision_2021.1/Mgc_home/pkgs/psr/techlibs/cycloneive_components.vhd" ...
 # Info: [42502]: Analyzing input file "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd" ...
-# Error: [42512]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 345: Use of undeclared identifier 'hcount'
-# Error: [42549]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 345: Either Type mismatch or no visible function for this case
+# Error: [42512]: "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd", line 466: Use of undeclared identifier 'clk'
 # Error: [40008]: HDL analysis failed.
 # Error: [7502]: Can not run place_and_route.
 # Info: HDL Designer Synthesis run finished

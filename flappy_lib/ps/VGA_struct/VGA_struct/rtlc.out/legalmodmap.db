@@ -4,6 +4,7 @@ vsyncr vsyncr
 vga_clk_gen vga_clk_gen
 vga_gen vga_gen
 blank_syncr blank_syncr
+xorshift xorshift
 VGA VGA
 pixel_resolver pixel_resolver
 pixelcounter pixelcounter

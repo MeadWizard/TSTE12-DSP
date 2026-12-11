@@ -19,8 +19,18 @@ average_volume_right[6] => average_volume_right_ibuf_6_.DATA
 average_volume_right[7] => average_volume_right_ibuf_7_.DATA
 average_volume_right[8] => average_volume_right_ibuf_8_.DATA
 average_volume_right[9] => average_volume_right_ibuf_9_.DATA
+balance_setting[0] => balance_setting_ibuf_0_.DATA
+balance_setting[1] => balance_setting_ibuf_1_.DATA
+balance_setting[2] => balance_setting_ibuf_2_.DATA
+balance_setting[3] => balance_setting_ibuf_3_.DATA
 clk65M => clk65M_ibuf.DATA
 reset_n => reset_n_ibuf.DATA
+vga_background_magic => vga_background_magic_ibuf.DATA
+vga_next_background => vga_next_background_ibuf.DATA
+volume_setting[0] => volume_setting_ibuf_0_.DATA
+volume_setting[1] => volume_setting_ibuf_1_.DATA
+volume_setting[2] => volume_setting_ibuf_2_.DATA
+volume_setting[3] => volume_setting_ibuf_3_.DATA
 vga_b[0] <= vga_b_obuf_0_.OUT
 vga_b[1] <= vga_b_obuf_1_.OUT
 vga_b[2] <= vga_b_obuf_2_.OUT
@@ -52,20 +62,52 @@ vga_sync <= vga_sync_obuf.OUT
 vga_vsync_n <= vga_vsync_n_obuf.OUT
 
 
-|VGA|inc_6_0:U_5_rtlc2_1678_inc_23
+|VGA|inc_7_0:U_5_rtlc_6041_inc_155
 cin => ~NO_FANOUT~
-a[0] => ix24_fadd.DATAA
-a[1] => ix28_fadd.DATAA
-a[2] => ix32_fadd.DATAA
-a[3] => ix36_fadd.DATAA
-a[4] => ix40_fadd.DATAA
-a[5] => ix42_fadd.DATAA
-d[0] <= ix24_fadd.COMBOUT
-d[1] <= ix28_fadd.COMBOUT
-d[2] <= ix32_fadd.COMBOUT
-d[3] <= ix36_fadd.COMBOUT
-d[4] <= ix40_fadd.COMBOUT
-d[5] <= ix42_fadd.COMBOUT
+a[0] => ix25_fadd.DATAA
+a[1] => ix29_fadd.DATAA
+a[2] => ix33_fadd.DATAA
+a[3] => ix37_fadd.DATAA
+a[4] => ix41_fadd.DATAA
+a[5] => ix45_fadd.DATAA
+a[6] => ix49_fadd.DATAA
+d[0] <= ix25_fadd.COMBOUT
+d[1] <= ix29_fadd.COMBOUT
+d[2] <= ix33_fadd.COMBOUT
+d[3] <= ix37_fadd.COMBOUT
+d[4] <= ix41_fadd.COMBOUT
+d[5] <= ix45_fadd.COMBOUT
+d[6] <= ix49_fadd.COMBOUT
+cout <= ix49_fadd_buf.COMBOUT
+
+
+|VGA|inc_5_0:U_5_rtlc5_7539_sub_45
+cin => ~NO_FANOUT~
+a[0] => ix18_fadd.DATAA
+a[1] => ix20_fadd.DATAA
+a[2] => ix22_fadd.DATAA
+a[3] => ix24_fadd.DATAA
+a[4] => ix26_fadd.DATAA
+d[0] <= <GND>
+d[1] <= <GND>
+d[2] <= <GND>
+d[3] <= <GND>
+d[4] <= ix26_fadd.COMBOUT
+cout <= <GND>
+
+
+|VGA|inc_5_1:U_5_rtlc_2674_sub_143
+cin => ~NO_FANOUT~
+a[0] => ix14_fadd.DATAA
+a[1] => ix16_fadd.DATAA
+a[2] => ix20_fadd.DATAA
+a[3] => ix24_fadd.DATAA
+a[4] => ix26_fadd.DATAA
+d[0] <= <GND>
+d[1] <= <GND>
+d[2] <= ix20_fadd.COMBOUT
+d[3] <= ix24_fadd.COMBOUT
+d[4] <= ix26_fadd.COMBOUT
 cout <= <GND>
 
 

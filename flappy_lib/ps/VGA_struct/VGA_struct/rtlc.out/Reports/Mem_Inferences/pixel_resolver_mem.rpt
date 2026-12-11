@@ -1,17 +1,72 @@
 Inferred ROM
 ------------
-  1. Instance: rtlc_new_reduced_rom_I4
+  1. Instance: rtlc_new_reduced_rom_I15
     File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
     port 1  address width: 9
     port 1  data width: 1
 
-  2. Instance: rtlc_new_rom_I5
+  2. Instance: rtlc_new_reduced_rom_I16
     File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
-    port 1  address width: 6
-    port 1  data width: 6
+    port 1  address width: 9
+    port 1  data width: 1
 
-  3. Instance: rtlc2n4794[0]_I1_I6
-    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: rtlc2n4794[0]
+  3. Instance: rtlc_new_reduced_rom_I17
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
+    port 1  address width: 9
+    port 1  data width: 1
+
+  4. Instance: rtlc_new_reduced_rom_I18
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
+    port 1  address width: 9
+    port 1  data width: 1
+
+  5. Instance: rtlc_reduced_addr_rom_I20
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
+    port 1  address width: 5
+    port 1  data width: 1
+
+  6. Instance: rtlc_new_reduced_rom_I21
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
+    port 1  address width: 9
+    port 1  data width: 1
+
+  7. Instance: rtlc_new_reduced_rom_I22
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
+    port 1  address width: 9
+    port 1  data width: 1
+
+  8. Instance: rtlc_reduced_addr_rom_I24
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: netlist_rom
+    port 1  address width: 5
+    port 1  data width: 1
+
+  9. Instance: rtlc_reduced_addr_rom_I28
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: rtlc5n23396[0]
     port 1  address width: 6
     port 1  data width: 5
+
+  10. Instance: rtlc_reduced_addr_rom_I29
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: rtlc5n22010[0]
+    port 1  address width: 7
+    port 1  data width: 5
+
+  11. Instance: rtlc_reduced_addr_rom_I30
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: rtlc5n22703[0]
+    port 1  address width: 7
+    port 1  data width: 5
+
+  12. Instance: rtlc_new_rom_I31
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: rtlc5n22241[0]
+    port 1  address width: 5
+    port 1  data width: 4
+
+  13. Instance: rtlc_new_rom_I32
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: rtlc5n23627[0]
+    port 1  address width: 5
+    port 1  data width: 4
+
+  14. Instance: rtlc_new_rom_I33
+    File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd , Net: rtlc5n22934[0]
+    port 1  address width: 5
+    port 1  data width: 4
 

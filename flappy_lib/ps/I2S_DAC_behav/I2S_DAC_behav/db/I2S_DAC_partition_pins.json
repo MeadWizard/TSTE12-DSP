@@ -1,0 +1,113 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "DACDAT",
+					"strict" : false
+				},
+				{
+					"name" : "DACLRC",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[19]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[18]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[17]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[16]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[15]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[14]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[13]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[12]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[11]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[10]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[9]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[8]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[7]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[6]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[5]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[4]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[3]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[2]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[1]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_amplitude[0]",
+					"strict" : false
+				},
+				{
+					"name" : "DAC_channel",
+					"strict" : false
+				},
+				{
+					"name" : "bclk_pulse_fall",
+					"strict" : false
+				},
+				{
+					"name" : "pll_clk",
+					"strict" : false
+				},
+				{
+					"name" : "reset_n",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

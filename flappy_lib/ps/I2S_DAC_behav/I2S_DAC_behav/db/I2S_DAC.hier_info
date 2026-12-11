@@ -1,0 +1,30 @@
+|I2S_DAC
+DACLRC => DACLRC_ibuf.DATA
+DAC_amplitude[0] => DAC_amplitude_ibuf_0_.DATA
+DAC_amplitude[1] => DAC_amplitude_ibuf_1_.DATA
+DAC_amplitude[2] => DAC_amplitude_ibuf_2_.DATA
+DAC_amplitude[3] => DAC_amplitude_ibuf_3_.DATA
+DAC_amplitude[4] => DAC_amplitude_ibuf_4_.DATA
+DAC_amplitude[5] => DAC_amplitude_ibuf_5_.DATA
+DAC_amplitude[6] => DAC_amplitude_ibuf_6_.DATA
+DAC_amplitude[7] => DAC_amplitude_ibuf_7_.DATA
+DAC_amplitude[8] => DAC_amplitude_ibuf_8_.DATA
+DAC_amplitude[9] => DAC_amplitude_ibuf_9_.DATA
+DAC_amplitude[10] => DAC_amplitude_ibuf_10_.DATA
+DAC_amplitude[11] => DAC_amplitude_ibuf_11_.DATA
+DAC_amplitude[12] => DAC_amplitude_ibuf_12_.DATA
+DAC_amplitude[13] => DAC_amplitude_ibuf_13_.DATA
+DAC_amplitude[14] => DAC_amplitude_ibuf_14_.DATA
+DAC_amplitude[15] => DAC_amplitude_ibuf_15_.DATA
+DAC_amplitude[16] => DAC_amplitude_ibuf_16_.DATA
+DAC_amplitude[17] => DAC_amplitude_ibuf_17_.DATA
+DAC_amplitude[18] => DAC_amplitude_ibuf_18_.DATA
+DAC_amplitude[19] => DAC_amplitude_ibuf_19_.DATA
+DAC_channel => DAC_channel_ibuf.DATA
+bclk_pulse => ~NO_FANOUT~
+bclk_pulse_fall => bclk_pulse_fall_ibuf.DATA
+pll_clk => pll_clk_ibuf.DATA
+reset_n => reset_n_ibuf.DATA
+DACDAT <= DACDAT_obuf.OUT
+
+

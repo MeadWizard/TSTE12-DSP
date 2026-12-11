@@ -12,4 +12,5 @@ flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vsyncr_behav.vh
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/pixel_resolver_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_clk_gen_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_gen_behav.vhd" -2008
+flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/xorshift_behav.vhd" -2008
 flappy_lib "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hdl/vga_struct.vhd" -2008

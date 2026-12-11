@@ -106,16 +106,6 @@ BEGIN
   I2C_dat <= 'Z' when out_bool = '1' else '0';
   I2C_clk <= 'Z' when i2c_clk_bool = '1' else '0';
   
-  process(pll_clock, ms_pulse)
-  
-  begin
-    if reset_n = '0' then
-      
-    elsif rising_edge(pll_clock) then
-      if ms_pulse = '1' then
-        
-      end if;
-    end if;
-  end process;
+
 END ARCHITECTURE behav;
 

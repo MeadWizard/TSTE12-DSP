@@ -22,7 +22,7 @@ model (Symbol
 commonDM (CommonDM
 ldm (LogicalDM
 ordering 1
-suid 22,0
+suid 30,0
 usingSuid 1
 emptyRow *1 (LEmptyRow
 )
@@ -70,10 +70,10 @@ n "vcnt"
 t "unsigned"
 b "(11 DOWNTO 0)"
 o 1
-suid 19,0
+suid 27,0
 )
 )
-uid 415,0
+uid 517,0
 )
 *15 (LogPort
 port (LogicalPort
@@ -81,11 +81,11 @@ lang 11
 decl (Decl
 n "vga_hsync_n"
 t "std_logic"
-o 4
-suid 20,0
+o 3
+suid 28,0
 )
 )
-uid 417,0
+uid 519,0
 )
 *16 (LogPort
 port (LogicalPort
@@ -93,11 +93,11 @@ lang 11
 decl (Decl
 n "clk65M"
 t "std_logic"
-o 2
-suid 21,0
+o 4
+suid 29,0
 )
 )
-uid 419,0
+uid 521,0
 )
 *17 (LogPort
 port (LogicalPort
@@ -105,11 +105,11 @@ lang 11
 decl (Decl
 n "reset_n"
 t "std_logic"
-o 3
-suid 22,0
+o 2
+suid 30,0
 )
 )
-uid 421,0
+uid 523,0
 )
 ]
 )
@@ -165,25 +165,25 @@ uid 71,0
 litem &14
 pos 0
 dimension 20
-uid 416,0
+uid 518,0
 )
 *24 (MRCItem
 litem &15
 pos 1
 dimension 20
-uid 418,0
+uid 520,0
 )
 *25 (MRCItem
 litem &16
 pos 2
 dimension 20
-uid 420,0
+uid 522,0
 )
 *26 (MRCItem
 litem &17
 pos 3
 dimension 20
-uid 422,0
+uid 524,0
 )
 ]
 )
@@ -454,19 +454,19 @@ value "/courses/TSTE12/proj/projgrp02/flappy/flappy_lib/hds/linecounter"
 )
 (vvPair
 variable "date"
-value "11/26/26"
+value "12/07/26"
 )
 (vvPair
 variable "day"
-value "Thu"
+value "Mon"
 )
 (vvPair
 variable "day_long"
-value "Thursday"
+value "Monday"
 )
 (vvPair
 variable "dd"
-value "26"
+value "07"
 )
 (vvPair
 variable "entity_name"
@@ -494,7 +494,7 @@ value "simel521"
 )
 (vvPair
 variable "graphical_source_date"
-value "11/26/26"
+value "12/07/26"
 )
 (vvPair
 variable "graphical_source_group"
@@ -502,11 +502,11 @@ value "student-liu.se"
 )
 (vvPair
 variable "graphical_source_host"
-value "muxen1-113.ad.liu.se"
+value "muxen2-102.ad.liu.se"
 )
 (vvPair
 variable "graphical_source_time"
-value "10:05:01"
+value "16:31:52"
 )
 (vvPair
 variable "group"
@@ -514,7 +514,7 @@ value "student-liu.se"
 )
 (vvPair
 variable "host"
-value "muxen1-113.ad.liu.se"
+value "muxen2-102.ad.liu.se"
 )
 (vvPair
 variable "language"
@@ -538,7 +538,7 @@ value "$HDS_PROJECT_DIR/flappy_lib/questasim"
 )
 (vvPair
 variable "mm"
-value "11"
+value "12"
 )
 (vvPair
 variable "module_name"
@@ -546,11 +546,11 @@ value "linecounter"
 )
 (vvPair
 variable "month"
-value "Nov"
+value "Dec"
 )
 (vvPair
 variable "month_long"
-value "November"
+value "December"
 )
 (vvPair
 variable "p"
@@ -618,7 +618,7 @@ value "interface"
 )
 (vvPair
 variable "time"
-value "10:05:01"
+value "16:31:52"
 )
 (vvPair
 variable "unit"
@@ -653,35 +653,35 @@ optionalChildren [
 uid 8,0
 optionalChildren [
 *60 (CptPort
-uid 395,0
+uid 497,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 396,0
+uid 498,0
 ro 90
 va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "23000,6625,23750,7375"
+xt "23000,7625,23750,8375"
 )
 tg (CPTG
-uid 397,0
+uid 499,0
 ps "CptPortTextPlaceStrategy"
 stg "RightVerticalLayoutStrategy"
 f (Text
-uid 398,0
+uid 500,0
 va (VaSet
 font "courier,8,0"
 )
-xt "20000,6550,22000,7450"
+xt "20000,7550,22000,8450"
 st "vcnt"
 ju 2
-blo "22000,7250"
+blo "22000,8250"
 tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 399,0
+uid 501,0
 va (VaSet
 font "courier,8,0"
 )
@@ -697,44 +697,46 @@ n "vcnt"
 t "unsigned"
 b "(11 DOWNTO 0)"
 o 1
-suid 19,0
+suid 27,0
 )
 )
 )
 *61 (CptPort
-uid 400,0
+uid 502,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 401,0
-ro 90
+uid 503,0
+ro 180
 va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "14250,11625,15000,12375"
+xt "15625,5250,16375,6000"
 )
 tg (CPTG
-uid 402,0
+uid 504,0
 ps "CptPortTextPlaceStrategy"
-stg "VerticalLayoutStrategy"
+stg "RightVerticalLayoutStrategy"
 f (Text
-uid 403,0
+uid 505,0
+ro 270
 va (VaSet
 font "courier,8,0"
 )
-xt "16000,11550,22000,12450"
+xt "15550,7000,16450,13000"
 st "vga_hsync_n"
-blo "16000,12250"
+ju 2
+blo "16250,7000"
 tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 404,0
+uid 506,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,4500,60000,5400"
-st "vga_hsync_n : IN     std_logic 
+xt "44000,3600,61000,4500"
+st "vga_hsync_n : IN     std_logic  ;
 "
 )
 thePort (LogicalPort
@@ -742,45 +744,45 @@ lang 11
 decl (Decl
 n "vga_hsync_n"
 t "std_logic"
-o 4
-suid 20,0
+o 3
+suid 28,0
 )
 )
 )
 *62 (CptPort
-uid 405,0
+uid 507,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 406,0
+uid 508,0
 ro 90
 va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "14250,12625,15000,13375"
+xt "14250,6625,15000,7375"
 )
 tg (CPTG
-uid 407,0
+uid 509,0
 ps "CptPortTextPlaceStrategy"
 stg "VerticalLayoutStrategy"
 f (Text
-uid 408,0
+uid 510,0
 va (VaSet
 font "courier,8,0"
 )
-xt "16000,12550,19000,13450"
+xt "16000,6550,19000,7450"
 st "clk65M"
-blo "16000,13250"
+blo "16000,7250"
 tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 409,0
+uid 511,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,2700,61000,3600"
-st "clk65M      : IN     std_logic  ;
+xt "44000,4500,60000,5400"
+st "clk65M      : IN     std_logic 
 "
 )
 thePort (LogicalPort
@@ -788,44 +790,44 @@ lang 11
 decl (Decl
 n "clk65M"
 t "std_logic"
-o 2
-suid 21,0
+o 4
+suid 29,0
 )
 )
 )
 *63 (CptPort
-uid 410,0
+uid 512,0
 ps "OnEdgeStrategy"
 shape (Triangle
-uid 411,0
+uid 513,0
 ro 90
 va (VaSet
 vasetType 1
 fg "0,65535,0"
 )
-xt "14250,13625,15000,14375"
+xt "14250,7625,15000,8375"
 )
 tg (CPTG
-uid 412,0
+uid 514,0
 ps "CptPortTextPlaceStrategy"
 stg "VerticalLayoutStrategy"
 f (Text
-uid 413,0
+uid 515,0
 va (VaSet
 font "courier,8,0"
 )
-xt "16000,13550,19500,14450"
+xt "16000,7550,19500,8450"
 st "reset_n"
-blo "16000,14250"
+blo "16000,8250"
 tm "CptPortNameMgr"
 )
 )
 dt (MLText
-uid 414,0
+uid 516,0
 va (VaSet
 font "courier,8,0"
 )
-xt "44000,3600,61000,4500"
+xt "44000,2700,61000,3600"
 st "reset_n     : IN     std_logic  ;
 "
 )
@@ -834,8 +836,8 @@ lang 11
 decl (Decl
 n "reset_n"
 t "std_logic"
-o 3
-suid 22,0
+o 2
+suid 30,0
 )
 )
 )
@@ -1548,6 +1550,6 @@ xt "42000,0,42000,0"
 tm "SyDeclarativeTextMgr"
 )
 )
-lastUid 422,0
+lastUid 524,0
 activeModelName "Symbol:CDM"
 )

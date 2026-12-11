@@ -1,0 +1,11 @@
+module rom_1_5_32_146(address, q );
+
+input [4 : 0] address;
+wire [4 : 0] address;
+output q;
+wire q;
+
+mux_32u_5u mux0 (.a({ 13'b0, 1'b1, 5'b0, 1'b1, 3'b0, 1'b1, 1'b0, 1'b1, 1'b0, 1'b1, 1'b0, 1'b1, 1'b0, 1'b1 }), .b({ address[4], address[3], address[2], address[1], address[0] }), .d(q));
+
+endmodule
+

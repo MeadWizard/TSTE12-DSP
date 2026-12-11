@@ -19,7 +19,7 @@
 #
 # Quartus Prime
 # Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
-# Date created = 16:38:12  November 30, 2026
+# Date created = 18:15:49  December 07, 2026
 #
 # -------------------------------------------------------------------------- #
 #
@@ -41,7 +41,7 @@ set_global_assignment -name FAMILY "CYCLONE IV E"
 set_global_assignment -name DEVICE EP4CE115F29C7
 set_global_assignment -name TOP_LEVEL_ENTITY VGA
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION "23.1STD.0 SP0.02STD"
-set_global_assignment -name PROJECT_CREATION_TIME_DATE "16:38:12  NOVEMBER 30, 2026"
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "18:15:49  DECEMBER 07, 2026"
 set_global_assignment -name LAST_QUARTUS_VERSION "23.1std.0 SP0.02std Standard Edition"
 set_global_assignment -name EDA_DESIGN_ENTRY_SYNTHESIS_TOOL "PRECISION SYNTHESIS"
 set_global_assignment -name EDA_SIMULATION_TOOL "MODELSIM (VHDL OUTPUT FROM QUARTUS II)"

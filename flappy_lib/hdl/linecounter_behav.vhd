@@ -14,9 +14,9 @@ USE ieee.numeric_std.all;
 ENTITY linecounter IS
    PORT( 
       vcnt        : OUT    unsigned (11 DOWNTO 0);
-      clk65M      : IN     std_logic;
       reset_n     : IN     std_logic;
-      vga_hsync_n : IN     std_logic
+      vga_hsync_n : IN     std_logic;
+      clk65M      : IN     std_logic
    );
 
 -- Declarations

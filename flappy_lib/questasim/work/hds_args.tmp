@@ -1,1 +1,1 @@
- -L flappy_lib -l ../transcript.txt -i -t ns -multisource_delay latest +typdelays -voptargs=+acc flappy_lib.settings_decoder_TB(struct)
+ -L flappy_lib -l ../transcript.txt -i -t ns -multisource_delay latest +typdelays flappy_lib.pixel_resolver(behav)

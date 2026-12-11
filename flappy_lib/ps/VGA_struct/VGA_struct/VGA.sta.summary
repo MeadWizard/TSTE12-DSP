@@ -2,132 +2,132 @@
 Timing Analyzer Summary
 ------------------------------------------------------------
 
+Type  : Slow 1200mV 85C Model Setup 'ix7884z49273/combout'
+Slack : 0.059
+TNS   : 0.000
+
 Type  : Slow 1200mV 85C Model Setup 'ix55169z49270/combout'
 Slack : 1.943
 TNS   : 0.000
 
-Type  : Slow 1200mV 85C Model Setup 'ix7884z49272/combout'
-Slack : 2.016
-TNS   : 0.000
-
 Type  : Slow 1200mV 85C Model Setup 'clk65M'
-Slack : 8.646
+Slack : 6.318
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Setup 'U_2/reg_vga_hsync_n/out'
-Slack : 35.587
+Slack : 34.503
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Hold 'clk65M'
-Slack : 0.434
+Slack : 0.403
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Hold 'U_2/reg_vga_hsync_n/out'
-Slack : 0.694
-TNS   : 0.000
-
-Type  : Slow 1200mV 85C Model Hold 'ix7884z49272/combout'
-Slack : 15.490
+Slack : 0.698
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Hold 'ix55169z49270/combout'
-Slack : 15.735
+Slack : 15.685
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'ix7884z49273/combout'
+Slack : 15.861
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk65M'
-Slack : 9.758
+Slack : 9.757
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ix55169z49270/combout'
-Slack : 9.977
+Slack : 9.976
 TNS   : 0.000
 
-Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ix7884z49272/combout'
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ix7884z49273/combout'
 Slack : 9.977
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'U_2/reg_vga_hsync_n/out'
-Slack : 19.720
+Slack : 19.712
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'ix7884z49273/combout'
+Slack : 0.850
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Setup 'ix55169z49270/combout'
-Slack : 2.642
-TNS   : 0.000
-
-Type  : Slow 1200mV 0C Model Setup 'ix7884z49272/combout'
-Slack : 2.720
+Slack : 2.635
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Setup 'clk65M'
-Slack : 9.730
+Slack : 7.546
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Setup 'U_2/reg_vga_hsync_n/out'
-Slack : 35.915
+Slack : 34.964
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Hold 'clk65M'
-Slack : 0.400
+Slack : 0.355
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Hold 'U_2/reg_vga_hsync_n/out'
-Slack : 0.633
-TNS   : 0.000
-
-Type  : Slow 1200mV 0C Model Hold 'ix7884z49272/combout'
-Slack : 15.005
+Slack : 0.637
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Hold 'ix55169z49270/combout'
-Slack : 15.163
+Slack : 15.124
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'ix7884z49273/combout'
+Slack : 15.356
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk65M'
-Slack : 9.776
+Slack : 9.778
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ix55169z49270/combout'
 Slack : 9.981
 TNS   : 0.000
 
-Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ix7884z49272/combout'
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ix7884z49273/combout'
 Slack : 9.981
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'U_2/reg_vga_hsync_n/out'
-Slack : 19.745
+Slack : 19.740
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'ix7884z49273/combout'
+Slack : 4.958
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Setup 'ix55169z49270/combout'
-Slack : 5.937
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Setup 'ix7884z49272/combout'
-Slack : 5.938
+Slack : 5.898
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Setup 'clk65M'
-Slack : 10.632
+Slack : 10.828
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Setup 'U_2/reg_vga_hsync_n/out'
-Slack : 37.866
+Slack : 37.307
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Hold 'clk65M'
-Slack : 0.193
+Slack : 0.183
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Hold 'U_2/reg_vga_hsync_n/out'
-Slack : 0.317
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Hold 'ix7884z49272/combout'
-Slack : 12.743
+Slack : 0.319
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Hold 'ix55169z49270/combout'
-Slack : 12.886
+Slack : 12.882
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'ix7884z49273/combout'
+Slack : 12.925
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk65M'
@@ -135,15 +135,15 @@ Slack : 9.437
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ix55169z49270/combout'
-Slack : 9.982
+Slack : 9.983
 TNS   : 0.000
 
-Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ix7884z49272/combout'
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ix7884z49273/combout'
 Slack : 9.983
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'U_2/reg_vga_hsync_n/out'
-Slack : 19.721
+Slack : 19.732
 TNS   : 0.000
 
 ------------------------------------------------------------

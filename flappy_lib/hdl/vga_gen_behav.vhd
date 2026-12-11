@@ -13,14 +13,14 @@ USE ieee.numeric_std.all;
 
 ENTITY vga_gen IS
    PORT( 
-      clk65M      : IN     std_logic;
       reset_n     : IN     std_logic;
       vga_g       : OUT    std_logic_vector (7 DOWNTO 0);
       vga_b       : OUT    std_logic_vector (7 DOWNTO 0);
       vga_r       : OUT    std_logic_vector (7 DOWNTO 0);
       vga_blank_n : IN     std_logic;
       vga_sync    : OUT    std_logic;
-      vga_rgb     : IN     std_logic_vector (23 DOWNTO 0)
+      vga_rgb     : IN     std_logic_vector (23 DOWNTO 0);
+      clk65M      : IN     std_logic
    );
 
 -- Declarations

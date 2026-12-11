@@ -39,7 +39,7 @@ ARCHITECTURE behav OF I2C_stream IS
   CONSTANT R4_dat : std_logic_vector(7 downto 0) := x"10"; 
   CONSTANT R5_dat : std_logic_vector(7 downto 0) := x"00";
   CONSTANT R6_dat : std_logic_vector(7 downto 0) := x"00";
-  CONSTANT R7_dat : std_logic_vector(7 downto 0) := x"06"; --Changed to 20bit audio and i2s protocol x09 -> x06, 1001 -> 0110
+  CONSTANT R7_dat : std_logic_vector(7 downto 0) := x"46"; --Changed to 20bit audio and i2s protocol x09 -> x06, 1001 -> 0110
   CONSTANT R8_dat : std_logic_vector(7 downto 0) := x"20";
   CONSTANT R9_dat : std_logic_vector(7 downto 0) := x"01";
   CONSTANT R15_dat : std_logic_vector(7 downto 0) := x"17";
@@ -106,16 +106,6 @@ BEGIN
   I2C_dat <= 'Z' when out_bool = '1' else '0';
   I2C_clk <= 'Z' when i2c_clk_bool = '1' else '0';
   
-  process(pll_clock, ms_pulse)
-  
-  begin
-    if reset_n = '0' then
-      
-    elsif rising_edge(pll_clock) then
-      if ms_pulse = '1' then
-        
-      end if;
-    end if;
-  end process;
+
 END ARCHITECTURE behav;
 

@@ -1,5 +1,5 @@
 Assembler report for VGA
-Mon Nov 30 16:38:27 2026
+Mon Dec  7 18:16:05 2026
 Quartus Prime Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
 
 
@@ -38,7 +38,7 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------------------------+
 ; Assembler Summary                                             ;
 +-----------------------+---------------------------------------+
-; Assembler Status      ; Successful - Mon Nov 30 16:38:27 2026 ;
+; Assembler Status      ; Successful - Mon Dec  7 18:16:05 2026 ;
 ; Revision Name         ; VGA                                   ;
 ; Top-level Entity Name ; VGA                                   ;
 ; Family                ; Cyclone IV E                          ;
@@ -93,8 +93,8 @@ https://fpgasoftware.intel.com/eula.
 +----------------+------------------+
 ; Option         ; Setting          ;
 +----------------+------------------+
-; JTAG usercode  ; 0x00581773       ;
-; Checksum       ; 0x00581773       ;
+; JTAG usercode  ; 0x005DBF06       ;
+; Checksum       ; 0x005DBF06       ;
 +----------------+------------------+
 
 
@@ -104,14 +104,14 @@ https://fpgasoftware.intel.com/eula.
 Info: *******************************************************************
 Info: Running Quartus Prime Assembler
     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
-    Info: Processing started: Mon Nov 30 16:38:26 2026
+    Info: Processing started: Mon Dec  7 18:16:04 2026
 Info: Command: quartus_asm --read_settings_files=on --write_settings_files=off VGA -c VGA
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (115031): Writing out detailed assembly data for power analysis
 Info (115030): Assembler is generating device programming files
 Info: Quartus Prime Assembler was successful. 0 errors, 1 warning
-    Info: Peak virtual memory: 418 megabytes
-    Info: Processing ended: Mon Nov 30 16:38:27 2026
+    Info: Peak virtual memory: 415 megabytes
+    Info: Processing ended: Mon Dec  7 18:16:05 2026
     Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:01
 

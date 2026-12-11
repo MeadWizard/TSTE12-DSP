@@ -20,7 +20,9 @@ ENTITY settings_decoder IS
       peak_average_enable_setting : OUT    std_logic;
       settings_vector             : OUT    std_logic_vector (3 DOWNTO 0);
       fpga_clk                    : IN     std_logic;
-      reset                       : IN     std_logic
+      reset                       : IN     std_logic;
+      vga_next_background         : OUT    std_logic;
+      vga_background_magic        : OUT    std_logic
    );
 
 -- Declarations
@@ -42,11 +44,11 @@ BEGIN
 	process(fpga_clk)
 	begin
 		
-		if reset = '0' then
-	    
+		if reset = '0' then 
 	    settings_vector <= (others => '0');
 	    peak_average <= '0';
 	    is_break <= '0';
+	    filter_enable_setting <= '0';
 	  		
 		elsif rising_edge(fpga_clk) then
 		  
@@ -54,13 +56,16 @@ BEGIN
 		    if is_break = '0' then 
 		    
 		     case scancode is
-            when "00010110" => settings_vector <= "0001";    -- Volume increase
-            when "00011110" => settings_vector <= "0010";    -- Volume decrease
-            when "00100110" => settings_vector <= "0100";    -- Balance increase
-            when "00100101" => settings_vector <= "1000";    -- Balance decrease
+            when "00010110" => settings_vector <= "0001";    -- Volume increase (1)
+            when "00011110" => settings_vector <= "0010";    -- Volume decrease (2)
+            when "00100110" => settings_vector <= "0100";    -- Balance increase(3)
+            when "00100101" => settings_vector <= "1000";    -- Balance decrease(4)
+            when "00101110" => filter_enable_setting <= not filter_enable_setting; -- Filter enable (5)
             when "00011100" => peak_average <= '1';         -- A for Average
             when "01001101" => peak_average <= '0';         -- P for Peak
             when "11110000" => is_break <= '1';
+            when "11110000" => vga_next_background <= '1';
+            when "11110000" => vga_background_magic <= '1';
               
             when others => peak_average <= not peak_average;-- Change from avarage to peak (or in reverse)
          end case;
@@ -69,13 +74,14 @@ BEGIN
        end if;
        else
          settings_vector <= "0000";
+         vga_next_background <= '0';
+         vga_background_magic <= '0';
       end if;
 		
 		end if;
 		
 	end process;
-	
-	filter_enable_setting <= '0';
+
 	
 	frequency_setting <= (others => '0');
 	

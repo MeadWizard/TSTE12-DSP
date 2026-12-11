@@ -14,10 +14,10 @@ USE ieee.numeric_std.all;
 ENTITY vsyncr IS
    PORT( 
       vcnt        : IN     unsigned (11 DOWNTO 0);
-      clk65M      : IN     std_logic;
       reset_n     : IN     std_logic;
       vga_vsync_n : OUT    std_logic;
-      vblank      : OUT    std_logic
+      vblank      : OUT    std_logic;
+      clk65M      : IN     std_logic
    );
 
 -- Declarations

@@ -1,5 +1,5 @@
 Analysis & Synthesis report for VGA
-Mon Nov 30 16:38:17 2026
+Mon Dec  7 18:15:54 2026
 Quartus Prime Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
 
 
@@ -44,16 +44,16 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                                            ;
 +------------------------------------+--------------------------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Mon Nov 30 16:38:17 2026                              ;
+; Analysis & Synthesis Status        ; Successful - Mon Dec  7 18:15:54 2026                              ;
 ; Quartus Prime Version              ; 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition ;
 ; Revision Name                      ; VGA                                                                ;
 ; Top-level Entity Name              ; VGA                                                                ;
 ; Family                             ; Cyclone IV E                                                       ;
-; Total logic elements               ; 233                                                                ;
-;     Total combinational functions  ; 230                                                                ;
-;     Dedicated logic registers      ; 33                                                                 ;
-; Total registers                    ; 33                                                                 ;
-; Total pins                         ; 51                                                                 ;
+; Total logic elements               ; 867                                                                ;
+;     Total combinational functions  ; 813                                                                ;
+;     Dedicated logic registers      ; 205                                                                ;
+; Total registers                    ; 205                                                                ;
+; Total pins                         ; 61                                                                 ;
 ; Total virtual pins                 ; 0                                                                  ;
 ; Total memory bits                  ; 0                                                                  ;
 ; Embedded Multiplier 9-bit elements ; 0                                                                  ;
@@ -164,7 +164,7 @@ https://fpgasoftware.intel.com/eula.
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
-;     Processor 2            ;   0.0%      ;
+;     Processor 2            ;   0.1%      ;
 ;     Processors 3-12        ;   0.0%      ;
 +----------------------------+-------------+
 
@@ -183,30 +183,30 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------+-------------+
 ; Resource                                    ; Usage       ;
 +---------------------------------------------+-------------+
-; Estimated Total logic elements              ; 233         ;
+; Estimated Total logic elements              ; 867         ;
 ;                                             ;             ;
-; Total combinational functions               ; 230         ;
+; Total combinational functions               ; 813         ;
 ; Logic element usage by number of LUT inputs ;             ;
-;     -- 4 input functions                    ; 100         ;
-;     -- 3 input functions                    ; 49          ;
-;     -- <=2 input functions                  ; 81          ;
+;     -- 4 input functions                    ; 407         ;
+;     -- 3 input functions                    ; 201         ;
+;     -- <=2 input functions                  ; 205         ;
 ;                                             ;             ;
 ; Logic elements by mode                      ;             ;
-;     -- normal mode                          ; 156         ;
-;     -- arithmetic mode                      ; 74          ;
+;     -- normal mode                          ; 648         ;
+;     -- arithmetic mode                      ; 165         ;
 ;                                             ;             ;
-; Total registers                             ; 33          ;
-;     -- Dedicated logic registers            ; 33          ;
+; Total registers                             ; 205         ;
+;     -- Dedicated logic registers            ; 205         ;
 ;     -- I/O registers                        ; 0           ;
 ;                                             ;             ;
-; I/O pins                                    ; 51          ;
+; I/O pins                                    ; 61          ;
 ;                                             ;             ;
 ; Embedded Multiplier 9-bit elements          ; 0           ;
 ;                                             ;             ;
 ; Maximum fan-out node                        ; reset_n_int ;
-; Maximum fan-out                             ; 35          ;
-; Total fan-out                               ; 901         ;
-; Average fan-out                             ; 2.47        ;
+; Maximum fan-out                             ; 208         ;
+; Total fan-out                               ; 3374        ;
+; Average fan-out                             ; 2.96        ;
 +---------------------------------------------+-------------+
 
 
@@ -215,8 +215,10 @@ https://fpgasoftware.intel.com/eula.
 +------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------+-------------+--------------+
 ; Compilation Hierarchy Node         ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                ; Entity Name ; Library Name ;
 +------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------+-------------+--------------+
-; |VGA                               ; 230 (224)           ; 33 (33)                   ; 0           ; 0            ; 0       ; 0         ; 51   ; 0            ; |VGA                               ; VGA         ; work         ;
-;    |inc_6_0:U_5_rtlc2_1678_inc_23| ; 6 (6)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |VGA|inc_6_0:U_5_rtlc2_1678_inc_23 ; inc_6_0     ; work         ;
+; |VGA                               ; 813 (795)           ; 205 (205)                 ; 0           ; 0            ; 0       ; 0         ; 61   ; 0            ; |VGA                               ; VGA         ; work         ;
+;    |inc_5_0:U_5_rtlc5_7539_sub_45| ; 5 (5)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |VGA|inc_5_0:U_5_rtlc5_7539_sub_45 ; inc_5_0     ; work         ;
+;    |inc_5_1:U_5_rtlc_2674_sub_143| ; 5 (5)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |VGA|inc_5_1:U_5_rtlc_2674_sub_143 ; inc_5_1     ; work         ;
+;    |inc_7_0:U_5_rtlc_6041_inc_155| ; 8 (8)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |VGA|inc_7_0:U_5_rtlc_6041_inc_155 ; inc_7_0     ; work         ;
 +------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------+-------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
@@ -226,8 +228,8 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +----------------------------------------------------+---------------------+------------------------+
 ; Latch Name                                         ; Latch Enable Signal ; Free of Timing Hazards ;
 +----------------------------------------------------+---------------------+------------------------+
-; U_4_lat_vga_vsync_n                                ; nx7884z4            ; yes                    ;
-; U_4_lat_vblank                                     ; nx55169z2           ; yes                    ;
+; U_4_lat_vga_vsync_n                                ; nx7884z5            ; yes                    ;
+; U_4_lat_vblank                                     ; nx55169z4           ; yes                    ;
 ; Number of user-specified and inferred latches = 2  ;                     ;                        ;
 +----------------------------------------------------+---------------------+------------------------+
 Note: All latches listed above may not be present at the end of synthesis due to various synthesis optimizations.
@@ -238,12 +240,12 @@ Note: All latches listed above may not be present at the end of synthesis due to
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 33    ;
+; Total registers                              ; 205   ;
 ; Number of registers using Synchronous Clear  ; 24    ;
 ; Number of registers using Synchronous Load   ; 0     ;
-; Number of registers using Asynchronous Clear ; 32    ;
+; Number of registers using Asynchronous Clear ; 204   ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 0     ;
+; Number of registers using Clock Enable       ; 63    ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -253,26 +255,27 @@ Note: All latches listed above may not be present at the end of synthesis due to
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; boundary_port         ; 51                          ;
-; cycloneiii_ff         ; 33                          ;
-;     CLR               ; 8                           ;
+; boundary_port         ; 61                          ;
+; cycloneiii_ff         ; 205                         ;
+;     CLR               ; 117                         ;
 ;     CLR SCLR          ; 24                          ;
+;     ENA CLR           ; 63                          ;
 ;     plain             ; 1                           ;
-; cycloneiii_io_ibuf    ; 22                          ;
+; cycloneiii_io_ibuf    ; 32                          ;
 ; cycloneiii_io_obuf    ; 29                          ;
-; cycloneiii_lcell_comb ; 230                         ;
-;     arith             ; 74                          ;
-;         2 data inputs ; 51                          ;
-;         3 data inputs ; 23                          ;
-;     normal            ; 156                         ;
-;         0 data inputs ; 1                           ;
-;         1 data inputs ; 7                           ;
-;         2 data inputs ; 22                          ;
-;         3 data inputs ; 26                          ;
-;         4 data inputs ; 100                         ;
+; cycloneiii_lcell_comb ; 813                         ;
+;     arith             ; 165                         ;
+;         2 data inputs ; 87                          ;
+;         3 data inputs ; 78                          ;
+;     normal            ; 648                         ;
+;         0 data inputs ; 8                           ;
+;         1 data inputs ; 42                          ;
+;         2 data inputs ; 68                          ;
+;         3 data inputs ; 123                         ;
+;         4 data inputs ; 407                         ;
 ;                       ;                             ;
-; Max LUT depth         ; 12.70                       ;
-; Average LUT depth     ; 5.78                        ;
+; Max LUT depth         ; 12.50                       ;
+; Average LUT depth     ; 6.07                        ;
 +-----------------------+-----------------------------+
 
 
@@ -291,26 +294,30 @@ Note: All latches listed above may not be present at the end of synthesis due to
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
-    Info: Processing started: Mon Nov 30 16:38:13 2026
+    Info: Processing started: Mon Dec  7 18:15:49 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off VGA -c VGA
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
-Info (12021): Found 2 design units, including 2 entities, in source file VGA.vqm
+Info (12021): Found 4 design units, including 4 entities, in source file VGA.vqm
     Info (12023): Found entity 1: VGA File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct/VGA.vqm Line: 8
-    Info (12023): Found entity 2: inc_6_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct/VGA.vqm Line: 1201
+    Info (12023): Found entity 2: inc_5_1 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct/VGA.vqm Line: 4054
+    Info (12023): Found entity 3: inc_5_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct/VGA.vqm Line: 4090
+    Info (12023): Found entity 4: inc_7_0 File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct/VGA.vqm Line: 4126
 Info (12127): Elaborating entity "VGA" for the top level hierarchy
-Info (12128): Elaborating entity "inc_6_0" for hierarchy "U_5_rtlc2_1678_inc_23" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct/VGA.vqm Line: 91
+Info (12128): Elaborating entity "inc_7_0" for hierarchy "U_5_rtlc_6041_inc_155" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct/VGA.vqm Line: 256
+Info (12128): Elaborating entity "inc_5_0" for hierarchy "U_5_rtlc5_7539_sub_45" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct/VGA.vqm Line: 259
+Info (12128): Elaborating entity "inc_5_1" for hierarchy "U_5_rtlc_2674_sub_143" File: /courses/TSTE12/proj/projgrp02/flappy/flappy_lib/ps/VGA_struct/VGA_struct/VGA.vqm Line: 262
 Info (286030): Timing-Driven Synthesis is running
 Info (16010): Generating hard_block partition "auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 284 device resources after synthesis - the final resource count might be different
-    Info (21058): Implemented 22 input pins
+Info (21057): Implemented 928 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 32 input pins
     Info (21059): Implemented 29 output pins
-    Info (21061): Implemented 233 logic cells
+    Info (21061): Implemented 867 logic cells
 Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 1 warning
-    Info: Peak virtual memory: 585 megabytes
-    Info: Processing ended: Mon Nov 30 16:38:17 2026
-    Info: Elapsed time: 00:00:04
-    Info: Total CPU time (on all processors): 00:00:11
+    Info: Peak virtual memory: 534 megabytes
+    Info: Processing ended: Mon Dec  7 18:15:54 2026
+    Info: Elapsed time: 00:00:05
+    Info: Total CPU time (on all processors): 00:00:12
 
 

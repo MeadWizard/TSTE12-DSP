@@ -1,0 +1,1502 @@
+Timing Analyzer report for I2S_DAC
+Mon Dec  7 17:40:47 2026
+Quartus Prime Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Parallel Compilation
+  4. SDC File List
+  5. Clocks
+  6. Slow 1200mV 85C Model Fmax Summary
+  7. Timing Closure Recommendations
+  8. Slow 1200mV 85C Model Setup Summary
+  9. Slow 1200mV 85C Model Hold Summary
+ 10. Slow 1200mV 85C Model Recovery Summary
+ 11. Slow 1200mV 85C Model Removal Summary
+ 12. Slow 1200mV 85C Model Minimum Pulse Width Summary
+ 13. Slow 1200mV 85C Model Setup: 'pll_clk'
+ 14. Slow 1200mV 85C Model Hold: 'pll_clk'
+ 15. Slow 1200mV 85C Model Metastability Summary
+ 16. Slow 1200mV 0C Model Fmax Summary
+ 17. Slow 1200mV 0C Model Setup Summary
+ 18. Slow 1200mV 0C Model Hold Summary
+ 19. Slow 1200mV 0C Model Recovery Summary
+ 20. Slow 1200mV 0C Model Removal Summary
+ 21. Slow 1200mV 0C Model Minimum Pulse Width Summary
+ 22. Slow 1200mV 0C Model Setup: 'pll_clk'
+ 23. Slow 1200mV 0C Model Hold: 'pll_clk'
+ 24. Slow 1200mV 0C Model Metastability Summary
+ 25. Fast 1200mV 0C Model Setup Summary
+ 26. Fast 1200mV 0C Model Hold Summary
+ 27. Fast 1200mV 0C Model Recovery Summary
+ 28. Fast 1200mV 0C Model Removal Summary
+ 29. Fast 1200mV 0C Model Minimum Pulse Width Summary
+ 30. Fast 1200mV 0C Model Setup: 'pll_clk'
+ 31. Fast 1200mV 0C Model Hold: 'pll_clk'
+ 32. Fast 1200mV 0C Model Metastability Summary
+ 33. Multicorner Timing Analysis Summary
+ 34. Board Trace Model Assignments
+ 35. Input Transition Times
+ 36. Signal Integrity Metrics (Slow 1200mv 0c Model)
+ 37. Signal Integrity Metrics (Slow 1200mv 85c Model)
+ 38. Signal Integrity Metrics (Fast 1200mv 0c Model)
+ 39. Setup Transfers
+ 40. Hold Transfers
+ 41. Report TCCS
+ 42. Report RSKM
+ 43. Unconstrained Paths Summary
+ 44. Clock Status Summary
+ 45. Unconstrained Input Ports
+ 46. Unconstrained Output Ports
+ 47. Unconstrained Input Ports
+ 48. Unconstrained Output Ports
+ 49. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2023  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++----------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                            ;
++-----------------------+----------------------------------------------------------------------------+
+; Quartus Prime Version ; Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition ;
+; Timing Analyzer       ; Legacy Timing Analyzer                                                     ;
+; Revision Name         ; I2S_DAC                                                                    ;
+; Device Family         ; Cyclone IV E                                                               ;
+; Device Name           ; EP4CE115F29C7                                                              ;
+; Timing Models         ; Final                                                                      ;
+; Delay Model           ; Combined                                                                   ;
+; Rise/Fall Delays      ; Enabled                                                                    ;
++-----------------------+----------------------------------------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 20          ;
+; Maximum allowed            ; 12          ;
+;                            ;             ;
+; Average used               ; 1.03        ;
+; Maximum used               ; 12          ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.3%      ;
+;     Processors 3-12        ;   0.3%      ;
++----------------------------+-------------+
+
+
++-----------------------------------------------------------------+
+; SDC File List                                                   ;
++-----------------------------+--------+--------------------------+
+; SDC File Path               ; Status ; Read at                  ;
++-----------------------------+--------+--------------------------+
+; I2S_DAC_pnr_constraints.sdc ; OK     ; Mon Dec  7 17:40:46 2026 ;
++-----------------------------+--------+--------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                              ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-------------+
+; Clock Name ; Type ; Period ; Frequency ; Rise  ; Fall   ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets     ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-------------+
+; pll_clk    ; Base ; 20.000 ; 50.0 MHz  ; 0.000 ; 10.000 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { pll_clk } ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-------------+
+
+
++--------------------------------------------------+
+; Slow 1200mV 85C Model Fmax Summary               ;
++------------+-----------------+------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note ;
++------------+-----------------+------------+------+
+; 206.14 MHz ; 206.14 MHz      ; pll_clk    ;      ;
++------------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
+----------------------------------
+; Timing Closure Recommendations ;
+----------------------------------
+HTML report is unavailable in plain text report export.
+
+
++-------------------------------------+
+; Slow 1200mV 85C Model Setup Summary ;
++---------+--------+------------------+
+; Clock   ; Slack  ; End Point TNS    ;
++---------+--------+------------------+
+; pll_clk ; 15.149 ; 0.000            ;
++---------+--------+------------------+
+
+
++------------------------------------+
+; Slow 1200mV 85C Model Hold Summary ;
++---------+-------+------------------+
+; Clock   ; Slack ; End Point TNS    ;
++---------+-------+------------------+
+; pll_clk ; 0.402 ; 0.000            ;
++---------+-------+------------------+
+
+
+------------------------------------------
+; Slow 1200mV 85C Model Recovery Summary ;
+------------------------------------------
+No paths to report.
+
+
+-----------------------------------------
+; Slow 1200mV 85C Model Removal Summary ;
+-----------------------------------------
+No paths to report.
+
+
++---------------------------------------------------+
+; Slow 1200mV 85C Model Minimum Pulse Width Summary ;
++---------+-------+---------------------------------+
+; Clock   ; Slack ; End Point TNS                   ;
++---------+-------+---------------------------------+
+; pll_clk ; 9.760 ; 0.000                           ;
++---------+-------+---------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Setup: 'pll_clk'                                                                                        ;
++--------+----------------------------+-------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                  ; To Node           ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------------------+-------------------+--------------+-------------+--------------+------------+------------+
+; 15.149 ; reg_counter_0_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 4.789      ;
+; 15.289 ; reg_output_4_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 4.649      ;
+; 15.318 ; reg_counter_1_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 4.620      ;
+; 15.622 ; reg_output_5_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 4.316      ;
+; 15.657 ; reg_output_0_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 4.281      ;
+; 15.693 ; reg_output_13_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.083     ; 4.242      ;
+; 15.743 ; reg_output_6_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 4.195      ;
+; 15.760 ; reg_output_7_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 4.178      ;
+; 15.836 ; reg_output_9_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.083     ; 4.099      ;
+; 15.967 ; reg_output_2_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 3.971      ;
+; 15.983 ; reg_output_1_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 3.955      ;
+; 15.987 ; reg_output_12_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.083     ; 3.948      ;
+; 16.125 ; reg_output_3_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 3.813      ;
+; 16.335 ; reg_output_15_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.083     ; 3.600      ;
+; 16.387 ; reg_output_16_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 3.551      ;
+; 16.421 ; reg_output_8_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 3.516      ;
+; 16.459 ; reg_output_11_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.083     ; 3.476      ;
+; 16.499 ; reg_output_17_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 3.439      ;
+; 16.680 ; reg_output_14_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.083     ; 3.255      ;
+; 16.943 ; reg_counter_2_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.994      ;
+; 16.969 ; reg_output_19_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.968      ;
+; 17.093 ; reg_counter_1_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.844      ;
+; 17.093 ; reg_counter_1_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.844      ;
+; 17.094 ; reg_counter_3_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.843      ;
+; 17.121 ; reg_output_10_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.816      ;
+; 17.247 ; reg_DAC_channel_old        ; reg_reg_right_19_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.695      ;
+; 17.247 ; reg_DAC_channel_old        ; reg_reg_right_18_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.695      ;
+; 17.247 ; reg_DAC_channel_old        ; reg_reg_right_17_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.695      ;
+; 17.247 ; reg_DAC_channel_old        ; reg_reg_right_16_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.695      ;
+; 17.247 ; reg_DAC_channel_old        ; reg_reg_right_10_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.695      ;
+; 17.247 ; reg_DAC_channel_old        ; reg_reg_right_8_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.695      ;
+; 17.247 ; reg_DAC_channel_old        ; reg_reg_right_7_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.695      ;
+; 17.247 ; reg_counter_3_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 2.689      ;
+; 17.247 ; reg_counter_3_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 2.689      ;
+; 17.297 ; reg_counter_1_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.641      ;
+; 17.297 ; reg_counter_1_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.641      ;
+; 17.297 ; reg_counter_1_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.641      ;
+; 17.326 ; reg_output_18_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.611      ;
+; 17.343 ; reg_counter_0_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.594      ;
+; 17.343 ; reg_counter_0_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.594      ;
+; 17.361 ; reg_counter_2_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 2.575      ;
+; 17.361 ; reg_counter_2_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 2.575      ;
+; 17.434 ; reg_counter_3_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.503      ;
+; 17.434 ; reg_counter_3_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.503      ;
+; 17.434 ; reg_counter_3_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.503      ;
+; 17.457 ; reg_DAC_channel_old        ; reg_reg_right_11_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.481      ;
+; 17.457 ; reg_DAC_channel_old        ; reg_reg_right_9_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.481      ;
+; 17.457 ; reg_DAC_channel_old        ; reg_reg_right_14_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.481      ;
+; 17.457 ; reg_DAC_channel_old        ; reg_reg_right_12_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.481      ;
+; 17.457 ; reg_DAC_channel_old        ; reg_reg_right_15_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.481      ;
+; 17.480 ; reg_DAC_channel_old        ; reg_reg_right_5_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.454      ;
+; 17.480 ; reg_DAC_channel_old        ; reg_reg_right_4_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.454      ;
+; 17.480 ; reg_DAC_channel_old        ; reg_reg_right_6_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.454      ;
+; 17.480 ; reg_DAC_channel_old        ; reg_reg_right_1_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.454      ;
+; 17.480 ; reg_DAC_channel_old        ; reg_reg_right_0_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.454      ;
+; 17.480 ; reg_DAC_channel_old        ; reg_reg_right_3_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.454      ;
+; 17.480 ; reg_DAC_channel_old        ; reg_reg_right_2_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.454      ;
+; 17.488 ; reg_DACLRC_old_bit_counter ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 2.448      ;
+; 17.488 ; reg_DACLRC_old_bit_counter ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 2.448      ;
+; 17.547 ; reg_counter_0_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.391      ;
+; 17.547 ; reg_counter_0_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.391      ;
+; 17.547 ; reg_counter_0_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.391      ;
+; 17.548 ; reg_counter_2_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.389      ;
+; 17.548 ; reg_counter_2_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.389      ;
+; 17.548 ; reg_counter_2_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.389      ;
+; 17.551 ; reg_DAC_channel_old        ; reg_reg_left_19_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.391      ;
+; 17.551 ; reg_DAC_channel_old        ; reg_reg_left_18_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.391      ;
+; 17.551 ; reg_DAC_channel_old        ; reg_reg_left_17_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.391      ;
+; 17.551 ; reg_DAC_channel_old        ; reg_reg_left_16_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.391      ;
+; 17.551 ; reg_DAC_channel_old        ; reg_reg_left_10_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.391      ;
+; 17.551 ; reg_DAC_channel_old        ; reg_reg_left_8_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.391      ;
+; 17.551 ; reg_DAC_channel_old        ; reg_reg_left_7_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.391      ;
+; 17.613 ; reg_DAC_channel_old        ; reg_reg_left_5_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.321      ;
+; 17.613 ; reg_DAC_channel_old        ; reg_reg_left_4_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.321      ;
+; 17.613 ; reg_DAC_channel_old        ; reg_reg_left_6_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.321      ;
+; 17.613 ; reg_DAC_channel_old        ; reg_reg_left_1_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.321      ;
+; 17.613 ; reg_DAC_channel_old        ; reg_reg_left_0_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.321      ;
+; 17.613 ; reg_DAC_channel_old        ; reg_reg_left_3_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.321      ;
+; 17.613 ; reg_DAC_channel_old        ; reg_reg_left_2_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.084     ; 2.321      ;
+; 17.646 ; reg_DACLRC_old             ; reg_output_15_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.079     ; 2.293      ;
+; 17.646 ; reg_DACLRC_old             ; reg_output_13_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.079     ; 2.293      ;
+; 17.646 ; reg_DACLRC_old             ; reg_output_12_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.079     ; 2.293      ;
+; 17.646 ; reg_DACLRC_old             ; reg_output_14_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.079     ; 2.293      ;
+; 17.646 ; reg_DACLRC_old             ; reg_output_9_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.079     ; 2.293      ;
+; 17.646 ; reg_DACLRC_old             ; reg_output_11_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.079     ; 2.293      ;
+; 17.692 ; reg_DACLRC_old_bit_counter ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.245      ;
+; 17.692 ; reg_DACLRC_old_bit_counter ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.245      ;
+; 17.692 ; reg_DACLRC_old_bit_counter ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 2.245      ;
+; 17.739 ; reg_counter_4_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 2.197      ;
+; 17.739 ; reg_counter_4_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 2.197      ;
+; 17.820 ; reg_DAC_channel_old        ; reg_reg_left_11_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.118      ;
+; 17.820 ; reg_DAC_channel_old        ; reg_reg_left_9_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.118      ;
+; 17.820 ; reg_DAC_channel_old        ; reg_reg_left_14_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.118      ;
+; 17.820 ; reg_DAC_channel_old        ; reg_reg_left_12_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.080     ; 2.118      ;
+; 17.943 ; reg_counter_4_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 1.994      ;
+; 17.943 ; reg_counter_4_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 1.994      ;
+; 17.943 ; reg_counter_4_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.081     ; 1.994      ;
+; 17.945 ; reg_DACLRC_old             ; reg_output_2_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 1.991      ;
+; 17.945 ; reg_DACLRC_old             ; reg_output_3_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 1.991      ;
+; 17.945 ; reg_DACLRC_old             ; reg_output_0_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.082     ; 1.991      ;
++--------+----------------------------+-------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Hold: 'pll_clk'                                                                                                 ;
++-------+----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                  ; To Node                    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; 0.402 ; reg_output_bit             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.669      ;
+; 0.402 ; reg_counter_1_             ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.669      ;
+; 0.402 ; reg_counter_3_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.669      ;
+; 0.402 ; reg_counter_2_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.669      ;
+; 0.402 ; reg_DACLRC_old_bit_counter ; reg_DACLRC_old_bit_counter ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.669      ;
+; 0.407 ; reg_counter_0_             ; reg_counter_0_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.674      ;
+; 0.554 ; reg_reg_left_15_           ; reg_output_15_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.821      ;
+; 0.582 ; reg_reg_left_0_            ; reg_output_0_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 0.850      ;
+; 0.582 ; reg_reg_right_6_           ; reg_output_6_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 0.850      ;
+; 0.593 ; reg_reg_right_3_           ; reg_output_3_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 0.861      ;
+; 0.593 ; reg_reg_right_15_          ; reg_output_15_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.860      ;
+; 0.608 ; reg_reg_right_13_          ; reg_output_13_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 0.876      ;
+; 0.608 ; reg_reg_right_2_           ; reg_output_2_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 0.876      ;
+; 0.609 ; reg_reg_left_4_            ; reg_output_4_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 0.877      ;
+; 0.621 ; reg_reg_right_9_           ; reg_output_9_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.888      ;
+; 0.623 ; reg_reg_right_11_          ; reg_output_11_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.890      ;
+; 0.637 ; reg_DACLRC_old_bit_counter ; reg_counter_0_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 0.903      ;
+; 0.638 ; reg_DACLRC_old_bit_counter ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 0.904      ;
+; 0.655 ; reg_reg_left_13_           ; reg_output_13_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.922      ;
+; 0.688 ; reg_counter_2_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.955      ;
+; 0.693 ; reg_counter_0_             ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.960      ;
+; 0.720 ; reg_reg_left_12_           ; reg_output_12_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 0.987      ;
+; 0.752 ; reg_reg_left_14_           ; reg_output_14_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.019      ;
+; 0.797 ; reg_reg_right_4_           ; reg_output_4_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.065      ;
+; 0.834 ; reg_reg_left_2_            ; reg_output_2_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.102      ;
+; 0.835 ; reg_reg_left_3_            ; reg_output_3_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.103      ;
+; 0.837 ; reg_reg_left_6_            ; reg_output_6_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.105      ;
+; 0.838 ; reg_reg_right_0_           ; reg_output_0_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.106      ;
+; 0.846 ; reg_reg_right_12_          ; reg_output_12_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.113      ;
+; 0.846 ; reg_reg_right_14_          ; reg_output_14_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.113      ;
+; 0.861 ; reg_reg_left_11_           ; reg_output_11_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.128      ;
+; 0.862 ; reg_reg_left_9_            ; reg_output_9_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.129      ;
+; 0.863 ; reg_counter_1_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.131      ;
+; 0.868 ; reg_reg_right_10_          ; reg_output_10_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.075      ; 1.129      ;
+; 0.900 ; reg_reg_right_8_           ; reg_output_8_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.075      ; 1.161      ;
+; 0.900 ; reg_reg_right_18_          ; reg_output_18_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.075      ; 1.161      ;
+; 0.904 ; reg_reg_right_19_          ; reg_output_19_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.075      ; 1.165      ;
+; 0.927 ; reg_reg_left_7_            ; reg_output_7_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.187      ;
+; 0.937 ; reg_reg_left_16_           ; reg_output_16_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.197      ;
+; 0.954 ; reg_DACLRC_old_bit_counter ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.221      ;
+; 0.971 ; reg_DACLRC_old_bit_counter ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.238      ;
+; 0.972 ; reg_DACLRC_old_bit_counter ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.239      ;
+; 1.023 ; reg_counter_4_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.290      ;
+; 1.075 ; reg_reg_right_1_           ; reg_output_1_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.343      ;
+; 1.098 ; reg_reg_left_10_           ; reg_output_10_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.075      ; 1.359      ;
+; 1.098 ; reg_reg_right_7_           ; reg_output_7_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.358      ;
+; 1.100 ; reg_reg_left_17_           ; reg_output_17_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.360      ;
+; 1.106 ; reg_reg_right_5_           ; reg_output_5_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.374      ;
+; 1.111 ; reg_reg_left_1_            ; reg_output_1_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.379      ;
+; 1.121 ; reg_counter_0_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.389      ;
+; 1.126 ; reg_reg_left_18_           ; reg_output_18_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.075      ; 1.387      ;
+; 1.127 ; reg_reg_left_8_            ; reg_output_8_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.075      ; 1.388      ;
+; 1.132 ; reg_reg_left_19_           ; reg_output_19_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.075      ; 1.393      ;
+; 1.140 ; reg_reg_left_5_            ; reg_output_5_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.408      ;
+; 1.169 ; reg_reg_right_16_          ; reg_output_16_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.429      ;
+; 1.171 ; reg_reg_right_17_          ; reg_output_17_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.431      ;
+; 1.248 ; reg_counter_4_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.515      ;
+; 1.256 ; reg_counter_2_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.523      ;
+; 1.351 ; reg_DACLRC_old             ; reg_output_8_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.618      ;
+; 1.351 ; reg_DACLRC_old             ; reg_output_10_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.618      ;
+; 1.351 ; reg_DACLRC_old             ; reg_output_18_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.618      ;
+; 1.351 ; reg_DACLRC_old             ; reg_output_19_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.618      ;
+; 1.404 ; reg_counter_3_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.671      ;
+; 1.495 ; reg_counter_0_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.763      ;
+; 1.499 ; reg_counter_1_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.767      ;
+; 1.513 ; reg_counter_0_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.781      ;
+; 1.517 ; reg_counter_1_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.785      ;
+; 1.518 ; reg_DAC_channel_old        ; reg_reg_left_13_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.786      ;
+; 1.518 ; reg_DAC_channel_old        ; reg_reg_left_15_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 1.786      ;
+; 1.603 ; reg_DAC_channel_old        ; reg_reg_right_13_          ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.870      ;
+; 1.679 ; reg_counter_4_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.946      ;
+; 1.679 ; reg_counter_4_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.946      ;
+; 1.683 ; reg_output_19_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 1.950      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_2_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_3_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_0_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_1_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_7_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_6_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_4_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_5_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_16_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.697 ; reg_DACLRC_old             ; reg_output_17_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 1.963      ;
+; 1.742 ; reg_counter_2_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 2.009      ;
+; 1.746 ; reg_counter_3_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.081      ; 2.013      ;
+; 1.838 ; reg_DAC_channel_old        ; reg_reg_left_11_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 2.106      ;
+; 1.838 ; reg_DAC_channel_old        ; reg_reg_left_9_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 2.106      ;
+; 1.838 ; reg_DAC_channel_old        ; reg_reg_left_14_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 2.106      ;
+; 1.838 ; reg_DAC_channel_old        ; reg_reg_left_12_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.082      ; 2.106      ;
+; 1.858 ; reg_counter_4_             ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 2.124      ;
+; 1.858 ; reg_counter_4_             ; reg_counter_0_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.080      ; 2.124      ;
+; 1.973 ; reg_DACLRC_old             ; reg_output_15_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.083      ; 2.242      ;
+; 1.973 ; reg_DACLRC_old             ; reg_output_13_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.083      ; 2.242      ;
+; 1.973 ; reg_DACLRC_old             ; reg_output_12_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.083      ; 2.242      ;
+; 1.973 ; reg_DACLRC_old             ; reg_output_14_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.083      ; 2.242      ;
+; 1.973 ; reg_DACLRC_old             ; reg_output_9_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.083      ; 2.242      ;
+; 1.973 ; reg_DACLRC_old             ; reg_output_11_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.083      ; 2.242      ;
+; 2.039 ; reg_DAC_channel_old        ; reg_reg_left_5_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.078      ; 2.303      ;
+; 2.039 ; reg_DAC_channel_old        ; reg_reg_left_4_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.078      ; 2.303      ;
+; 2.039 ; reg_DAC_channel_old        ; reg_reg_left_6_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.078      ; 2.303      ;
++-------+----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+
+
+-----------------------------------------------
+; Slow 1200mV 85C Model Metastability Summary ;
+-----------------------------------------------
+No synchronizer chains to report.
+
+
++--------------------------------------------------+
+; Slow 1200mV 0C Model Fmax Summary                ;
++------------+-----------------+------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note ;
++------------+-----------------+------------+------+
+; 226.55 MHz ; 226.55 MHz      ; pll_clk    ;      ;
++------------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++------------------------------------+
+; Slow 1200mV 0C Model Setup Summary ;
++---------+--------+-----------------+
+; Clock   ; Slack  ; End Point TNS   ;
++---------+--------+-----------------+
+; pll_clk ; 15.586 ; 0.000           ;
++---------+--------+-----------------+
+
+
++-----------------------------------+
+; Slow 1200mV 0C Model Hold Summary ;
++---------+-------+-----------------+
+; Clock   ; Slack ; End Point TNS   ;
++---------+-------+-----------------+
+; pll_clk ; 0.354 ; 0.000           ;
++---------+-------+-----------------+
+
+
+-----------------------------------------
+; Slow 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Slow 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++--------------------------------------------------+
+; Slow 1200mV 0C Model Minimum Pulse Width Summary ;
++---------+-------+--------------------------------+
+; Clock   ; Slack ; End Point TNS                  ;
++---------+-------+--------------------------------+
+; pll_clk ; 9.779 ; 0.000                          ;
++---------+-------+--------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Setup: 'pll_clk'                                                                                         ;
++--------+----------------------------+-------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                  ; To Node           ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------------------+-------------------+--------------+-------------+--------------+------------+------------+
+; 15.586 ; reg_counter_0_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 4.362      ;
+; 15.720 ; reg_output_4_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 4.228      ;
+; 15.812 ; reg_counter_1_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 4.136      ;
+; 16.008 ; reg_output_5_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 3.940      ;
+; 16.056 ; reg_output_0_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 3.892      ;
+; 16.147 ; reg_output_13_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 3.798      ;
+; 16.181 ; reg_output_6_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 3.767      ;
+; 16.194 ; reg_output_7_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 3.754      ;
+; 16.248 ; reg_output_9_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 3.697      ;
+; 16.346 ; reg_output_1_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 3.602      ;
+; 16.394 ; reg_output_2_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 3.554      ;
+; 16.410 ; reg_output_12_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 3.535      ;
+; 16.532 ; reg_output_3_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 3.416      ;
+; 16.725 ; reg_output_15_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 3.220      ;
+; 16.771 ; reg_output_16_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 3.177      ;
+; 16.796 ; reg_output_8_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 3.150      ;
+; 16.814 ; reg_output_11_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 3.131      ;
+; 16.866 ; reg_output_17_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 3.082      ;
+; 17.031 ; reg_output_14_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 2.914      ;
+; 17.263 ; reg_counter_2_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.684      ;
+; 17.293 ; reg_output_19_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.653      ;
+; 17.345 ; reg_counter_1_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.602      ;
+; 17.345 ; reg_counter_1_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.602      ;
+; 17.372 ; reg_counter_3_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.575      ;
+; 17.383 ; reg_output_10_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.563      ;
+; 17.474 ; reg_DAC_channel_old        ; reg_reg_right_19_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.476      ;
+; 17.474 ; reg_DAC_channel_old        ; reg_reg_right_18_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.476      ;
+; 17.474 ; reg_DAC_channel_old        ; reg_reg_right_17_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.476      ;
+; 17.474 ; reg_DAC_channel_old        ; reg_reg_right_16_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.476      ;
+; 17.474 ; reg_DAC_channel_old        ; reg_reg_right_10_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.476      ;
+; 17.474 ; reg_DAC_channel_old        ; reg_reg_right_8_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.476      ;
+; 17.474 ; reg_DAC_channel_old        ; reg_reg_right_7_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.476      ;
+; 17.513 ; reg_counter_3_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.433      ;
+; 17.513 ; reg_counter_3_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.433      ;
+; 17.545 ; reg_counter_1_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.403      ;
+; 17.545 ; reg_counter_1_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.403      ;
+; 17.545 ; reg_counter_1_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.403      ;
+; 17.565 ; reg_counter_0_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.382      ;
+; 17.565 ; reg_counter_0_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.382      ;
+; 17.606 ; reg_output_18_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.340      ;
+; 17.613 ; reg_counter_2_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.333      ;
+; 17.613 ; reg_counter_2_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.333      ;
+; 17.673 ; reg_counter_3_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.274      ;
+; 17.673 ; reg_counter_3_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.274      ;
+; 17.673 ; reg_counter_3_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.274      ;
+; 17.676 ; reg_DAC_channel_old        ; reg_reg_right_11_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.272      ;
+; 17.676 ; reg_DAC_channel_old        ; reg_reg_right_9_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.272      ;
+; 17.676 ; reg_DAC_channel_old        ; reg_reg_right_14_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.272      ;
+; 17.676 ; reg_DAC_channel_old        ; reg_reg_right_12_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.272      ;
+; 17.676 ; reg_DAC_channel_old        ; reg_reg_right_15_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.272      ;
+; 17.692 ; reg_DAC_channel_old        ; reg_reg_right_5_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.251      ;
+; 17.692 ; reg_DAC_channel_old        ; reg_reg_right_4_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.251      ;
+; 17.692 ; reg_DAC_channel_old        ; reg_reg_right_6_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.251      ;
+; 17.692 ; reg_DAC_channel_old        ; reg_reg_right_1_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.251      ;
+; 17.692 ; reg_DAC_channel_old        ; reg_reg_right_0_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.251      ;
+; 17.692 ; reg_DAC_channel_old        ; reg_reg_right_3_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.251      ;
+; 17.692 ; reg_DAC_channel_old        ; reg_reg_right_2_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.251      ;
+; 17.709 ; reg_DACLRC_old_bit_counter ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.237      ;
+; 17.709 ; reg_DACLRC_old_bit_counter ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.237      ;
+; 17.743 ; reg_DAC_channel_old        ; reg_reg_left_19_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.207      ;
+; 17.743 ; reg_DAC_channel_old        ; reg_reg_left_18_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.207      ;
+; 17.743 ; reg_DAC_channel_old        ; reg_reg_left_17_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.207      ;
+; 17.743 ; reg_DAC_channel_old        ; reg_reg_left_16_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.207      ;
+; 17.743 ; reg_DAC_channel_old        ; reg_reg_left_10_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.207      ;
+; 17.743 ; reg_DAC_channel_old        ; reg_reg_left_8_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.207      ;
+; 17.743 ; reg_DAC_channel_old        ; reg_reg_left_7_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.069     ; 2.207      ;
+; 17.765 ; reg_counter_0_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.183      ;
+; 17.765 ; reg_counter_0_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.183      ;
+; 17.765 ; reg_counter_0_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.183      ;
+; 17.773 ; reg_counter_2_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.174      ;
+; 17.773 ; reg_counter_2_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.174      ;
+; 17.773 ; reg_counter_2_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.174      ;
+; 17.790 ; reg_DAC_channel_old        ; reg_reg_left_5_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.153      ;
+; 17.790 ; reg_DAC_channel_old        ; reg_reg_left_4_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.153      ;
+; 17.790 ; reg_DAC_channel_old        ; reg_reg_left_6_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.153      ;
+; 17.790 ; reg_DAC_channel_old        ; reg_reg_left_1_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.153      ;
+; 17.790 ; reg_DAC_channel_old        ; reg_reg_left_0_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.153      ;
+; 17.790 ; reg_DAC_channel_old        ; reg_reg_left_3_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.153      ;
+; 17.790 ; reg_DAC_channel_old        ; reg_reg_left_2_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.076     ; 2.153      ;
+; 17.825 ; reg_DACLRC_old             ; reg_output_15_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.123      ;
+; 17.825 ; reg_DACLRC_old             ; reg_output_13_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.123      ;
+; 17.825 ; reg_DACLRC_old             ; reg_output_12_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.123      ;
+; 17.825 ; reg_DACLRC_old             ; reg_output_14_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.123      ;
+; 17.825 ; reg_DACLRC_old             ; reg_output_9_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.123      ;
+; 17.825 ; reg_DACLRC_old             ; reg_output_11_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 2.123      ;
+; 17.909 ; reg_DACLRC_old_bit_counter ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.038      ;
+; 17.909 ; reg_DACLRC_old_bit_counter ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.038      ;
+; 17.909 ; reg_DACLRC_old_bit_counter ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.072     ; 2.038      ;
+; 17.934 ; reg_counter_4_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.012      ;
+; 17.934 ; reg_counter_4_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.073     ; 2.012      ;
+; 17.996 ; reg_DAC_channel_old        ; reg_reg_left_11_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 1.952      ;
+; 17.996 ; reg_DAC_channel_old        ; reg_reg_left_9_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 1.952      ;
+; 17.996 ; reg_DAC_channel_old        ; reg_reg_left_14_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 1.952      ;
+; 17.996 ; reg_DAC_channel_old        ; reg_reg_left_12_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.071     ; 1.952      ;
+; 18.101 ; reg_DACLRC_old             ; reg_output_2_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 1.844      ;
+; 18.101 ; reg_DACLRC_old             ; reg_output_3_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 1.844      ;
+; 18.101 ; reg_DACLRC_old             ; reg_output_0_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 1.844      ;
+; 18.101 ; reg_DACLRC_old             ; reg_output_1_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 1.844      ;
+; 18.101 ; reg_DACLRC_old             ; reg_output_7_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 1.844      ;
+; 18.101 ; reg_DACLRC_old             ; reg_output_6_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.074     ; 1.844      ;
++--------+----------------------------+-------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Hold: 'pll_clk'                                                                                                  ;
++-------+----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                  ; To Node                    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; 0.354 ; reg_output_bit             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; reg_counter_1_             ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; reg_counter_3_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; reg_counter_2_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; reg_DACLRC_old_bit_counter ; reg_DACLRC_old_bit_counter ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.597      ;
+; 0.365 ; reg_counter_0_             ; reg_counter_0_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.608      ;
+; 0.509 ; reg_reg_left_15_           ; reg_output_15_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.752      ;
+; 0.535 ; reg_reg_left_0_            ; reg_output_0_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 0.779      ;
+; 0.537 ; reg_reg_right_6_           ; reg_output_6_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 0.781      ;
+; 0.542 ; reg_reg_right_3_           ; reg_output_3_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 0.786      ;
+; 0.550 ; reg_reg_right_15_          ; reg_output_15_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 0.792      ;
+; 0.558 ; reg_reg_right_2_           ; reg_output_2_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 0.802      ;
+; 0.559 ; reg_reg_right_13_          ; reg_output_13_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 0.803      ;
+; 0.560 ; reg_reg_left_4_            ; reg_output_4_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 0.804      ;
+; 0.574 ; reg_reg_right_9_           ; reg_output_9_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 0.816      ;
+; 0.574 ; reg_reg_right_11_          ; reg_output_11_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 0.816      ;
+; 0.590 ; reg_DACLRC_old_bit_counter ; reg_counter_0_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 0.832      ;
+; 0.592 ; reg_DACLRC_old_bit_counter ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 0.834      ;
+; 0.602 ; reg_reg_left_13_           ; reg_output_13_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.845      ;
+; 0.631 ; reg_counter_2_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.874      ;
+; 0.634 ; reg_counter_0_             ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 0.877      ;
+; 0.674 ; reg_reg_left_12_           ; reg_output_12_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 0.916      ;
+; 0.707 ; reg_reg_left_14_           ; reg_output_14_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 0.949      ;
+; 0.739 ; reg_reg_right_4_           ; reg_output_4_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 0.983      ;
+; 0.770 ; reg_reg_right_0_           ; reg_output_0_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.014      ;
+; 0.773 ; reg_reg_left_2_            ; reg_output_2_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.017      ;
+; 0.774 ; reg_reg_left_3_            ; reg_output_3_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.018      ;
+; 0.778 ; reg_reg_left_6_            ; reg_output_6_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.022      ;
+; 0.782 ; reg_reg_left_11_           ; reg_output_11_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.024      ;
+; 0.783 ; reg_reg_left_9_            ; reg_output_9_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.025      ;
+; 0.792 ; reg_reg_right_12_          ; reg_output_12_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.034      ;
+; 0.792 ; reg_reg_right_14_          ; reg_output_14_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.034      ;
+; 0.793 ; reg_reg_right_10_          ; reg_output_10_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.068      ; 1.032      ;
+; 0.799 ; reg_counter_1_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.043      ;
+; 0.815 ; reg_reg_right_8_           ; reg_output_8_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.068      ; 1.054      ;
+; 0.815 ; reg_reg_right_18_          ; reg_output_18_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.068      ; 1.054      ;
+; 0.824 ; reg_reg_right_19_          ; reg_output_19_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.068      ; 1.063      ;
+; 0.846 ; reg_reg_left_7_            ; reg_output_7_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.066      ; 1.083      ;
+; 0.850 ; reg_reg_left_16_           ; reg_output_16_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.066      ; 1.087      ;
+; 0.872 ; reg_DACLRC_old_bit_counter ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.115      ;
+; 0.887 ; reg_DACLRC_old_bit_counter ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.130      ;
+; 0.887 ; reg_DACLRC_old_bit_counter ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.130      ;
+; 0.929 ; reg_counter_4_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.172      ;
+; 0.969 ; reg_reg_right_1_           ; reg_output_1_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.213      ;
+; 0.994 ; reg_reg_right_5_           ; reg_output_5_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.238      ;
+; 1.018 ; reg_reg_right_7_           ; reg_output_7_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.066      ; 1.255      ;
+; 1.020 ; reg_reg_left_17_           ; reg_output_17_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.066      ; 1.257      ;
+; 1.022 ; reg_reg_left_10_           ; reg_output_10_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.068      ; 1.261      ;
+; 1.032 ; reg_reg_left_1_            ; reg_output_1_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.276      ;
+; 1.036 ; reg_counter_0_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.280      ;
+; 1.040 ; reg_reg_left_8_            ; reg_output_8_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.068      ; 1.279      ;
+; 1.041 ; reg_reg_left_19_           ; reg_output_19_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.068      ; 1.280      ;
+; 1.042 ; reg_reg_left_18_           ; reg_output_18_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.068      ; 1.281      ;
+; 1.060 ; reg_reg_left_5_            ; reg_output_5_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.304      ;
+; 1.072 ; reg_reg_right_16_          ; reg_output_16_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.066      ; 1.309      ;
+; 1.073 ; reg_reg_right_17_          ; reg_output_17_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.066      ; 1.310      ;
+; 1.139 ; reg_counter_4_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.382      ;
+; 1.144 ; reg_counter_2_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.387      ;
+; 1.231 ; reg_DACLRC_old             ; reg_output_8_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.475      ;
+; 1.231 ; reg_DACLRC_old             ; reg_output_10_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.475      ;
+; 1.231 ; reg_DACLRC_old             ; reg_output_18_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.475      ;
+; 1.231 ; reg_DACLRC_old             ; reg_output_19_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.475      ;
+; 1.294 ; reg_counter_3_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.537      ;
+; 1.341 ; reg_counter_0_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.585      ;
+; 1.346 ; reg_counter_1_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.590      ;
+; 1.361 ; reg_counter_0_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.605      ;
+; 1.366 ; reg_counter_1_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.610      ;
+; 1.377 ; reg_DAC_channel_old        ; reg_reg_left_13_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.621      ;
+; 1.377 ; reg_DAC_channel_old        ; reg_reg_left_15_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.621      ;
+; 1.476 ; reg_DAC_channel_old        ; reg_reg_right_13_          ; pll_clk      ; pll_clk     ; 0.000        ; 0.073      ; 1.720      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_2_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_3_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_0_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_1_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_7_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_6_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_4_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_5_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_16_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.536 ; reg_DACLRC_old             ; reg_output_17_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.778      ;
+; 1.537 ; reg_counter_4_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.780      ;
+; 1.537 ; reg_counter_4_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.780      ;
+; 1.547 ; reg_output_19_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.790      ;
+; 1.609 ; reg_counter_2_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.852      ;
+; 1.616 ; reg_counter_3_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.072      ; 1.859      ;
+; 1.660 ; reg_DAC_channel_old        ; reg_reg_left_11_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.905      ;
+; 1.660 ; reg_DAC_channel_old        ; reg_reg_left_9_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.905      ;
+; 1.660 ; reg_DAC_channel_old        ; reg_reg_left_14_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.905      ;
+; 1.660 ; reg_DAC_channel_old        ; reg_reg_left_12_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 1.905      ;
+; 1.691 ; reg_counter_4_             ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.933      ;
+; 1.691 ; reg_counter_4_             ; reg_counter_0_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.071      ; 1.933      ;
+; 1.782 ; reg_DACLRC_old             ; reg_output_15_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 2.027      ;
+; 1.782 ; reg_DACLRC_old             ; reg_output_13_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 2.027      ;
+; 1.782 ; reg_DACLRC_old             ; reg_output_12_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 2.027      ;
+; 1.782 ; reg_DACLRC_old             ; reg_output_14_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 2.027      ;
+; 1.782 ; reg_DACLRC_old             ; reg_output_9_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 2.027      ;
+; 1.782 ; reg_DACLRC_old             ; reg_output_11_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.074      ; 2.027      ;
+; 1.839 ; reg_DAC_channel_old        ; reg_reg_left_5_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.069      ; 2.079      ;
+; 1.839 ; reg_DAC_channel_old        ; reg_reg_left_4_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.069      ; 2.079      ;
+; 1.839 ; reg_DAC_channel_old        ; reg_reg_left_6_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.069      ; 2.079      ;
++-------+----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+
+
+----------------------------------------------
+; Slow 1200mV 0C Model Metastability Summary ;
+----------------------------------------------
+No synchronizer chains to report.
+
+
++------------------------------------+
+; Fast 1200mV 0C Model Setup Summary ;
++---------+--------+-----------------+
+; Clock   ; Slack  ; End Point TNS   ;
++---------+--------+-----------------+
+; pll_clk ; 17.637 ; 0.000           ;
++---------+--------+-----------------+
+
+
++-----------------------------------+
+; Fast 1200mV 0C Model Hold Summary ;
++---------+-------+-----------------+
+; Clock   ; Slack ; End Point TNS   ;
++---------+-------+-----------------+
+; pll_clk ; 0.181 ; 0.000           ;
++---------+-------+-----------------+
+
+
+-----------------------------------------
+; Fast 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Fast 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++--------------------------------------------------+
+; Fast 1200mV 0C Model Minimum Pulse Width Summary ;
++---------+-------+--------------------------------+
+; Clock   ; Slack ; End Point TNS                  ;
++---------+-------+--------------------------------+
+; pll_clk ; 9.438 ; 0.000                          ;
++---------+-------+--------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Setup: 'pll_clk'                                                                                         ;
++--------+----------------------------+-------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                  ; To Node           ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------------------+-------------------+--------------+-------------+--------------+------------+------------+
+; 17.637 ; reg_counter_0_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 2.330      ;
+; 17.669 ; reg_counter_1_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 2.298      ;
+; 17.692 ; reg_output_4_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 2.275      ;
+; 17.853 ; reg_output_5_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 2.114      ;
+; 17.875 ; reg_output_13_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 2.089      ;
+; 17.879 ; reg_output_0_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 2.088      ;
+; 17.907 ; reg_output_6_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 2.060      ;
+; 17.919 ; reg_output_7_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 2.048      ;
+; 17.939 ; reg_output_9_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 2.025      ;
+; 18.019 ; reg_output_12_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.945      ;
+; 18.034 ; reg_output_2_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.933      ;
+; 18.037 ; reg_output_1_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.930      ;
+; 18.112 ; reg_output_3_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.855      ;
+; 18.191 ; reg_output_15_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.773      ;
+; 18.235 ; reg_output_16_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.732      ;
+; 18.237 ; reg_output_11_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.727      ;
+; 18.247 ; reg_output_8_              ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.718      ;
+; 18.299 ; reg_output_17_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.668      ;
+; 18.356 ; reg_output_14_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.608      ;
+; 18.514 ; reg_counter_2_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.451      ;
+; 18.518 ; reg_output_19_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.447      ;
+; 18.583 ; reg_output_10_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.382      ;
+; 18.586 ; reg_counter_3_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.379      ;
+; 18.630 ; reg_counter_1_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.041     ; 1.336      ;
+; 18.630 ; reg_counter_1_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.041     ; 1.336      ;
+; 18.663 ; reg_counter_3_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.301      ;
+; 18.663 ; reg_counter_3_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.301      ;
+; 18.692 ; reg_DAC_channel_old        ; reg_reg_right_19_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.276      ;
+; 18.692 ; reg_DAC_channel_old        ; reg_reg_right_18_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.276      ;
+; 18.692 ; reg_DAC_channel_old        ; reg_reg_right_17_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.276      ;
+; 18.692 ; reg_DAC_channel_old        ; reg_reg_right_16_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.276      ;
+; 18.692 ; reg_DAC_channel_old        ; reg_reg_right_10_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.276      ;
+; 18.692 ; reg_DAC_channel_old        ; reg_reg_right_8_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.276      ;
+; 18.692 ; reg_DAC_channel_old        ; reg_reg_right_7_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.276      ;
+; 18.694 ; reg_output_18_             ; reg_output_bit    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.271      ;
+; 18.716 ; reg_counter_1_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.251      ;
+; 18.716 ; reg_counter_1_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.251      ;
+; 18.716 ; reg_counter_1_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.251      ;
+; 18.728 ; reg_counter_2_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.236      ;
+; 18.728 ; reg_counter_2_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.236      ;
+; 18.756 ; reg_counter_0_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.041     ; 1.210      ;
+; 18.756 ; reg_counter_0_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.041     ; 1.210      ;
+; 18.762 ; reg_counter_3_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.203      ;
+; 18.762 ; reg_counter_3_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.203      ;
+; 18.762 ; reg_counter_3_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.203      ;
+; 18.787 ; reg_DAC_channel_old        ; reg_reg_left_19_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.181      ;
+; 18.787 ; reg_DAC_channel_old        ; reg_reg_left_18_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.181      ;
+; 18.787 ; reg_DAC_channel_old        ; reg_reg_left_17_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.181      ;
+; 18.787 ; reg_DAC_channel_old        ; reg_reg_left_16_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.181      ;
+; 18.787 ; reg_DAC_channel_old        ; reg_reg_left_10_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.181      ;
+; 18.787 ; reg_DAC_channel_old        ; reg_reg_left_8_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.181      ;
+; 18.787 ; reg_DAC_channel_old        ; reg_reg_left_7_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.039     ; 1.181      ;
+; 18.798 ; reg_DAC_channel_old        ; reg_reg_right_11_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.169      ;
+; 18.798 ; reg_DAC_channel_old        ; reg_reg_right_9_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.169      ;
+; 18.798 ; reg_DAC_channel_old        ; reg_reg_right_14_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.169      ;
+; 18.798 ; reg_DAC_channel_old        ; reg_reg_right_12_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.169      ;
+; 18.798 ; reg_DAC_channel_old        ; reg_reg_right_15_ ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.169      ;
+; 18.799 ; reg_DAC_channel_old        ; reg_reg_right_5_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.164      ;
+; 18.799 ; reg_DAC_channel_old        ; reg_reg_right_4_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.164      ;
+; 18.799 ; reg_DAC_channel_old        ; reg_reg_right_6_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.164      ;
+; 18.799 ; reg_DAC_channel_old        ; reg_reg_right_1_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.164      ;
+; 18.799 ; reg_DAC_channel_old        ; reg_reg_right_0_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.164      ;
+; 18.799 ; reg_DAC_channel_old        ; reg_reg_right_3_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.164      ;
+; 18.799 ; reg_DAC_channel_old        ; reg_reg_right_2_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.164      ;
+; 18.802 ; reg_DACLRC_old_bit_counter ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.162      ;
+; 18.802 ; reg_DACLRC_old_bit_counter ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.162      ;
+; 18.825 ; reg_DAC_channel_old        ; reg_reg_left_5_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.138      ;
+; 18.825 ; reg_DAC_channel_old        ; reg_reg_left_4_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.138      ;
+; 18.825 ; reg_DAC_channel_old        ; reg_reg_left_6_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.138      ;
+; 18.825 ; reg_DAC_channel_old        ; reg_reg_left_1_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.138      ;
+; 18.825 ; reg_DAC_channel_old        ; reg_reg_left_0_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.138      ;
+; 18.825 ; reg_DAC_channel_old        ; reg_reg_left_3_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.138      ;
+; 18.825 ; reg_DAC_channel_old        ; reg_reg_left_2_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.044     ; 1.138      ;
+; 18.827 ; reg_counter_2_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.138      ;
+; 18.827 ; reg_counter_2_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.138      ;
+; 18.827 ; reg_counter_2_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.138      ;
+; 18.842 ; reg_counter_0_             ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.125      ;
+; 18.842 ; reg_counter_0_             ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.125      ;
+; 18.842 ; reg_counter_0_             ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.125      ;
+; 18.854 ; reg_DACLRC_old             ; reg_output_15_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.113      ;
+; 18.854 ; reg_DACLRC_old             ; reg_output_13_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.113      ;
+; 18.854 ; reg_DACLRC_old             ; reg_output_12_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.113      ;
+; 18.854 ; reg_DACLRC_old             ; reg_output_14_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.113      ;
+; 18.854 ; reg_DACLRC_old             ; reg_output_9_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.113      ;
+; 18.854 ; reg_DACLRC_old             ; reg_output_11_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.113      ;
+; 18.862 ; reg_DACLRC_old_bit_counter ; reg_counter_4_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.103      ;
+; 18.895 ; reg_DACLRC_old_bit_counter ; reg_counter_3_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.070      ;
+; 18.895 ; reg_DACLRC_old_bit_counter ; reg_counter_2_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.042     ; 1.070      ;
+; 18.935 ; reg_counter_4_             ; reg_counter_1_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.029      ;
+; 18.935 ; reg_counter_4_             ; reg_counter_0_    ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 1.029      ;
+; 18.947 ; reg_DAC_channel_old        ; reg_reg_left_11_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.020      ;
+; 18.947 ; reg_DAC_channel_old        ; reg_reg_left_9_   ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.020      ;
+; 18.947 ; reg_DAC_channel_old        ; reg_reg_left_14_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.020      ;
+; 18.947 ; reg_DAC_channel_old        ; reg_reg_left_12_  ; pll_clk      ; pll_clk     ; 20.000       ; -0.040     ; 1.020      ;
+; 19.012 ; reg_DACLRC_old             ; reg_output_2_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 0.952      ;
+; 19.012 ; reg_DACLRC_old             ; reg_output_3_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 0.952      ;
+; 19.012 ; reg_DACLRC_old             ; reg_output_0_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 0.952      ;
+; 19.012 ; reg_DACLRC_old             ; reg_output_1_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 0.952      ;
+; 19.012 ; reg_DACLRC_old             ; reg_output_7_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 0.952      ;
+; 19.012 ; reg_DACLRC_old             ; reg_output_6_     ; pll_clk      ; pll_clk     ; 20.000       ; -0.043     ; 0.952      ;
++--------+----------------------------+-------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Hold: 'pll_clk'                                                                                                  ;
++-------+----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                  ; To Node                    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; 0.181 ; reg_output_bit             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.307      ;
+; 0.181 ; reg_counter_3_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.307      ;
+; 0.181 ; reg_counter_2_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.307      ;
+; 0.181 ; reg_DACLRC_old_bit_counter ; reg_DACLRC_old_bit_counter ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.307      ;
+; 0.182 ; reg_counter_1_             ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.307      ;
+; 0.189 ; reg_counter_0_             ; reg_counter_0_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.314      ;
+; 0.250 ; reg_reg_left_15_           ; reg_output_15_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.375      ;
+; 0.251 ; reg_reg_left_0_            ; reg_output_0_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.377      ;
+; 0.252 ; reg_reg_right_6_           ; reg_output_6_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.378      ;
+; 0.256 ; reg_reg_right_3_           ; reg_output_3_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.382      ;
+; 0.257 ; reg_reg_right_15_          ; reg_output_15_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.382      ;
+; 0.261 ; reg_reg_right_13_          ; reg_output_13_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.387      ;
+; 0.261 ; reg_reg_right_2_           ; reg_output_2_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.387      ;
+; 0.262 ; reg_reg_left_4_            ; reg_output_4_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.388      ;
+; 0.268 ; reg_reg_right_9_           ; reg_output_9_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.393      ;
+; 0.268 ; reg_reg_right_11_          ; reg_output_11_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.393      ;
+; 0.283 ; reg_DACLRC_old_bit_counter ; reg_counter_0_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.407      ;
+; 0.285 ; reg_DACLRC_old_bit_counter ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.409      ;
+; 0.297 ; reg_reg_left_13_           ; reg_output_13_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.422      ;
+; 0.315 ; reg_counter_2_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.441      ;
+; 0.318 ; reg_reg_left_12_           ; reg_output_12_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.443      ;
+; 0.322 ; reg_counter_0_             ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.447      ;
+; 0.329 ; reg_reg_left_14_           ; reg_output_14_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.454      ;
+; 0.355 ; reg_reg_right_4_           ; reg_output_4_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.481      ;
+; 0.368 ; reg_reg_left_3_            ; reg_output_3_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.494      ;
+; 0.368 ; reg_reg_left_2_            ; reg_output_2_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.494      ;
+; 0.370 ; reg_reg_right_0_           ; reg_output_0_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.496      ;
+; 0.370 ; reg_reg_left_6_            ; reg_output_6_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.496      ;
+; 0.375 ; reg_reg_right_12_          ; reg_output_12_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.500      ;
+; 0.375 ; reg_reg_right_14_          ; reg_output_14_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.500      ;
+; 0.379 ; reg_reg_left_11_           ; reg_output_11_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.504      ;
+; 0.381 ; reg_reg_left_9_            ; reg_output_9_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.506      ;
+; 0.389 ; reg_counter_1_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.516      ;
+; 0.398 ; reg_reg_right_10_          ; reg_output_10_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.039      ; 0.521      ;
+; 0.407 ; reg_reg_right_18_          ; reg_output_18_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.039      ; 0.530      ;
+; 0.408 ; reg_reg_right_8_           ; reg_output_8_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.039      ; 0.531      ;
+; 0.411 ; reg_reg_right_19_          ; reg_output_19_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.039      ; 0.534      ;
+; 0.422 ; reg_reg_left_16_           ; reg_output_16_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.037      ; 0.543      ;
+; 0.423 ; reg_reg_left_7_            ; reg_output_7_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.037      ; 0.544      ;
+; 0.428 ; reg_DACLRC_old_bit_counter ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.554      ;
+; 0.432 ; reg_DACLRC_old_bit_counter ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.558      ;
+; 0.432 ; reg_DACLRC_old_bit_counter ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.558      ;
+; 0.475 ; reg_reg_right_1_           ; reg_output_1_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.601      ;
+; 0.481 ; reg_counter_4_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.607      ;
+; 0.484 ; reg_reg_left_1_            ; reg_output_1_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.610      ;
+; 0.487 ; reg_reg_right_5_           ; reg_output_5_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.613      ;
+; 0.496 ; reg_reg_left_5_            ; reg_output_5_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.622      ;
+; 0.499 ; reg_counter_0_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.626      ;
+; 0.509 ; reg_reg_left_10_           ; reg_output_10_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.039      ; 0.632      ;
+; 0.511 ; reg_reg_right_7_           ; reg_output_7_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.037      ; 0.632      ;
+; 0.512 ; reg_reg_left_17_           ; reg_output_17_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.037      ; 0.633      ;
+; 0.518 ; reg_reg_left_18_           ; reg_output_18_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.039      ; 0.641      ;
+; 0.521 ; reg_reg_left_8_            ; reg_output_8_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.039      ; 0.644      ;
+; 0.521 ; reg_reg_left_19_           ; reg_output_19_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.039      ; 0.644      ;
+; 0.535 ; reg_reg_right_16_          ; reg_output_16_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.037      ; 0.656      ;
+; 0.538 ; reg_reg_right_17_          ; reg_output_17_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.037      ; 0.659      ;
+; 0.570 ; reg_counter_4_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.696      ;
+; 0.576 ; reg_counter_2_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.702      ;
+; 0.622 ; reg_counter_3_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.748      ;
+; 0.634 ; reg_DACLRC_old             ; reg_output_8_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.760      ;
+; 0.634 ; reg_DACLRC_old             ; reg_output_10_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.760      ;
+; 0.634 ; reg_DACLRC_old             ; reg_output_18_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.760      ;
+; 0.634 ; reg_DACLRC_old             ; reg_output_19_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.760      ;
+; 0.708 ; reg_DAC_channel_old        ; reg_reg_left_13_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.834      ;
+; 0.708 ; reg_DAC_channel_old        ; reg_reg_left_15_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.834      ;
+; 0.721 ; reg_counter_0_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.848      ;
+; 0.727 ; reg_counter_1_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.854      ;
+; 0.728 ; reg_counter_0_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.855      ;
+; 0.734 ; reg_counter_1_             ; reg_counter_4_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.861      ;
+; 0.742 ; reg_output_19_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.868      ;
+; 0.751 ; reg_DAC_channel_old        ; reg_reg_right_13_          ; pll_clk      ; pll_clk     ; 0.000        ; 0.041      ; 0.876      ;
+; 0.785 ; reg_counter_2_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.911      ;
+; 0.786 ; reg_counter_3_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.912      ;
+; 0.790 ; reg_counter_4_             ; reg_counter_3_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.916      ;
+; 0.790 ; reg_counter_4_             ; reg_counter_2_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 0.916      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_2_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_3_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_0_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_1_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_7_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_6_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_4_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_5_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_16_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.808 ; reg_DACLRC_old             ; reg_output_17_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 0.932      ;
+; 0.854 ; reg_DAC_channel_old        ; reg_reg_left_11_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.981      ;
+; 0.854 ; reg_DAC_channel_old        ; reg_reg_left_9_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.981      ;
+; 0.854 ; reg_DAC_channel_old        ; reg_reg_left_14_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.981      ;
+; 0.854 ; reg_DAC_channel_old        ; reg_reg_left_12_           ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 0.981      ;
+; 0.886 ; reg_counter_4_             ; reg_counter_1_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 1.010      ;
+; 0.886 ; reg_counter_4_             ; reg_counter_0_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.040      ; 1.010      ;
+; 0.939 ; reg_DACLRC_old             ; reg_output_15_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 1.066      ;
+; 0.939 ; reg_DACLRC_old             ; reg_output_13_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 1.066      ;
+; 0.939 ; reg_DACLRC_old             ; reg_output_12_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 1.066      ;
+; 0.939 ; reg_DACLRC_old             ; reg_output_14_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 1.066      ;
+; 0.939 ; reg_DACLRC_old             ; reg_output_9_              ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 1.066      ;
+; 0.939 ; reg_DACLRC_old             ; reg_output_11_             ; pll_clk      ; pll_clk     ; 0.000        ; 0.043      ; 1.066      ;
+; 0.948 ; reg_output_18_             ; reg_output_bit             ; pll_clk      ; pll_clk     ; 0.000        ; 0.042      ; 1.074      ;
+; 0.960 ; reg_DAC_channel_old        ; reg_reg_left_5_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.038      ; 1.082      ;
+; 0.960 ; reg_DAC_channel_old        ; reg_reg_left_4_            ; pll_clk      ; pll_clk     ; 0.000        ; 0.038      ; 1.082      ;
++-------+----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+
+
+----------------------------------------------
+; Fast 1200mV 0C Model Metastability Summary ;
+----------------------------------------------
+No synchronizer chains to report.
+
+
++------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                          ;
++------------------+--------+-------+----------+---------+---------------------+
+; Clock            ; Setup  ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+--------+-------+----------+---------+---------------------+
+; Worst-case Slack ; 15.149 ; 0.181 ; N/A      ; N/A     ; 9.438               ;
+;  pll_clk         ; 15.149 ; 0.181 ; N/A      ; N/A     ; 9.438               ;
+; Design-wide TNS  ; 0.0    ; 0.0   ; 0.0      ; 0.0     ; 0.0                 ;
+;  pll_clk         ; 0.000  ; 0.000 ; N/A      ; N/A     ; 0.000               ;
++------------------+--------+-------+----------+---------+---------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Board Trace Model Assignments                                                                                                                                                                                                                                                                                                                                                                                    ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; Pin           ; I/O Standard ; Near Tline Length ; Near Tline L per Length ; Near Tline C per Length ; Near Series R ; Near Differential R ; Near Pull-up R ; Near Pull-down R ; Near C ; Far Tline Length ; Far Tline L per Length ; Far Tline C per Length ; Far Series R ; Far Pull-up R ; Far Pull-down R ; Far C ; Termination Voltage ; Far Differential R ; EBD File Name ; EBD Signal Name ; EBD Far-end ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; DACDAT        ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+
+
++----------------------------------------------------------------------------+
+; Input Transition Times                                                     ;
++-------------------------+--------------+-----------------+-----------------+
+; Pin                     ; I/O Standard ; 10-90 Rise Time ; 90-10 Fall Time ;
++-------------------------+--------------+-----------------+-----------------+
+; bclk_pulse              ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DACLRC                  ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[19]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[18]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[17]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[16]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[15]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[14]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[13]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[12]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[11]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[10]       ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[9]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[8]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[7]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[6]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[5]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[4]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[3]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[2]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[1]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_amplitude[0]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DAC_channel             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; bclk_pulse_fall         ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; pll_clk                 ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; reset_n                 ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_ASDO_DATA1~     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_FLASH_nCE_nCSO~ ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_DATA0~          ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
++-------------------------+--------------+-----------------+-----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Slow 1200mv 0c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; DACDAT        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.49e-09 V                   ; 2.38 V              ; -0.00552 V          ; 0.096 V                              ; 0.019 V                              ; 4.18e-10 s                  ; 3.59e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 4.49e-09 V                  ; 2.38 V             ; -0.00552 V         ; 0.096 V                             ; 0.019 V                             ; 4.18e-10 s                 ; 3.59e-10 s                 ; No                        ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.67e-09 V                   ; 2.38 V              ; -0.0485 V           ; 0.167 V                              ; 0.096 V                              ; 2.95e-10 s                  ; 2.73e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 2.67e-09 V                  ; 2.38 V             ; -0.0485 V          ; 0.167 V                             ; 0.096 V                             ; 2.95e-10 s                 ; 2.73e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.18e-09 V                   ; 2.38 V              ; -0.00483 V          ; 0.152 V                              ; 0.012 V                              ; 4.81e-10 s                  ; 6.29e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.18e-09 V                  ; 2.38 V             ; -0.00483 V         ; 0.152 V                             ; 0.012 V                             ; 4.81e-10 s                 ; 6.29e-10 s                 ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Slow 1200mv 85c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; DACDAT        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 6.92e-07 V                   ; 2.35 V              ; -0.00996 V          ; 0.121 V                              ; 0.03 V                               ; 4.64e-10 s                  ; 4.47e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 6.92e-07 V                  ; 2.35 V             ; -0.00996 V         ; 0.121 V                             ; 0.03 V                              ; 4.64e-10 s                 ; 4.47e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 3.75e-07 V                   ; 2.35 V              ; -0.0109 V           ; 0.084 V                              ; 0.027 V                              ; 4.31e-10 s                  ; 3.61e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 3.75e-07 V                  ; 2.35 V             ; -0.0109 V          ; 0.084 V                             ; 0.027 V                             ; 4.31e-10 s                 ; 3.61e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 6.15e-07 V                   ; 2.35 V              ; -0.00712 V          ; 0.093 V                              ; 0.02 V                               ; 6.21e-10 s                  ; 7.9e-10 s                   ; Yes                        ; Yes                        ; 2.32 V                      ; 6.15e-07 V                  ; 2.35 V             ; -0.00712 V         ; 0.093 V                             ; 0.02 V                              ; 6.21e-10 s                 ; 7.9e-10 s                  ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Fast 1200mv 0c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; DACDAT        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.05e-08 V                   ; 2.72 V              ; -0.0349 V           ; 0.173 V                              ; 0.1 V                                ; 2.72e-10 s                  ; 2.69e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 4.05e-08 V                  ; 2.72 V             ; -0.0349 V          ; 0.173 V                             ; 0.1 V                               ; 2.72e-10 s                 ; 2.69e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.22e-08 V                   ; 2.74 V              ; -0.06 V             ; 0.158 V                              ; 0.08 V                               ; 2.68e-10 s                  ; 2.19e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 2.22e-08 V                  ; 2.74 V             ; -0.06 V            ; 0.158 V                             ; 0.08 V                              ; 2.68e-10 s                 ; 2.19e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.54e-08 V                   ; 2.7 V               ; -0.00943 V          ; 0.276 V                              ; 0.035 V                              ; 3.19e-10 s                  ; 4.99e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 3.54e-08 V                  ; 2.7 V              ; -0.00943 V         ; 0.276 V                             ; 0.035 V                             ; 3.19e-10 s                 ; 4.99e-10 s                 ; No                        ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; pll_clk    ; pll_clk  ; 198      ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; pll_clk    ; pll_clk  ; 198      ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No non-DPA dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths Summary                    ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 24    ; 24   ;
+; Unconstrained Input Port Paths  ; 184   ; 184  ;
+; Unconstrained Output Ports      ; 1     ; 1    ;
+; Unconstrained Output Port Paths ; 1     ; 1    ;
++---------------------------------+-------+------+
+
+
++----------------------------------------+
+; Clock Status Summary                   ;
++---------+---------+------+-------------+
+; Target  ; Clock   ; Type ; Status      ;
++---------+---------+------+-------------+
+; pll_clk ; pll_clk ; Base ; Constrained ;
++---------+---------+------+-------------+
+
+
++----------------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                                ;
++-------------------+--------------------------------------------------------------------------------------+
+; Input Port        ; Comment                                                                              ;
++-------------------+--------------------------------------------------------------------------------------+
+; DACLRC            ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[0]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[1]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[2]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[3]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[4]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[5]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[6]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[7]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[8]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[9]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[10] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[11] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[12] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[13] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[14] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[15] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[16] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[17] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[18] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[19] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_channel       ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; bclk_pulse_fall   ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; reset_n           ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------------+--------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                          ;
++-------------+---------------------------------------------------------------------------------------+
+; Output Port ; Comment                                                                               ;
++-------------+---------------------------------------------------------------------------------------+
+; DACDAT      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------+---------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                                ;
++-------------------+--------------------------------------------------------------------------------------+
+; Input Port        ; Comment                                                                              ;
++-------------------+--------------------------------------------------------------------------------------+
+; DACLRC            ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[0]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[1]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[2]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[3]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[4]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[5]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[6]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[7]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[8]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[9]  ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[10] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[11] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[12] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[13] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[14] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[15] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[16] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[17] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[18] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_amplitude[19] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; DAC_channel       ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; bclk_pulse_fall   ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; reset_n           ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------------+--------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                          ;
++-------------+---------------------------------------------------------------------------------------+
+; Output Port ; Comment                                                                               ;
++-------------+---------------------------------------------------------------------------------------+
+; DACDAT      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------+---------------------------------------------------------------------------------------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 23.1std.0 Build 991 11/28/2023 Patches 0.02std SC Standard Edition
+    Info: Processing started: Mon Dec  7 17:40:46 2026
+Info: Command: quartus_sta I2S_DAC -c I2S_DAC --do_report_timing
+Info: qsta_default_script.tcl version: #1
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (332104): Reading SDC File: 'I2S_DAC_pnr_constraints.sdc'
+Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning (332169): From pll_clk (Rise) to pll_clk (Rise) (setup and hold)
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Info (332146): Worst-case setup slack is 15.149
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    15.149               0.000 pll_clk 
+Info (332146): Worst-case hold slack is 0.402
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.402               0.000 pll_clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.760
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.760               0.000 pll_clk 
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 15.149
+    Info (332115): -to_clock [get_clocks {pll_clk}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 15.149 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_counter_0_
+    Info (332115): To Node      : reg_output_bit
+    Info (332115): Launch Clock : pll_clk
+    Info (332115): Latch Clock  : pll_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.087      3.087  R        clock network delay
+    Info (332115):      3.319      0.232     uTco  reg_counter_0_
+    Info (332115):      3.319      0.000 FF  CELL  reg_counter_0_|q
+    Info (332115):      3.760      0.441 FF    IC  ix26776z49276|datab
+    Info (332115):      4.201      0.441 FR  CELL  ix26776z49276|combout
+    Info (332115):      4.403      0.202 RR    IC  ix26776z49275|datac
+    Info (332115):      4.690      0.287 RR  CELL  ix26776z49275|combout
+    Info (332115):      5.390      0.700 RR    IC  ix26776z49272|datab
+    Info (332115):      5.792      0.402 RR  CELL  ix26776z49272|combout
+    Info (332115):      6.167      0.375 RR    IC  ix26776z49271|datac
+    Info (332115):      6.437      0.270 RF  CELL  ix26776z49271|combout
+    Info (332115):      6.860      0.423 FF    IC  ix26776z49270|datac
+    Info (332115):      7.141      0.281 FF  CELL  ix26776z49270|combout
+    Info (332115):      7.418      0.277 FF    IC  ix26776z49269|dataa
+    Info (332115):      7.772      0.354 FF  CELL  ix26776z49269|combout
+    Info (332115):      7.772      0.000 FF    IC  reg_output_bit|d
+    Info (332115):      7.876      0.104 FF  CELL  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     22.975      2.975  R        clock network delay
+    Info (332115):     23.007      0.032           clock pessimism removed
+    Info (332115):     23.025      0.018     uTsu  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     7.876
+    Info (332115): Data Required Time :    23.025
+    Info (332115): Slack              :    15.149 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.402
+    Info (332115): -to_clock [get_clocks {pll_clk}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.402 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_output_bit
+    Info (332115): To Node      : reg_output_bit
+    Info (332115): Launch Clock : pll_clk
+    Info (332115): Latch Clock  : pll_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      2.975      2.975  R        clock network delay
+    Info (332115):      3.207      0.232     uTco  reg_output_bit
+    Info (332115):      3.207      0.000 FF  CELL  reg_output_bit|q
+    Info (332115):      3.207      0.000 FF    IC  ix26776z49269|datac
+    Info (332115):      3.568      0.361 FF  CELL  ix26776z49269|combout
+    Info (332115):      3.568      0.000 FF    IC  reg_output_bit|d
+    Info (332115):      3.644      0.076 FF  CELL  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      3.088      3.088  R        clock network delay
+    Info (332115):      3.056     -0.032           clock pessimism removed
+    Info (332115):      3.242      0.186      uTh  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     3.644
+    Info (332115): Data Required Time :     3.242
+    Info (332115): Slack              :     0.402 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning (332169): From pll_clk (Rise) to pll_clk (Rise) (setup and hold)
+Info (332146): Worst-case setup slack is 15.586
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    15.586               0.000 pll_clk 
+Info (332146): Worst-case hold slack is 0.354
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.354               0.000 pll_clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.779
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.779               0.000 pll_clk 
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 15.586
+    Info (332115): -to_clock [get_clocks {pll_clk}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 15.586 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_counter_0_
+    Info (332115): To Node      : reg_output_bit
+    Info (332115): Launch Clock : pll_clk
+    Info (332115): Latch Clock  : pll_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      2.802      2.802  R        clock network delay
+    Info (332115):      3.015      0.213     uTco  reg_counter_0_
+    Info (332115):      3.015      0.000 FF  CELL  reg_counter_0_|q
+    Info (332115):      3.412      0.397 FF    IC  ix26776z49276|datab
+    Info (332115):      3.803      0.391 FR  CELL  ix26776z49276|combout
+    Info (332115):      3.989      0.186 RR    IC  ix26776z49275|datac
+    Info (332115):      4.254      0.265 RR  CELL  ix26776z49275|combout
+    Info (332115):      4.910      0.656 RR    IC  ix26776z49272|datab
+    Info (332115):      5.279      0.369 RR  CELL  ix26776z49272|combout
+    Info (332115):      5.634      0.355 RR    IC  ix26776z49271|datac
+    Info (332115):      5.899      0.265 RR  CELL  ix26776z49271|combout
+    Info (332115):      6.293      0.394 RR    IC  ix26776z49270|datac
+    Info (332115):      6.558      0.265 RR  CELL  ix26776z49270|combout
+    Info (332115):      6.777      0.219 RR    IC  ix26776z49269|dataa
+    Info (332115):      7.084      0.307 RR  CELL  ix26776z49269|combout
+    Info (332115):      7.084      0.000 RR    IC  reg_output_bit|d
+    Info (332115):      7.164      0.080 RR  CELL  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     22.703      2.703  R        clock network delay
+    Info (332115):     22.731      0.028           clock pessimism removed
+    Info (332115):     22.750      0.019     uTsu  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     7.164
+    Info (332115): Data Required Time :    22.750
+    Info (332115): Slack              :    15.586 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.354
+    Info (332115): -to_clock [get_clocks {pll_clk}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.354 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_output_bit
+    Info (332115): To Node      : reg_output_bit
+    Info (332115): Launch Clock : pll_clk
+    Info (332115): Latch Clock  : pll_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      2.703      2.703  R        clock network delay
+    Info (332115):      2.916      0.213     uTco  reg_output_bit
+    Info (332115):      2.916      0.000 FF  CELL  reg_output_bit|q
+    Info (332115):      2.916      0.000 FF    IC  ix26776z49269|datac
+    Info (332115):      3.235      0.319 FF  CELL  ix26776z49269|combout
+    Info (332115):      3.235      0.000 FF    IC  reg_output_bit|d
+    Info (332115):      3.300      0.065 FF  CELL  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      2.803      2.803  R        clock network delay
+    Info (332115):      2.775     -0.028           clock pessimism removed
+    Info (332115):      2.946      0.171      uTh  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     3.300
+    Info (332115): Data Required Time :     2.946
+    Info (332115): Slack              :     0.354 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info: Analyzing Fast 1200mV 0C Model
+Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning (332169): From pll_clk (Rise) to pll_clk (Rise) (setup and hold)
+Info (332146): Worst-case setup slack is 17.637
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    17.637               0.000 pll_clk 
+Info (332146): Worst-case hold slack is 0.181
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.181               0.000 pll_clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.438
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.438               0.000 pll_clk 
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 17.637
+    Info (332115): -to_clock [get_clocks {pll_clk}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 17.637 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_counter_0_
+    Info (332115): To Node      : reg_output_bit
+    Info (332115): Launch Clock : pll_clk
+    Info (332115): Latch Clock  : pll_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.655      1.655  R        clock network delay
+    Info (332115):      1.760      0.105     uTco  reg_counter_0_
+    Info (332115):      1.760      0.000 FF  CELL  reg_counter_0_|q
+    Info (332115):      2.206      0.446 FF    IC  ix26776z49280|datab
+    Info (332115):      2.362      0.156 FF  CELL  ix26776z49280|combout
+    Info (332115):      2.495      0.133 FF    IC  ix26776z49279|datab
+    Info (332115):      2.702      0.207 FF  CELL  ix26776z49279|combout
+    Info (332115):      3.087      0.385 FF    IC  ix26776z49271|dataa
+    Info (332115):      3.280      0.193 FF  CELL  ix26776z49271|combout
+    Info (332115):      3.495      0.215 FF    IC  ix26776z49270|datac
+    Info (332115):      3.628      0.133 FF  CELL  ix26776z49270|combout
+    Info (332115):      3.762      0.134 FF    IC  ix26776z49269|dataa
+    Info (332115):      3.935      0.173 FF  CELL  ix26776z49269|combout
+    Info (332115):      3.935      0.000 FF    IC  reg_output_bit|d
+    Info (332115):      3.985      0.050 FF  CELL  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     21.595      1.595  R        clock network delay
+    Info (332115):     21.615      0.020           clock pessimism removed
+    Info (332115):     21.622      0.007     uTsu  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     3.985
+    Info (332115): Data Required Time :    21.622
+    Info (332115): Slack              :    17.637 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.181
+    Info (332115): -to_clock [get_clocks {pll_clk}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.181 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_output_bit
+    Info (332115): To Node      : reg_output_bit
+    Info (332115): Launch Clock : pll_clk
+    Info (332115): Latch Clock  : pll_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.595      1.595  R        clock network delay
+    Info (332115):      1.700      0.105     uTco  reg_output_bit
+    Info (332115):      1.700      0.000 RR  CELL  reg_output_bit|q
+    Info (332115):      1.700      0.000 RR    IC  ix26776z49269|datac
+    Info (332115):      1.871      0.171 RR  CELL  ix26776z49269|combout
+    Info (332115):      1.871      0.000 RR    IC  reg_output_bit|d
+    Info (332115):      1.902      0.031 RR  CELL  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      1.657      1.657  R        clock network delay
+    Info (332115):      1.637     -0.020           clock pessimism removed
+    Info (332115):      1.721      0.084      uTh  reg_output_bit
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     1.902
+    Info (332115): Data Required Time :     1.721
+    Info (332115): Slack              :     0.181 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 7 warnings
+    Info: Peak virtual memory: 690 megabytes
+    Info: Processing ended: Mon Dec  7 17:40:47 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+
